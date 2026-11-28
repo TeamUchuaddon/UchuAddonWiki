@@ -1,7 +1,7 @@
 {
     "_comment": "ギャラリーページで表示する画像リスト。このファイルは自動生成されています。",
     "_update_info": "resourceフォルダに画像を追加すると、GitHub Actions経由で自動更新されます",
-    "_generated_at": "2026-06-18T06:55:50.020Z",
+    "_generated_at": "2026-11-28T13:18:37.704Z",
     "logo": {
         "name": {
             "ja": "タイトル",
@@ -69,6 +69,7 @@
             "KillButtonIndigo.png",
             "KillButtonLime.png",
             "KillButtonOrange.png",
+            "KillButtonRogue.png",
             "KillButtonYellow.png",
             "KunoichiInvisibilyButton.png",
             "KunoichiKunai.png",
@@ -105,6 +106,7 @@
             "Rocket.png",
             "RocketLaunchButton.png",
             "RocketMoving.png",
+            "RogueButton.png",
             "SeedButton.png",
             "SeedGaugeIcon.png",
             "ShamanNecromancyBoostButton.png",
@@ -200,6 +202,7 @@
             "Radar.png",
             "Resonance.png",
             "Rocket.png",
+            "Rogue.png",
             "Scale.png",
             "Seed.png",
             "Sentinel.png",
