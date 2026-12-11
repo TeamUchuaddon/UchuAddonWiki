@@ -19,251 +19,252 @@
     <script src="../components/i18n.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
     <style>
-        .changelog-container {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 0 var(--space-lg) var(--space-2xl);
-        }
+		.changelog-container {
+		max-width: 860px;
+		margin: 0 auto;
+		padding: 0 var(--space-lg) var(--space-2xl);
+		}
 
-        /* ------------------------------------------------
-           Scroll reveal
-           ------------------------------------------------ */
-        .version-entry {
-            opacity: 0;
-            transform: translateY(16px);
-            transition: opacity 0.4s ease, transform 0.35s ease;
-        }
+		/* ------------------------------------------------
+		Scroll reveal
+		------------------------------------------------ */
+		.version-entry {
+		opacity: 0;
+		transform: translateY(16px);
+		transition: opacity 0.4s ease, transform 0.35s ease;
+		}
 
-        .version-entry.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
+		.version-entry.is-visible {
+		opacity: 1;
+		transform: translateY(0);
+		}
 
-        /* ------------------------------------------------
-           Version Entry
-           ------------------------------------------------ */
-        .version-entry {
-            display: grid;
-            grid-template-columns: 160px 1fr;
-            gap: 0 var(--space-2xl);
-            margin-bottom: var(--space-2xl);
-            position: relative;
-        }
+		/* ------------------------------------------------
+		Version Entry
+		------------------------------------------------ */
+		.version-entry {
+		display: grid;
+		grid-template-columns: 160px 1fr;
+		gap: 0 var(--space-2xl);
+		margin-bottom: var(--space-2xl);
+		position: relative;
+		}
 
-        /* 縦のタイムライン線 */
-        .version-entry::before {
-            content: '';
-            position: absolute;
-            left: 159px;
-            top: 0;
-            bottom: calc(-1 * var(--space-2xl));
-            width: 1px;
-            background: var(--uchu-border);
-        }
+		/* 縦のタイムライン線 */
+		.version-entry::before {
+		content: '';
+		position: absolute;
+		left: 159px;
+		top: 0;
+		bottom: calc(-1 * var(--space-2xl));
+		width: 1px;
+		background: var(--uchu-border);
+		}
 
-        .version-entry:last-child::before {
-            display: none;
-        }
+		.version-entry:last-child::before {
+		display: none;
+		}
 
-        /* ------------------------------------------------
-           Version Sidebar (左カラム)
-           ------------------------------------------------ */
-        .version-sidebar {
-            text-align: right;
-            padding-right: var(--space-xl);
-            padding-top: 2px;
-            position: relative;
-            flex-shrink: 0;
-        }
+		/* ------------------------------------------------
+		Version Sidebar (左カラム)
+		------------------------------------------------ */
+		.version-sidebar {
+		text-align: right;
+		padding-right: var(--space-xl);
+		padding-top: 2px;
+		position: relative;
+		flex-shrink: 0;
+		}
 
-        /* タイムライン上のドット */
-        .version-sidebar::after {
-            content: '';
-            position: absolute;
-            right: -5px;
-            top: 8px;
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            background: var(--uchu-text-muted);
-            border: 2px solid var(--uchu-bg-light);
-            z-index: 1;
-        }
+		/* タイムライン上のドット */
+		.version-sidebar::after {
+		content: '';
+		position: absolute;
+		right: -5px;
+		top: 8px;
+		width: 9px;
+		height: 9px;
+		border-radius: 50%;
+		background: var(--uchu-text-muted);
+		border: 2px solid var(--uchu-bg-light);
+		z-index: 1;
+		}
 
-        .version-badge {
-            display: inline-block;
-            font-family: var(--font-heading);
-            font-size: 1.05rem;
-            font-weight: 800;
-            color: var(--uchu-text-primary);
-            letter-spacing: 0.03em;
-        }
+		.version-badge {
+		display: inline-block;
+		font-family: var(--font-heading);
+		font-size: 1.05rem;
+		font-weight: 800;
+		color: var(--uchu-text-primary);
+		letter-spacing: 0.03em;
+		}
 
-        .version-badge-link {
-            text-decoration: none;
-            transition: color 0.15s ease;
-        }
+		.version-badge-link {
+		text-decoration: none;
+		transition: color 0.15s ease;
+		}
 
-        .version-badge-link:hover {
-            color: var(--uchu-primary);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-        }
+		.version-badge-link:hover {
+		color: var(--uchu-primary);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+		}
 
-        .version-date {
-            display: block;
-            font-size: 0.72rem;
-            color: var(--uchu-text-muted);
-            margin-top: 4px;
-            letter-spacing: 0.04em;
-        }
+		.version-date {
+		display: block;
+		font-size: 0.72rem;
+		color: var(--uchu-text-muted);
+		margin-top: 4px;
+		letter-spacing: 0.04em;
+		}
 
-        .version-type-tag {
-            display: inline-block;
-            margin-top: 6px;
-            padding: 2px 8px;
-            border-radius: 3px;
-            font-size: 0.65rem;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            border: 1px solid;
-        }
+		.version-type-tag {
+		display: inline-block;
+		margin-top: 6px;
+		padding: 2px 8px;
+		border-radius: 3px;
+		font-size: 0.65rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		border: 1px solid;
+		}
 
-        .type-release  { color: #16a34a; border-color: rgba(22,163,74,0.35); background: rgba(22,163,74,0.08); }
-        .type-beta     { color: #d97706; border-color: rgba(217,119,6,0.35); background: rgba(217,119,6,0.08); }
-        .type-hotfix   { color: #dc2626; border-color: rgba(220,38,38,0.35); background: rgba(220,38,38,0.08); }
-        .type-dev      { color: #6b7280; border-color: rgba(107,114,128,0.35); background: rgba(107,114,128,0.08); }
+		.type-release  { color: #16a34a; border-color: rgba(22,163,74,0.35); background: rgba(22,163,74,0.08); }
+		.type-beta     { color: #d97706; border-color: rgba(217,119,6,0.35); background: rgba(217,119,6,0.08); }
+		.type-hotfix   { color: #dc2626; border-color: rgba(220,38,38,0.35); background: rgba(220,38,38,0.08); }
+		.type-dev      { color: #6b7280; border-color: rgba(107,114,128,0.35); background: rgba(107,114,128,0.08); }
 
-        /* ------------------------------------------------
-           Version Body (右カラム)
-           ------------------------------------------------ */
-        .version-body {
-            padding-bottom: var(--space-xl);
-        }
+		/* ------------------------------------------------
+		Version Body (右カラム)
+		------------------------------------------------ */
+		.version-body {
+		padding-bottom: var(--space-xl);
+		}
 
-        /* ------------------------------------------------
-           Change Groups（カテゴリまとめ表示）
-           ------------------------------------------------ */
-        .change-groups {
-            display: flex;
-            flex-direction: column;
-            gap: var(--space-lg);
-        }
+		/* ------------------------------------------------
+		Change Groups（カテゴリまとめ表示）
+		------------------------------------------------ */
+		.change-groups {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-lg);
+		}
 
-        .change-group {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
+		.change-group {
+		display: flex;
+		flex-direction: column;
+		gap: 4px;
+		}
 
-        .change-group-header {
-            display: inline-flex;
-            align-items: center;
-            gap: var(--space-sm);
-            font-family: var(--font-heading);
-            font-size: 0.7rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 3px 10px;
-            border-radius: 3px;
-            border: 1px solid;
-            align-self: flex-start;
-            margin-bottom: 2px;
-        }
+		.change-group-header {
+		display: inline-flex;
+		align-items: center;
+		gap: var(--space-sm);
+		font-family: var(--font-heading);
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		padding: 3px 10px;
+		border-radius: 3px;
+		border: 1px solid;
+		align-self: flex-start;
+		margin-bottom: 2px;
+		}
 
-        .cat-new    { color: #2563eb; border-color: rgba(37,99,235,0.3); background: rgba(37,99,235,0.08); }
-        .cat-fix    { color: #dc2626; border-color: rgba(220,38,38,0.3); background: rgba(220,38,38,0.08); }
-        .cat-change { color: #d97706; border-color: rgba(217,119,6,0.3); background: rgba(217,119,6,0.08); }
-        .cat-remove { color: #6b7280; border-color: rgba(107,114,128,0.3); background: rgba(107,114,128,0.08); }
-        .cat-caution { color: #b45309; border-color: rgba(180,83,9,0.3); background: rgba(180,83,9,0.08); }
+		.cat-language{ color: #9333ea;border-color: rgba(147,51,234,0.3);background: rgba(147,51,234,0.08); }
+		.cat-new    { color: #2563eb; border-color: rgba(37,99,235,0.3); background: rgba(37,99,235,0.08); }
+		.cat-fix    { color: #dc2626; border-color: rgba(220,38,38,0.3); background: rgba(220,38,38,0.08); }
+		.cat-change { color: #d97706; border-color: rgba(217,119,6,0.3); background: rgba(217,119,6,0.08); }
+		.cat-remove { color: #6b7280; border-color: rgba(107,114,128,0.3); background: rgba(107,114,128,0.08); }
+		.cat-caution { color: #b45309; border-color: rgba(180,83,9,0.3); background: rgba(180,83,9,0.08); }
 
-        .change-items {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
+		.change-items {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+		}
 
-        .change-item {
-            display: flex;
-            align-items: baseline;
-            gap: var(--space-sm);
-            font-size: 0.88rem;
-            color: var(--uchu-text-secondary);
-            line-height: 1.65;
-            padding-left: var(--space-sm);
-        }
+		.change-item {
+		display: flex;
+		align-items: baseline;
+		gap: var(--space-sm);
+		font-size: 0.88rem;
+		color: var(--uchu-text-secondary);
+		line-height: 1.65;
+		padding-left: var(--space-sm);
+		}
 
-        .change-item::before {
-            content: '·';
-            flex-shrink: 0;
-            color: var(--uchu-text-muted);
-            font-size: 1.1rem;
-            line-height: 1.4;
-        }
+		.change-item::before {
+		content: '·';
+		flex-shrink: 0;
+		color: var(--uchu-text-muted);
+		font-size: 1.1rem;
+		line-height: 1.4;
+		}
 
-        /* Caution はブロック表示 */
-        .caution-block {
-            margin-top: 2px;
-            background: rgba(180,83,9,0.06);
-            border: 1px solid rgba(180,83,9,0.2);
-            border-radius: var(--radius-sm);
-            padding: var(--space-md) var(--space-lg);
-        }
+		/* Caution はブロック表示 */
+		.caution-block {
+		margin-top: 2px;
+		background: rgba(180,83,9,0.06);
+		border: 1px solid rgba(180,83,9,0.2);
+		border-radius: var(--radius-sm);
+		padding: var(--space-md) var(--space-lg);
+		}
 
-        .caution-block .change-items {
-            white-space: pre-line;
-            font-size: 0.88rem;
-            color: var(--uchu-text-secondary);
-            line-height: 1.75;
-            padding-left: 0;
-        }
+		.caution-block .change-items {
+		white-space: pre-line;
+		font-size: 0.88rem;
+		color: var(--uchu-text-secondary);
+		line-height: 1.75;
+		padding-left: 0;
+		}
 
-        /* ------------------------------------------------
-           Empty state
-           ------------------------------------------------ */
-        .changelog-empty {
-            text-align: center;
-            padding: var(--space-2xl);
-            color: var(--uchu-text-muted);
-        }
+		/* ------------------------------------------------
+		Empty state
+		------------------------------------------------ */
+		.changelog-empty {
+		text-align: center;
+		padding: var(--space-2xl);
+		color: var(--uchu-text-muted);
+		}
 
-        /* ------------------------------------------------
-           Responsive
-           ------------------------------------------------ */
-        @media (max-width: 600px) {
-            .version-entry {
-                grid-template-columns: 1fr;
-            }
+		/* ------------------------------------------------
+		Responsive
+		------------------------------------------------ */
+		@media (max-width: 600px) {
+		.version-entry {
+		grid-template-columns: 1fr;
+		}
 
-            .version-entry::before {
-                display: none;
-            }
+		.version-entry::before {
+		display: none;
+		}
 
-            .version-sidebar {
-                text-align: left;
-                padding-right: 0;
-                padding-bottom: var(--space-sm);
-                display: flex;
-                align-items: center;
-                gap: var(--space-md);
-                flex-wrap: wrap;
-            }
+		.version-sidebar {
+		text-align: left;
+		padding-right: 0;
+		padding-bottom: var(--space-sm);
+		display: flex;
+		align-items: center;
+		gap: var(--space-md);
+		flex-wrap: wrap;
+		}
 
-            .version-sidebar::after {
-                display: none;
-            }
+		.version-sidebar::after {
+		display: none;
+		}
 
-            .version-date {
-                display: inline;
-                margin-top: 0;
-            }
-        }
-    </style>
+		.version-date {
+		display: inline;
+		margin-top: 0;
+		}
+		}
+	</style>
 </head>
 <body>
     <div id="header"></div>
@@ -299,6 +300,7 @@
         };
 
         const CAT_LABEL = {
+		    language:{ ja: 'Language', en: 'Language' },
             new:     { ja: 'New',      en: 'New'      },
             fix:     { ja: 'Bug Fix',  en: 'Bug Fix'  },
             change:  { ja: 'Change',   en: 'Change'   },
@@ -306,7 +308,7 @@
             caution: { ja: 'Caution',  en: 'Caution'  },
         };
 
-        const CAT_ORDER = ['new', 'change', 'fix', 'remove', 'caution'];
+        const CAT_ORDER = ['language', 'new', 'change', 'fix', 'remove', 'caution'];
 
         function getLang() {
             try { return localStorage.getItem('uchuLang') === 'en' ? 'en' : 'ja'; } catch(e) { return 'ja'; }

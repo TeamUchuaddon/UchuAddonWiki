@@ -10,7 +10,7 @@
     "og_description_home": "The official Wiki for Uchu Addon. Information about the roles is gathered here.",
     "og_title_roles": "Uchu Addon Wiki - Roles",
     "og_title_gallery": "Uchu Addon Wiki - Gallery",
-    "og_title_inquiry": "Uchu Addon Wiki - Contact"
+    "og_title_inquiry": "Uchu Addon Wiki - Inquiry"
   },
   "nav": {
     "home": "Home",
@@ -28,7 +28,7 @@
     "nav_home": "Home",
     "nav_roles": "Roles",
     "nav_gallery": "Gallery",
-    "nav_inquiry": "Contact",
+    "nav_inquiry": "Inquiry",
     "nav_changelog": "Changelog",
     "discover_title": "Discover More",
     "bottom_project": "<strong>Uchu Addon</strong> - Among Us Addon Project",
@@ -40,7 +40,7 @@
     "action_roles_desc": "View all roles",
     "action_gallery_title": "Gallery",
     "action_gallery_desc": "Browse asset resources",
-    "action_inquiry_title": "Contact",
+    "action_inquiry_title": "Inquiry",
     "action_inquiry_desc": "Feedback & requests",
     "action_changelog_title": "Changelog",
     "action_changelog_desc": "Version history",

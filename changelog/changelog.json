@@ -1,459 +1,1048 @@
 {
-  "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: new/change/fix/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
-  "versions": [
+    /*
+    [Template]
     {
-      "version": "1.1.7",
-      "date": "2026-06-06",
-      "type": "hotfix",
-       "change": [
-        {
-          "ja": "NiceDecoratorの使用回数表示のカラーを変更しました。",
-          "en": "Changed the color of NiceDecorator's use count display."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Horseが地中に潜っていてもスキンが表示されてしまう問題を修正しました。",
-          "en": "Fixed an issue where Horse's skin was still visible even while underground."
-        },
-        {
-          "ja": "欠落した翻訳を追加しました。",
-          "en": "Added missing translations."
-        }
-      ]
+        "version": "",
+        "date": "",
+        "type": "",
+        "": [
+            {
+                "ja": "",
+                "en": ""
+            }
+        ]
     },
-    {
-      "version": "1.1.6",
-      "date": "2026-06-05",
-      "type": "hotfix",
-      "fix": [
+
+    */
+
+    "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/new/change/fix/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
+    "versions": [
         {
-          "ja": "Bomberの非有効化爆弾が死後に消えない問題を修正しました。",
-          "en": "Fixed an issue where Bomber's inactive bombs did not disappear after death."
+            "version": "1.3.4a",
+            "date": "2026-09-12",
+            "type": "hotfix",
+            "new": [
+                {
+                    "ja": "TunaModifierに新オプション、TaskStopTimerを追加しました。",
+                    "en": ""
+                }
+            ],
+            "change": [
+                {
+                    "ja": "VisorのUIを変更しました。",
+                    "en": "Updated the Visor UI."
+                }
+            ]
+        },
+        {
+            "version": "1.3.4",
+            "date": "2026-09-11",
+            "type": "release",
+            "change": [
+                {
+                    "ja": "Witchの魔術付与中に会議に入ったら中断するようにしました。",
+                    "en": "Enchantments performed by the Witch are now interrupted when a meeting starts."
+                },
+                {
+                    "ja": "Prosecutorの強制追放での票数をたくさん増やしました。",
+                    "en": "Significantly increased the number of votes required for Prosecutor's forced exile."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Prosecutorが正しく動作しない問題を修正しました。",
+                    "en": "Fixed an issue where Prosecutor did not function correctly."
+                },
+                {
+                    "ja": "Pierrotのサーカスの挙動がおかしい問題を修正しました。",
+                    "en": "Fixed an issue where Pierrot the clown’s behavior in the circus was acting strangely."
+                },
+                {
+                    "ja": "Pierrotのチャレンジ称号が取得できない問題を修正しました。",
+                    "en": "Fixed an issue where the Pierrot challenge title could not be obtained."
+                },
+                {
+                    "ja": "欠落していた翻訳を追加しました。",
+                    "en": "I have added the missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.3.3d",
+            "date": "2026-09-10",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "一部称号が獲得できない問題を修正しました。",
+                    "en": "Fixed an issue where some titles could not be obtained."
+                }
+            ]
+        },
+        {
+            "version": "1.3.3c",
+            "date": "2026-09-10",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Cicadaのイラストをゲーム内にも追加しました。",
+                    "en": "We’ve also added illustrations of Cicada to the game."
+                },
+                {
+                    "ja": "Chicken, Boxer, Aliceに称号を追加しました。",
+                    "en": "Titles have been added for Chicken, Boxer, and Alice."
+                }
+            ]
+        },
+        {
+            "version": "1.3.3b",
+            "date": "2026-08-27",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "セミ（Cicada）を実装しました。",
+                    "en": "A new role, Cicada, has been implemented."
+                }
+            ]
+        },
+        {
+            "version": "1.3.3a",
+            "date": "2026-08-23",
+            "type": "hotfix",
+            "new": [
+                {
+                    "ja": "Sonarに新オプション、RpcBreakAntenna, DeadPositionNoiseを追加しました。",
+                    "en": "Added new options to Sonar: RpcBreakAntenna and DeadPositionNoise."
+                },
+                {
+                    "ja": "Boxerに新オプション、KillButtonLostを追加しました。",
+                    "en": "Added new option to Boxer: KillButtonLost."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Voyagerのパラドックスまでの時間をボタンで確認できるように変更しました。",
+                    "en": "Changed so that you can check the time until Voyager's paradox with a button."
+                }
+            ]
+        },
+        {
+            "version": "1.3.3",
+            "date": "2026-08-22",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、ボクサー（Boxer）を実装しました。",
+                    "en": "A new role, Boxer, has been implemented."
+                }
+            ]
+        },
+        {
+            "version": "1.3.2",
+            "date": "2026-08-20",
+            "type": "release",
+            "fix": [
+                {
+                    "ja": "v18に対応しました。",
+                    "en": "Compatible with v18."
+                },
+                {
+                    "ja": "XinobiのConnectAllVentsのオプションが機能していなかった問題を修正しました。",
+                    "en": "Fixed an issue where Xinobi's ConnectAllVents option was not working."
+                },
+                {
+                    "ja": "Xinobiから役職が変わった際、ベントの接続が切れない場合がある問題を修正しました。",
+                    "en": "Fixed an issue where the vent connection could not be disconnected when changing roles from Xinobi."
+                },
+                {
+                    "ja": "最後の一人になった際、RogueでなくてもRogue勝利になってしまう問題を修正しました。",
+                    "en": "Fixed an issue where when you were the last one standing, you would be awarded a Rogue victory even if you were not a Rogue."
+                }
+            ]
+        },
+        {
+            "version": "1.3.1a",
+            "date": "2026-08-03",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Rogueの勝利ロジック変更が適応できなかった問題を修正しました。",
+                    "en": "Fixed an issue where Rogue's victory logic changes could not be applied."
+                }
+            ]
+        },
+        {
+            "version": "1.3.1",
+            "date": "2026-08-03",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、ピエロ（Pierrot）を実装しました。",
+                    "en": "A new role, Pierrot, has been implemented."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Rogueの勝利ロジックを変更しました。",
+                    "en": "Changed Rogue's victory logic."
+                }
+            ]
+        },
+        {
+            "version": "1.3.0a",
+            "date": "2026-07-28",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "RogueがGuardianを奪えないようにしました。",
+                    "en": "Prevented Rogues from stealing Guardians."
+                },
+                {
+                    "ja": "一部のドキュメントを変更しました。",
+                    "en": "Changed some documentation."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "欠けていた翻訳を追加しました。",
+                    "en": "Added missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.3.0",
+            "date": "2026-07-23",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、イビルガーデナー（EvilGardener）を実装しました。",
+                    "en": "A new role, Evil Gardener, has been implemented."
+                },
+                {
+                    "ja": "新役職、ナイスガーデナー（NiceGardener）を実装しました。",
+                    "en": "A new role, Nice Gardener, has been implemented."
+                },
+                {
+                    "ja": "新パークを12種類実装しました。",
+                    "en": "We have implemented 12 new parks."
+                },
+                {
+                    "ja": "一部役職に称号を追加しました。",
+                    "en": "Added titles to some roles."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Sentinelが情報機器周辺のプレイヤーをキルしてもクールが短縮されない問題を修正しました。",
+                    "en": "Fixed an issue where Sentinel's cooldown would not be reduced when killing players near information equipment"
+                }
+            ]
+        },
+        {
+            "version": "1.2.9d",
+            "date": "2026-07-16",
+            "type": "hotfix",
+            "language": [
+                {
+                    "ja": "英語の仮翻訳を追加しました。",
+                    "en": "Added English provisional translation."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Xinobiの煙を同期するように変更しました。",
+                    "en": "Changed Xinobi smoke to sync."
+                }
+            ]
+        },
+        {
+            "version": "1.2.9c",
+            "date": "2026-07-14",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Eclipseのマークを硬直後に設置するように変更しました。",
+                    "en": "I have modified it so that the Eclipse mark is placed immediately after the freeze effect ends."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "会議開始時、Xinobiの透明化が解除され一瞬見えてしまう問題を修正しました。",
+                    "en": "Fixed an issue where Xinobi’s invisibility would deactivate and become briefly visible at the start of a meeting."
+                }
+            ]
+        },
+        {
+            "version": "1.2.9a & v1.2.9b",
+            "date": "2026-07-12",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Marshallの翻訳を一部変更しました。",
+                    "en": "I have made some changes to the translation of Marshall."
+                },
+                {
+                    "ja": "Deployedが通常配役できてしまう問題を修正しました。",
+                    "en": "Fixed an issue where 'Deployed' could be assigned as a regular role."
+                }
+            ]
+        },
+        {
+            "version": "1.2.9",
+            "date": "2026-07-12",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、マーシャル（Marshall）を実装しました。",
+                    "en": "A new role, Marshall, has been implemented."
+                },
+                {
+                    "ja": "新幽霊役職、ブザー（Buzzer）を実装しました。",
+                    "en": "A new ghost role, Buzzer, has been implemented."
+                },
+                {
+                    "ja": "一部の役職に称号を追加しました。",
+                    "en": "Added titles to some roles."
+                },
+                {
+                    "ja": "Obolusに新オプション「Obolus Breakdown」を追加しました。",
+                    "en": "Added the new option 'Obolus Breakdown' to Obolus."
+                },
+                {
+                    "ja": "Resonanceに新オプション「Color Flash」を追加しました。",
+                    "en": "Added the new option 'Color Flash' to Resonance."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Tuna自身が動けない状態ではゲージが増減しないようにしました。",
+                    "en": "Tuna gauge will not increase or decrease when they are unable to move."
+                },
+                {
+                    "ja": "Tunaのゲージの検知範囲を狭めました。",
+                    "en": "Narrowed the detection range of Tuna gauge."
+                },
+                {
+                    "ja": "Tunaの勝利に必要なゲージ数のオプションの上限を広げました。",
+                    "en": "The upper limit for the gauge-count options required for a Tuna victory has been increased."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Tunaが最初のターン開始時に一定時間自殺タイマーが停止しない問題を修正しました。",
+                    "en": "Fixed an issue where the self-destruct timer for Tuna would not pause for a set duration at the start of the first turn."
+                },
+                {
+                    "ja": "Tunaの自殺タイマー停止中でもゲージが増減する問題を修正しました。",
+                    "en": "Fixed an issue where the gauge would increase or decrease even while Tuna suicide timer was paused."
+                },
+                {
+                    "ja": "Rogue自身がリザルトで勝利者になっていない問題を修正しました。",
+                    "en": "Fixed an issue where Rogue would not appear as the winner in the results screen."
+                },
+                {
+                    "ja": "Chickenのベントへの表示が全プレイヤーに出てしまう問題を修正しました。",
+                    "en": "Fixed an issue where the indicator for Chicken’s vent was visible to all players."
+                },
+                {
+                    "ja": "一部翻訳を追加しました。",
+                    "en": "Some translations have been added."
+                }
+            ]
+        },
+        {
+            "version": "1.2.8c",
+            "date": "2026-07-07",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "アドオンが正常に読み込まれない問題を修正しました。",
+                    "en": "Fixed an issue where the addon was not loading correctly."
+                }
+            ]
+        },
+        {
+            "version": "1.2.8b",
+            "date": "2026-07-07",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Nimrodの選択対象が正しく取得できていなかった問題を修正しました。",
+                    "en": "Fixed an issue where Nimrod was not correctly obtaining its target."
+                }
+            ]
+        },
+        {
+            "version": "1.2.8a",
+            "date": "2026-07-07",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Nimrodに新オプション、「MultiInvolve」を追加しました。",
+                    "en": "Added a new option to Nimrod: MultiInvolve."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Acemateが死後も能力を行使できるようにしました。",
+                    "en": "Made it so that Acemate can use their ability even after death."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Acemateに不要なボタンが残っていた問題を修正しました。",
+                    "en": "Fixed an issue where Acemate had unnecessary buttons remaining."
+                },
+                {
+                    "ja": "Epidemicの破壊ボタンのスプライトが間違っていた問題を修正しました。",
+                    "en": "Fixed an issue where Epidemic's destruction button sprite was incorrect."
+                },
+                {
+                    "ja": "一部の翻訳を見直しました。",
+                    "en": "Reviewed some translations."
+                }
+            ]
+        },
+        {
+            "version": "1.2.8",
+            "date": "2026-07-06",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Nebula on the Ship、v3.4.0.1以降に対応しました。",
+                    "en": "Added support for Nebula on the Ship, v3.4.0.1 and later."
+                }
+            ]
+        },
+        {
+            "version": "1.2.6",
+            "date": "2026-06-28",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Amnesiaの役職引継ぎの際、対象がChickenまたはGardianの場合タスクを追加するようにしました。",
+                    "en": "When Amnesia inherits a role, if the target is Chicken or Gardian, additional tasks will be added."
+                },
+                {
+                    "ja": "Aliceが勝利可能条件を満たしてない時、キルを防げないようにしました。",
+                    "en": "Made it so that Alice cannot be killed if she doesn't meet the victory conditions."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Nebula on the Ship、v3.3.0.5以降に対応しました。",
+                    "en": "Added support for Nebula on the Ship, v3.3.0.5 and later."
+                }
+            ]
+        },
+        {
+            "version": "1.2.5",
+            "date": "2026-06-19",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "バスカーが増殖していた問題を修正しました。",
+                    "en": "Fixed an issue where buskers were proliferating."
+                }
+            ]
+        },
+        {
+            "version": "1.2.4",
+            "date": "2026-06-18",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "バージョン表記が更新されていなかった問題を修正",
+                    "en": "Fixed an issue where version information was not being updated."
+                }
+            ]
+        },
+        {
+            "version": "1.2.3",
+            "date": "2026-06-17",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "タスクターン中にチャットボタンが表示されていた問題を修正しました。",
+                    "en": "Fixed an issue where the chat button was displayed during task turns."
+                }
+            ]
+        },
+        {
+            "version": "1.2.2",
+            "date": "2026-06-16",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Rogueが能力を奪えない問題を修正しました。",
+                    "en": "Fixed an issue where Rogue could not steal abilities."
+                },
+                {
+                    "ja": "Shamanで他プレイヤーのタスク完了でも部屋が再抽選されてしまう問題を修正しました。",
+                    "en": "Fixed an issue where Shaman's room would reset even when other players completed tasks."
+                }
+            ]
+        },
+        {
+            "version": "1.2.1",
+            "date": "2026-06-14",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Slimeの能力使用中に、拡大・縮小ボタンのみクールダウンが止まるようにしました。",
+                    "en": "Made it so that only the enlarge/shrink buttons stop cooldown while using Slime's ability."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Jizoが配役画面に表示されない問題を修正しました。",
+                    "en": "Fixed an issue where Jizo was not displaying in the role assignment screen."
+                }
+            ]
+        },
+        {
+            "version": "1.2.0",
+            "date": "2026-06-13",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Hypersawを実装しました。",
+                    "en": "A new role, Hypersaw, has been implemented."
+                },
+                {
+                    "ja": "Mistを実装しました。",
+                    "en": "A new role, Mist, has been implemented."
+                },
+                {
+                    "ja": "Jizoを実装しました。",
+                    "en": "A new role, Jizo, has been implemented."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Decoratorのフィルターからスペクトラムを消しました。",
+                    "en": "Removed spectrum from Decorator's filters."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Bomberの自爆クールダウンが適応できない問題を修正しました。",
+                    "en": "Fixed an issue where Bomber's self-destruct cooldown was not working."
+                }
+            ]
+        },
+        {
+            "version": "1.1.9",
+            "date": "2026-06-11",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "UchuAddonを導入しているとカノンで吹き飛ばされた時壁に引っかかる問題を修正しました。",
+                    "en": "Fixed an issue where players would get stuck on walls when blown away by the cannon while UchuAddon was installed."
+                },
+                {
+                    "ja": "Seed勝利時、全プレイヤーが勝利してしまう問題を修正しました。",
+                    "en": "Fixed an issue where Seed's victory caused all players to win."
+                },
+                {
+                    "ja": "Decoratorが役職を配れない問題を修正しました。",
+                    "en": "Fixed an issue where Decorator could not assign roles."
+                }
+            ]
+        },
+        {
+            "version": "1.1.8",
+            "date": "2026-06-10",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Decoratorのフィルターを保存されるようにしました。",
+                    "en": "Made it so that Decorator filters are saved."
+                },
+                {
+                    "ja": "Enchanterの勝利までの回数を左下に記載するように変更しました。",
+                    "en": "Changed Enchanter to display the number of wins remaining in the bottom left corner."
+                },
+                {
+                    "ja": "Triggerの矢印にプレイヤーアイコンを表示しないようにしました。",
+                    "en": "Changed Trigger to not display player icons on the arrow."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Citrusの役職が変わっても柑橘状態がリセットされない問題を修正しました。",
+                    "en": "Fixed an issue where Citrus's citrus state did not reset even when the role changed."
+                },
+                {
+                    "ja": "NiceDecoratorの使用回数がインポスター版の表示になっている問題を修正しました。",
+                    "en": "Fixed an issue where NiceDecorator's use count was displaying as the Imposter version."
+                },
+                {
+                    "ja": "Enchanterの能力回数が通常より多く減る問題を修正しました。",
+                    "en": "Fixed an issue where Enchanter's ability count decreased more than normal."
+                },
+                {
+                    "ja": "Shamanの降霊部屋が他プレイヤーのタスク完了でもリセットされる問題を修正しました。",
+                    "en": "Fixed an issue where Shaman's spirit room would reset even when other players completed tasks."
+                },
+                {
+                    "ja": "Triggerの解析結果の翻訳が欠けていた問題を修正しました。",
+                    "en": "Fixed an issue where Trigger's analysis results were missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.1.7",
+            "date": "2026-06-06",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "NiceDecoratorの使用回数表示のカラーを変更しました。",
+                    "en": "Changed the color of NiceDecorator's use count display."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Horseが地中に潜っていてもスキンが表示されてしまう問題を修正しました。",
+                    "en": "Fixed an issue where Horse's skin was still visible even while underground."
+                },
+                {
+                    "ja": "欠落した翻訳を追加しました。",
+                    "en": "Added missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.1.6",
+            "date": "2026-06-05",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Bomberの非有効化爆弾が死後に消えない問題を修正しました。",
+                    "en": "Fixed an issue where Bomber's inactive bombs did not disappear after death."
+                }
+            ]
+        },
+        {
+            "version": "1.1.5",
+            "date": "2026-06-05",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Triggerが解析したベントを誰かが使うと即座にフラッシュで通知を受け取るようにしました。",
+                    "en": "Trigger now receives an immediate flash notification when an analyzed vent is used."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Horse Testament Forensicsが配役画面に表示されない問題を修正しました。",
+                    "en": "Fixed an issue where Horse, Testament, and Forensics did not appear on the role assignment screen."
+                },
+                {
+                    "ja": "Testamentを所持していても名前の横にマークが出ない問題を修正しました。",
+                    "en": "Fixed an issue where the mark did not appear next to the name even when holding a Testament."
+                }
+            ]
+        },
+        {
+            "version": "1.1.4",
+            "date": "2026-06-04",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Bomberを実装しました。",
+                    "en": "A new role, Bomber, has been implemented."
+                },
+                {
+                    "ja": "Acamateを実装しました。",
+                    "en": "Added Acamate."
+                },
+                {
+                    "ja": "Horseを実装しました。",
+                    "en": "Added Horse."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Admiralで自身の追放を防げない問題を修正しました。",
+                    "en": "Fixed an issue where Admiral could not prevent their own ejection."
+                }
+            ]
+        },
+        {
+            "version": "1.1.3",
+            "date": "2026-06-02",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "メインメニューに各種リンクを追加しました。",
+                    "en": "Added various links to the main menu."
+                },
+                {
+                    "ja": "# Discordサーバー開設！<br>メインメニューにYoutube Twitter Wiki Discordの4つのリンクを追加しました。 UchuAdddonの公式ディスコ―ドサーバーが作成されました。バグ報告・提案等専用のサーバーです。（交流用のチャンネルなどはありません。）ゲーム内リンクからご参加ください！",
+                    "en": "# Discord Server Now Open!<br>Added four links to the main menu: YouTube, Twitter, Wiki, and Discord. The official UchuAddon Discord server has been created. This is a dedicated server for bug reports and suggestions (there are no general chat channels). Please join via the in-game link!"
+                }
+            ]
+        },
+        {
+            "version": "1.1.2",
+            "date": "2026-05-29",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "一部の役職でスナッチャーに能力を取られてもボタンが壊れない問題を修正しました。",
+                    "en": "Fixed an issue where the ability button would not break for certain roles even after their ability was stolen by Snatcher."
+                }
+            ]
+        },
+        {
+            "version": "1.1.1",
+            "date": "2026-05-28",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Chickenの恐怖死（投票）を削除しました。",
+                    "en": "Removed the ability for Chicken to die of fright from voting."
+                },
+                {
+                    "ja": "Bettorのメニューを開いた状態で会議に入ると動けなくなる問題を修正しました。",
+                    "en": "Fixed an issue where users would become unable to move when joining a meeting with the Bettor menu open."
+                }
+            ]
+        },
+        {
+            "version": "1.1.0",
+            "date": "2026-05-23",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Prosecutorをリワークしました。",
+                    "en": "Reworked Prosecutor."
+                },
+                {
+                    "ja": "Monitorにオプションを追加しました。",
+                    "en": "Added new options for Monitor."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Polarisのタスク消費オプションがoffでも幻視使用にタスクが必要な問題を修正しました。",
+                    "en": "Fixed an issue where tasks were still required to use the ability even when the Polaris task consumption option was turned off."
+                },
+                {
+                    "ja": "Chickenが存在していると毎会議追加追放者の表示が出る問題を修正しました。",
+                    "en": "Fixed an issue where the extra eject message appeared during every meeting if Chicken was present."
+                }
+            ]
+        },
+        {
+            "version": "1.0.9",
+            "date": "2026-05-17",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新第三陣営「ローグ / Rogue」を実装しました。",
+                    "en": "A new role, Rogue, has been implemented."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Triggerのベント同期間隔を速くしました。",
+                    "en": "Shortened the vent synchronization interval for Trigger."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Witchのマークが正しくリセットされない問題を修正しました。",
+                    "en": "Fixed an issue where Admiral was not functioning correctly."
+                },
+                {
+                    "ja": "Bakeryのマークが正しくリセットされない問題を修正しました",
+                    "en": "Fixed an issue where Bakery's mark did not reset correctly."
+                },
+                {
+                    "ja": "Sentinelがポーラスマップ改造に対応してない問題を修正しました。",
+                    "en": "Fixed an issue where Sentinel was not compatible with the modified Polus map."
+                }
+            ]
+        },
+        {
+            "version": "1.0.9",
+            "date": "2026-05-9",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "マップ改造を追加しました。",
+                    "en": "Added map modifications."
+                }
+            ]
+        },
+        {
+            "version": "1.0.7",
+            "date": "2026-05-8",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Visorの能力使用条件の不具合を修正しました。",
+                    "en": "Fixed an issue with Visor's ability activation conditions."
+                }
+            ]
+        },
+        {
+            "version": "1.0.6",
+            "date": "2026-05-8",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Creditを変更しました。",
+                    "en": "Updated the credits."
+                },
+                {
+                    "ja": "Visorのオプションの単位を変更しました。",
+                    "en": "Updated the units for Visor options."
+                },
+                {
+                    "ja": "Polarisの結果UIのサイズを変更しました。",
+                    "en": "Adjusted the UI size for Polaris results."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Admiralが正常に動作していない問題を修正しました。",
+                    "en": "Fixed an issue where Admiral was not functioning correctly."
+                },
+                {
+                    "ja": "Prosecuterが正常に動作していない問題を修正しました。",
+                    "en": "Fixed an issue where Prosecutor was not functioning correctly."
+                },
+                {
+                    "ja": "Visorのアドミンがタスク中も使える問題を修正しました。",
+                    "en": "Fixed an issue where Visor could use the admin map while performing tasks."
+                },
+                {
+                    "ja": "Resonanceのキルフラッシュが全プレイヤーに見える問題を修正しました。",
+                    "en": "Fixed an issue where Resonance's kill flash was visible to all players."
+                }
+            ]
+        },
+        {
+            "version": "1.0.5",
+            "date": "2026-04-29",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Novaの効果音の音量を調整しました",
+                    "en": "Adjusted the volume of Nova's sound effects"
+                },
+                {
+                    "ja": "Triggerのベントの更新間隔を速くしました",
+                    "en": "Increased the vent update frequency for Trigger"
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "死因が正しく表示されない問題を修正しました",
+                    "en": "Fixed an issue where the cause of death was not displayed correctly"
+                },
+                {
+                    "ja": "Magicianの交換対象に死者が含まれている問題を修正しました",
+                    "en": "Fixed an issue where dead players were included in Magician's swap targets"
+                },
+                {
+                    "ja": "Chickenの錯乱死のタイマーが会議中も進行する問題を修正しました",
+                    "en": "Fixed an issue where Chicken's confusion death timer continued during meetings"
+                },
+                {
+                    "ja": "Kunoichiのクナイが役職が変わった際に消えない問題を修正しました",
+                    "en": "Fixed an issue where Kunoichi's kunai did not disappear when the role changed"
+                },
+                {
+                    "ja": "Novaの星砲が役職が変わった際に消えない問題を修正しました",
+                    "en": "Fixed an issue where Nova's star cannon did not disappear when the role changed"
+                },
+                {
+                    "ja": "Kunoichiのドキュメントに足りない画像があった問題を修正しました",
+                    "en": "Fixed an issue where images were missing from Kunoichi's documentation"
+                },
+                {
+                    "ja": "足りない翻訳を追加しました",
+                    "en": "Added missing translations"
+                }
+            ]
+        },
+        {
+            "version": "1.0.4",
+            "date": "2026-04-27",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "報告画面をリニューアルしました",
+                    "en": "Renewed the report screen"
+                },
+                {
+                    "ja": "SerialKillerの自殺ボタンが有効な場合、キーショートカットを表示するようにしました",
+                    "en": "The key shortcut is now shown when SerialKiller's suicide button is enabled"
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "会議開始直前にXinobiの変化が解けてしまう問題を修正しました",
+                    "en": "Fixed an issue where Xinobi's transformation was cancelled just before a meeting started"
+                },
+                {
+                    "ja": "Chickenのリザルトが正常ではない問題を修正しました",
+                    "en": "Fixed an issue where Chicken's result was incorrect"
+                },
+                {
+                    "ja": "Enchanterが勝利できない問題を修正しました",
+                    "en": "Fixed an issue where Enchanter could not win"
+                },
+                {
+                    "ja": "Tunaが勝利できない問題を修正しました",
+                    "en": "Fixed an issue where Tuna could not win"
+                },
+                {
+                    "ja": "Baphometのゲージがマイナスの値に行く場合がある問題を修正しました",
+                    "en": "Fixed an issue where Baphomet's gauge could go negative"
+                },
+                {
+                    "ja": "Kunoichiの証拠が残らない問題を修正しました",
+                    "en": "Fixed an issue where Kunoichi's evidence was not left behind"
+                },
+                {
+                    "ja": "Kunoichiの透明化クールダウンが正常に動作していなかった問題を修正しました",
+                    "en": "Fixed an issue where Kunoichi's invisibility cooldown was not working correctly"
+                },
+                {
+                    "ja": "SerialKillerがキルをしていなくても会議終了時にタイマーがスタートしてしまう問題を修正しました",
+                    "en": "Fixed an issue where SerialKiller's timer started after a meeting even without a kill"
+                }
+            ]
+        },
+        {
+            "version": "1.0.3",
+            "date": "2026-04-25",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Chickenの恐怖死を、追加追放者として扱うようにしました",
+                    "en": "Chicken's fear death is now treated as an additional exile"
+                },
+                {
+                    "ja": "Novaの効果音のボリュームを変更しました",
+                    "en": "Adjusted the volume of Nova's sound effects"
+                },
+                {
+                    "ja": "Novaの当たり判定を調整しました",
+                    "en": "Adjusted Nova's hit detection"
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "ニンニクの範囲が可視化されない問題を修正",
+                    "en": "Fixed an issue where Garlic's range was not visible"
+                },
+                {
+                    "ja": "Novaがベントに入った際、装備していなくてもクールがリセットされてしまう問題を修正",
+                    "en": "Fixed an issue where Nova's cooldown reset when entering a vent even without the ability equipped"
+                },
+                {
+                    "ja": "Novaで、クール同期のオプションがoffでもクールがリセットされてしまう問題を修正",
+                    "en": "Fixed an issue where Nova's cooldown reset even when the sync option was off"
+                },
+                {
+                    "ja": "Guestが付いていても、Alertなどのポータブルボタンを押せる問題を修正",
+                    "en": "Fixed an issue where portable buttons such as Alert could be pressed even with Guest assigned"
+                },
+                {
+                    "ja": "パンや魔術の会議マークがメニュー上にも表示される問題を修正",
+                    "en": "Fixed an issue where meeting marks for Bread and Magic appeared in the menu"
+                },
+                {
+                    "ja": "Moiraで、ボタンが押せないオプションがonだと全員が押せなくなる問題を修正",
+                    "en": "Fixed an issue where Moira's \"button disabled\" option prevented everyone from pressing buttons"
+                },
+                {
+                    "ja": "Sonarのアンテナの見た目に関する問題を修正",
+                    "en": "Fixed a visual issue with Sonar's antenna"
+                },
+                {
+                    "ja": "Chickenのリザルトが一致しない場合がある問題を修正",
+                    "en": "Fixed an issue where Chicken's result could be inconsistent"
+                },
+                {
+                    "ja": "欠けていた翻訳を追加しました",
+                    "en": "Added missing translations"
+                }
+            ],
+            "caution": {
+                "ja": "微調整アップデートに伴い、自動ダウンロードされるファイル名を変更しました。\n今後は「[M55]UchuAddon.zip」を正式名称として使用します。\nお手数をおかけしますが、旧ファイルである「[M55]UchuAddon.Ver-1.0.2.zip」は削除（破棄）していただきますよう、お願いいたします。",
+                "en": "With this minor update, the auto-download filename has been changed.\nThe new official filename is \"[M55]UchuAddon.zip\".\nPlease delete the old file \"[M55]UchuAddon.Ver-1.0.2.zip\"."
+            }
+        },
+        {
+            "version": "1.0.2",
+            "date": "2026-04-25",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Novaのキルクール同期オプションが表示されていなかった問題を修正",
+                    "en": "Fixed an issue where Nova's kill cooldown sync option was not displayed"
+                }
+            ]
+        },
+        {
+            "version": "1.0.1",
+            "date": "2026-04-24",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "動作しない問題を修正",
+                    "en": "Fixed an issue where the addon did not function"
+                },
+                {
+                    "ja": "Serial Killerにマッドメイト化がある問題を修正",
+                    "en": "Fixed an issue where Serial Killer had a Madmate conversion"
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Novaのキルクール同期をキル時にも適用しました",
+                    "en": "Nova's kill cooldown sync now also applies on kill"
+                }
+            ]
+        },
+        {
+            "version": "1.0.0",
+            "date": "2026-04-24",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Ver.1 正式リリース",
+                    "en": "Ver.1 official release"
+                }
+            ]
+        },
+        {
+            "version": "β1.0.0",
+            "date": "2025-11-09",
+            "type": "beta",
+            "new": [
+                {
+                    "ja": "限定ベータテスターによる動作確認を開始",
+                    "en": "Limited beta testing has begun with selected testers"
+                }
+            ]
+        },
+        {
+            "version": "α0.0.1",
+            "date": "2025-11-04",
+            "type": "dev",
+            "new": [
+                {
+                    "ja": "UchuAddonプロジェクトの開発を開始",
+                    "en": "Development of the Uchu Addon project has begun"
+                }
+            ]
         }
-      ]
-    },
-    {
-      "version": "1.1.5",
-      "date": "2026-06-05",
-      "type": "hotfix",
-       "change": [
-        {
-          "ja": "Triggerが解析したベントを誰かが使うと即座にフラッシュで通知を受け取るようにしました。",
-          "en": "Trigger now receives an immediate flash notification when an analyzed vent is used."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Horse Testament Forensicsが配役画面に表示されない問題を修正しました。",
-          "en": "Fixed an issue where Horse, Testament, and Forensics did not appear on the role assignment screen."
-        },
-        {
-          "ja": "Testamentを所持していても名前の横にマークが出ない問題を修正しました。",
-          "en": "Fixed an issue where the mark did not appear next to the name even when holding a Testament."
-        }
-      ]
-    },
-    {
-      "version": "1.1.4",
-      "date": "2026-06-04",
-      "type": "release",
-       "new": [
-        {
-          "ja": "Bomberを実装しました。",
-          "en": "Added Bomber."
-        },
-        {
-          "ja": "Acamateを実装しました。",
-          "en": "Added Acamate."
-        },
-        {
-          "ja": "Horseを実装しました。",
-          "en": "Added Horse."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Admiralで自身の追放を防げない問題を修正しました。",
-          "en": "Fixed an issue where Admiral could not prevent their own ejection."
-        }
-      ]
-    },
-    {
-      "version": "1.1.3",
-      "date": "2026-06-02",
-      "type": "release",
-       "new": [
-        {
-          "ja": "メインメニューに各種リンクを追加しました。",
-          "en": "Added various links to the main menu."
-        },
-        {
-          "ja": "# Discordサーバー開設！<br>メインメニューにYoutube Twitter Wiki Discordの4つのリンクを追加しました。 UchuAdddonの公式ディスコ―ドサーバーが作成されました。バグ報告・提案等専用のサーバーです。（交流用のチャンネルなどはありません。）ゲーム内リンクからご参加ください！",
-          "en": "# Discord Server Now Open!<br>Added four links to the main menu: YouTube, Twitter, Wiki, and Discord. The official UchuAddon Discord server has been created. This is a dedicated server for bug reports and suggestions (there are no general chat channels). Please join via the in-game link!"
-        }
-      ]
-    },
-    {
-      "version": "1.1.2",
-      "date": "2026-05-29",
-      "type": "hotfix",
-      "fix": [
-        {
-          "ja": "一部の役職でスナッチャーに能力を取られてもボタンが壊れない問題を修正しました。",
-          "en": "Fixed an issue where the ability button would not break for certain roles even after their ability was stolen by Snatcher."
-        }
-      ]
-    },
-    {
-      "version": "1.1.1",
-      "date": "2026-05-28",
-      "type": "hotfix",
-      "change": [
-        {
-          "ja": "Chickenの恐怖死（投票）を削除しました。",
-          "en": "Removed the ability for Chicken to die of fright from voting."
-        },
-        {
-          "ja": "Bettorのメニューを開いた状態で会議に入ると動けなくなる問題を修正しました。",
-          "en": "Fixed an issue where users would become unable to move when joining a meeting with the Bettor menu open."
-        }
-      ]
-    },
-    {
-      "version": "1.1.0",
-      "date": "2026-05-23",
-      "type": "release",
-       "new": [
-        {
-          "ja": "Prosecutorをリワークしました。",
-          "en": "Reworked Prosecutor."
-        },
-        {
-          "ja": "Monitorにオプションを追加しました。",
-          "en": "Added new options for Monitor."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Polarisのタスク消費オプションがoffでも幻視使用にタスクが必要な問題を修正しました。",
-          "en": "Fixed an issue where tasks were still required to use the ability even when the Polaris task consumption option was turned off."
-        },
-        {
-          "ja": "Chickenが存在していると毎会議追加追放者の表示が出る問題を修正しました。",
-          "en": "Fixed an issue where the extra eject message appeared during every meeting if Chicken was present."
-        }
-      ]
-    },
-    {
-      "version": "1.0.9",
-      "date": "2026-05-17",
-      "type": "release",
-       "new": [
-        {
-          "ja": "新第三陣営「ローグ / Rogue」を実装しました。",
-          "en": "Added a new neutral role: Rogue."
-        }
-      ],
-      "change": [
-        {
-          "ja": "Triggerのベント同期間隔を速くしました。",
-          "en": "Shortened the vent synchronization interval for Trigger."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Witchのマークが正しくリセットされない問題を修正しました。",
-          "en": "Fixed an issue where Admiral was not functioning correctly."
-        },
-        {
-          "ja": "Bakeryのマークが正しくリセットされない問題を修正しました",
-          "en": "Fixed an issue where Bakery's mark did not reset correctly."
-        },
-        {
-          "ja": "Sentinelがポーラスマップ改造に対応してない問題を修正しました。",
-          "en": "Fixed an issue where Sentinel was not compatible with the modified Polus map."
-        }
-      ]
-    },
-    {
-      "version": "1.0.9",
-      "date": "2026-05-9",
-      "type": "release",
-       "new": [
-        {
-          "ja": "マップ改造を追加しました。",
-          "en": "Added map modifications."
-        }
-      ]
-    },
-    {
-      "version": "1.0.7",
-      "date": "2026-05-8",
-      "type": "hotfix",
-      "fix": [
-        {
-          "ja": "Visorの能力使用条件の不具合を修正しました。",
-          "en": "Fixed an issue with Visor's ability activation conditions."
-        }
-      ]
-    },
-    {
-      "version": "1.0.6",
-      "date": "2026-05-8",
-      "type": "hotfix",
-      "change": [
-        {
-          "ja": "Creditを変更しました。",
-          "en": "Updated the credits."
-        },
-        {
-          "ja": "Visorのオプションの単位を変更しました。",
-          "en": "Updated the units for Visor options."
-        },
-        {
-          "ja": "Polarisの結果UIのサイズを変更しました。",
-          "en": "Adjusted the UI size for Polaris results."
-        }
-      ],
-      "fix": [
-        {
-          "ja": "Admiralが正常に動作していない問題を修正しました。",
-          "en": "Fixed an issue where Admiral was not functioning correctly."
-        },
-        {
-          "ja": "Prosecuterが正常に動作していない問題を修正しました。",
-          "en": "Fixed an issue where Prosecutor was not functioning correctly."
-        },
-        {
-          "ja": "Visorのアドミンがタスク中も使える問題を修正しました。",
-          "en": "Fixed an issue where Visor could use the admin map while performing tasks."
-        },
-        {
-          "ja": "Resonanceのキルフラッシュが全プレイヤーに見える問題を修正しました。",
-          "en": "Fixed an issue where Resonance's kill flash was visible to all players."
-        }
-      ]
-    },
-    {
-      "version": "1.0.5",
-      "date": "2026-04-29",
-      "type": "hotfix",
-      "change": [
-        {
-          "ja": "Novaの効果音の音量を調整しました",
-          "en": "Adjusted the volume of Nova's sound effects"
-        },
-        {
-          "ja": "Triggerのベントの更新間隔を速くしました",
-          "en": "Increased the vent update frequency for Trigger"
-        }
-      ],
-      "fix": [
-        {
-          "ja": "死因が正しく表示されない問題を修正しました",
-          "en": "Fixed an issue where the cause of death was not displayed correctly"
-        },
-        {
-          "ja": "Magicianの交換対象に死者が含まれている問題を修正しました",
-          "en": "Fixed an issue where dead players were included in Magician's swap targets"
-        },
-        {
-          "ja": "Chickenの錯乱死のタイマーが会議中も進行する問題を修正しました",
-          "en": "Fixed an issue where Chicken's confusion death timer continued during meetings"
-        },
-        {
-          "ja": "Kunoichiのクナイが役職が変わった際に消えない問題を修正しました",
-          "en": "Fixed an issue where Kunoichi's kunai did not disappear when the role changed"
-        },
-        {
-          "ja": "Novaの星砲が役職が変わった際に消えない問題を修正しました",
-          "en": "Fixed an issue where Nova's star cannon did not disappear when the role changed"
-        },
-        {
-          "ja": "Kunoichiのドキュメントに足りない画像があった問題を修正しました",
-          "en": "Fixed an issue where images were missing from Kunoichi's documentation"
-        },
-        {
-          "ja": "足りない翻訳を追加しました",
-          "en": "Added missing translations"
-        }
-      ]
-    },
-    {
-      "version": "1.0.4",
-      "date": "2026-04-27",
-      "type": "hotfix",
-      "change": [
-        {
-          "ja": "報告画面をリニューアルしました",
-          "en": "Renewed the report screen"
-        },
-        {
-          "ja": "SerialKillerの自殺ボタンが有効な場合、キーショートカットを表示するようにしました",
-          "en": "The key shortcut is now shown when SerialKiller's suicide button is enabled"
-        }
-      ],
-      "fix": [
-        {
-          "ja": "会議開始直前にXinobiの変化が解けてしまう問題を修正しました",
-          "en": "Fixed an issue where Xinobi's transformation was cancelled just before a meeting started"
-        },
-        {
-          "ja": "Chickenのリザルトが正常ではない問題を修正しました",
-          "en": "Fixed an issue where Chicken's result was incorrect"
-        },
-        {
-          "ja": "Enchanterが勝利できない問題を修正しました",
-          "en": "Fixed an issue where Enchanter could not win"
-        },
-        {
-          "ja": "Tunaが勝利できない問題を修正しました",
-          "en": "Fixed an issue where Tuna could not win"
-        },
-        {
-          "ja": "Baphometのゲージがマイナスの値に行く場合がある問題を修正しました",
-          "en": "Fixed an issue where Baphomet's gauge could go negative"
-        },
-        {
-          "ja": "Kunoichiの証拠が残らない問題を修正しました",
-          "en": "Fixed an issue where Kunoichi's evidence was not left behind"
-        },
-        {
-          "ja": "Kunoichiの透明化クールダウンが正常に動作していなかった問題を修正しました",
-          "en": "Fixed an issue where Kunoichi's invisibility cooldown was not working correctly"
-        },
-        {
-          "ja": "SerialKillerがキルをしていなくても会議終了時にタイマーがスタートしてしまう問題を修正しました",
-          "en": "Fixed an issue where SerialKiller's timer started after a meeting even without a kill"
-        }
-      ]
-    },
-    {
-      "version": "1.0.3",
-      "date": "2026-04-25",
-      "type": "hotfix",
-      "change": [
-        {
-          "ja": "Chickenの恐怖死を、追加追放者として扱うようにしました",
-          "en": "Chicken's fear death is now treated as an additional exile"
-        },
-        {
-          "ja": "Novaの効果音のボリュームを変更しました",
-          "en": "Adjusted the volume of Nova's sound effects"
-        },
-        {
-          "ja": "Novaの当たり判定を調整しました",
-          "en": "Adjusted Nova's hit detection"
-        }
-      ],
-      "fix": [
-        {
-          "ja": "ニンニクの範囲が可視化されない問題を修正",
-          "en": "Fixed an issue where Garlic's range was not visible"
-        },
-        {
-          "ja": "Novaがベントに入った際、装備していなくてもクールがリセットされてしまう問題を修正",
-          "en": "Fixed an issue where Nova's cooldown reset when entering a vent even without the ability equipped"
-        },
-        {
-          "ja": "Novaで、クール同期のオプションがoffでもクールがリセットされてしまう問題を修正",
-          "en": "Fixed an issue where Nova's cooldown reset even when the sync option was off"
-        },
-        {
-          "ja": "Guestが付いていても、Alertなどのポータブルボタンを押せる問題を修正",
-          "en": "Fixed an issue where portable buttons such as Alert could be pressed even with Guest assigned"
-        },
-        {
-          "ja": "パンや魔術の会議マークがメニュー上にも表示される問題を修正",
-          "en": "Fixed an issue where meeting marks for Bread and Magic appeared in the menu"
-        },
-        {
-          "ja": "Moiraで、ボタンが押せないオプションがonだと全員が押せなくなる問題を修正",
-          "en": "Fixed an issue where Moira's \"button disabled\" option prevented everyone from pressing buttons"
-        },
-        {
-          "ja": "Sonarのアンテナの見た目に関する問題を修正",
-          "en": "Fixed a visual issue with Sonar's antenna"
-        },
-        {
-          "ja": "Chickenのリザルトが一致しない場合がある問題を修正",
-          "en": "Fixed an issue where Chicken's result could be inconsistent"
-        },
-        {
-          "ja": "欠けていた翻訳を追加しました",
-          "en": "Added missing translations"
-        }
-      ],
-      "caution": {
-        "ja": "微調整アップデートに伴い、自動ダウンロードされるファイル名を変更しました。\n今後は「[M55]UchuAddon.zip」を正式名称として使用します。\nお手数をおかけしますが、旧ファイルである「[M55]UchuAddon.Ver-1.0.2.zip」は削除（破棄）していただきますよう、お願いいたします。",
-        "en": "With this minor update, the auto-download filename has been changed.\nThe new official filename is \"[M55]UchuAddon.zip\".\nPlease delete the old file \"[M55]UchuAddon.Ver-1.0.2.zip\"."
-      }
-    },
-    {
-      "version": "1.0.2",
-      "date": "2026-04-25",
-      "type": "hotfix",
-      "fix": [
-        {
-          "ja": "Novaのキルクール同期オプションが表示されていなかった問題を修正",
-          "en": "Fixed an issue where Nova's kill cooldown sync option was not displayed"
-        }
-      ]
-    },
-    {
-      "version": "1.0.1",
-      "date": "2026-04-24",
-      "type": "hotfix",
-      "fix": [
-        {
-          "ja": "動作しない問題を修正",
-          "en": "Fixed an issue where the addon did not function"
-        },
-        {
-          "ja": "Serial Killerにマッドメイト化がある問題を修正",
-          "en": "Fixed an issue where Serial Killer had a Madmate conversion"
-        }
-      ],
-      "change": [
-        {
-          "ja": "Novaのキルクール同期をキル時にも適用しました",
-          "en": "Nova's kill cooldown sync now also applies on kill"
-        }
-      ]
-    },
-    {
-      "version": "1.0.0",
-      "date": "2026-04-24",
-      "type": "release",
-      "new": [
-        {
-          "ja": "Ver.1 正式リリース",
-          "en": "Ver.1 official release"
-        }
-      ]
-    },
-    {
-      "version": "β1.0.0",
-      "date": "2025-11-09",
-      "type": "beta",
-      "new": [
-        {
-          "ja": "限定ベータテスターによる動作確認を開始",
-          "en": "Limited beta testing has begun with selected testers"
-        }
-      ]
-    },
-    {
-      "version": "α0.0.1",
-      "date": "2025-11-04",
-      "type": "dev",
-      "new": [
-        {
-          "ja": "UchuAddonプロジェクトの開発を開始",
-          "en": "Development of the Uchu Addon project has begun"
-        }
-      ]
-    }
-  ]
+    ]
 }
