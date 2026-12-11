@@ -108,24 +108,6 @@
   },
   "inquiry": {
     "section_title": "Inquiry",
-    "lead": "ご質問やご要望があればお気軽にご連絡ください。",
-    "label_category": "カテゴリー (必須)",
-    "placeholder_category": "選択してください",
-    "category_bug": "バグ報告",
-    "category_request": "リクエスト",
-    "category_feedback": "感想",
-    "label_name": "お名前 (任意)",
-    "placeholder_name": "匿名でも結構です",
-    "label_message": "内容 (必須)",
-    "placeholder_message": "お問い合わせ内容を入力してください...",
-    "submit": "送信する",
-    "submitting": "送信中...",
-    "success": "送信が完了しました。ありがとうございます！",
-    "error_category_required": "カテゴリーと内容を入力してください",
-    "error_cooldown_prefix": "スパム防止のため、あと",
-    "error_cooldown_suffix": "秒お待ちください",
-    "error_inappropriate": "不適切な内容が含まれているため送信できません",
-    "error_failed": "送信に失敗しました",
-    "error_generic": "エラーが発生しました。もう一度お試しください。"
+    "lead": "現在、お問い合わせフォームは利用できません。\n代わりに、Discordサーバーのチケットでお問い合わせください。"
   }
 }

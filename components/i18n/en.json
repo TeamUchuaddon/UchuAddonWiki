@@ -16,7 +16,7 @@
     "home": "Home",
     "roles": "Roles",
     "gallery": "Gallery",
-    "inquiry": "Contact",
+    "inquiry": "Inquiry",
     "changelog": "Changelog",
     "theme_toggle_aria": "Toggle dark mode",
     "lang_switch_aria": "Switch language"
@@ -106,26 +106,8 @@
     "empty": "No history yet",
     "load_error": "Failed to load"
   },
-  "inquiry": {
-    "section_title": "Inquiry",
-    "lead": "Feel free to contact us with any questions or requests.",
-    "label_category": "Category (required)",
-    "placeholder_category": "Please select",
-    "category_bug": "Bug report",
-    "category_request": "Request",
-    "category_feedback": "Feedback",
-    "label_name": "Name (optional)",
-    "placeholder_name": "Anonymous is fine",
-    "label_message": "Message (required)",
-    "placeholder_message": "Please enter your message...",
-    "submit": "Send",
-    "submitting": "Sending...",
-    "success": "Your message has been sent. Thank you!",
-    "error_category_required": "Please fill in category and message.",
-    "error_cooldown_prefix": "To prevent spam, please wait ",
-    "error_cooldown_suffix": " more seconds.",
-    "error_inappropriate": "Your message could not be sent because it contains inappropriate content.",
-    "error_failed": "Failed to send.",
-    "error_generic": "An error occurred. Please try again."
-  }
+   "inquiry": {
+        "section_title": "Inquiry",
+        "lead": "Inquiries are currently unavailable.\nPlease use the Discord server for inquiries."
+    }
 }
