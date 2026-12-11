@@ -18,6 +18,18 @@
     "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/new/change/fix/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
     "versions": [
         {
+            "version": "1.3.5",
+            "date": "2026-09-16",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、グリッチ（Glitch）を実装しました。",
+                    "en": "A new role, Glitch, has been implemented."
+                }
+            ]
+        },
+
+        {
             "version": "1.3.4a",
             "date": "2026-09-12",
             "type": "hotfix",

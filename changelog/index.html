@@ -6,13 +6,13 @@
     <title data-i18n="meta.site_title_changelog">Uchu Addon Wiki - バージョン履歴</title>
     <meta property="og:title" content="Uchu Addon Wiki - バージョン履歴">
     <meta property="og:description" content="Uchu Addon のバージョンアップ履歴をまとめています。">
-    <meta property="og:image" content="https://catudon1276.github.io/UchuAddonWiki/components/CoverIllust.png">
+    <meta property="og:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/components/CoverIllust.png">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://catudon1276.github.io/UchuAddonWiki/changelog/">
+    <meta property="og:url" content="https://teamuchuaddon.github.io/UchuAddonWiki/changelog/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Uchu Addon Wiki - バージョン履歴">
     <meta name="twitter:description" content="Uchu Addon のバージョンアップ履歴をまとめています。">
-    <meta name="twitter:image" content="https://catudon1276.github.io/UchuAddonWiki/components/CoverIllust.png">
+    <meta name="twitter:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/components/CoverIllust.png">
     <link rel="icon" type="image/png" href="../resource/UchuLogo.png">
     <link rel="stylesheet" href="../components/styles-common.css">
     <script src="../components/theme.js"></script>
@@ -363,13 +363,13 @@
                             ).join('')}</ul>
                         </div>`;
                     }).join('')}</div>`;
-                }
+		}
 
-                const releaseUrl = `https://github.com/catudon1276/UchuAddon/releases/tag/${ver.version}`;
-                const isLinkable = /^\d/.test(ver.version); // 数字始まり(正式版)のみリンク
+		const releaseUrl = `https://github.com/teamuchuaddon/UchuAddon/releases/tag/${ver.version}`;
+		const isLinkable = /^\d/.test(ver.version); // 数字始まり(正式版)のみリンク
 
-                return `
-                <div class="version-entry">
+		return `
+		<div class="version-entry">
                     <div class="version-sidebar">
                         ${isLinkable
                             ? `<a class="version-badge version-badge-link" href="${releaseUrl}" target="_blank" rel="noopener">v${ver.version}</a>`
