@@ -1,20 +1,4 @@
 {
-    /*
-    [Template]
-    {
-        "version": "",
-        "date": "",
-        "type": "",
-        "": [
-            {
-                "ja": "",
-                "en": ""
-            }
-        ]
-    },
-
-    */
-
     "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/new/change/fix/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
     "versions": [
         {
