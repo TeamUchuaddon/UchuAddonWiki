@@ -2,6 +2,17 @@
     "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/rework/new/change/fix/android/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
     "versions": [
         {
+            "version": "1.5.0c",
+            "date": "2026-12-12",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "役職の表示順がおかしい問題を修正しました。",
+                    "en": "Fixed an issue where roles were displayed in the wrong order."
+                }
+            ]
+        },
+        {
             "version": "1.5.0b",
             "date": "2026-12-11",
             "type": "hotfix",
