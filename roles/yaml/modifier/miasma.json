@@ -7,39 +7,23 @@
         "en": "Miasma"
     },
     "team": "モディファイア",
-    "color": "135, 135, 135",
+    "color": "",
     "intro": {
-        "ja": "未練は黄泉へ還らず",
-        "en": "Regrets That Will Not Return to the Underworld"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "死亡した時、キラーの視野を狭めます。",
-        "en": "When you die, the killer's field of vision is narrowed."
+        "en": "Narrows the killer's vision when killed."
     },
-    "abilities_title": {
-        "ja": "呪い",
-        "en": "Curse"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "呪い",
-                "en": "Curse"
-            },
-            "description": {
-                "ja": "死亡した時、キラーの視野を狭めます。",
-                "en": "When you die, the killer's field of vision is narrowed."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "キラーの視野",
-                "en": "Killer's Vision"
+                "en": "Killer Vision"
             }
         }
     ],
-    "from": "TOHY"
+    "from": "Original"
 }

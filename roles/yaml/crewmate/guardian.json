@@ -1,35 +1,39 @@
 {
     "id": "guardian",
-    "icon": "Toughness.png",
-    "illust": "Toughness.png",
+    "icon": "Guardian.png",
+    "illust": "Guardian.png",
     "name": {
         "ja": "ガーディアン",
         "en": "Guardian"
     },
     "team": "クルーメイト",
-    "color": "222, 223, 255",
+    "color": "",
     "intro": {
         "ja": "神の加護",
         "en": "Divine Protection"
     },
     "description": {
         "ja": "キルバリアを展開するクルーメイトです。",
-        "en": "A Crewmate who deploys a kill barrier."
+        "en": "A Crewmate who deploys kill barriers."
     },
-    "abilities_title": {
-        "ja": "バリア",
-        "en": "Barrier"
-    },
-    "abilities": [
+    "abilities": [],
+    "options": [
         {
-            "button": "NoImage.png",
             "name": {
-                "ja": "バリア展開",
-                "en": "Deploy Barrier"
-            },
-            "description": {
-                "ja": "タスクをこなすことでキルを防ぐバリアを展開します。",
-                "en": "Deploys a barrier that prevents kills by completing tasks."
+                "ja": "バリア展開タスク割合",
+                "en": "Barrier Deployment Task Ratio"
+            }
+        },
+        {
+            "name": {
+                "ja": "回数制限バリア",
+                "en": "Limit Barrier Uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "バリア最大回数",
+                "en": "Maximum Barrier Count"
             }
         }
     ],

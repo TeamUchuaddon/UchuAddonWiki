@@ -7,32 +7,16 @@
         "en": "Lighter"
     },
     "team": "クルーメイト",
-    "color": "219, 203, 55",
+    "color": "",
     "intro": {
         "ja": "私を照らして",
-        "en": "Shine on Me"
+        "en": "Light My Way"
     },
     "description": {
-        "ja": "ライトで視界を広げるクルーメイトです。",
-        "en": "A Crewmate who expands vision with a light."
+        "ja": "ライトを使って視界を広げることができ、停電の影響を常に受けません。",
+        "en": "A Crewmate who expands their vision with a light."
     },
-    "abilities_title": {
-        "ja": "ライト",
-        "en": "Light"
-    },
-    "abilities": [
-        {
-            "button": "LightButton.png",
-            "name": {
-                "ja": "ライト",
-                "en": "Light"
-            },
-            "description": {
-                "ja": "一定時間、視野を大幅に広げます。",
-                "en": "Greatly expands vision for a certain duration."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
@@ -54,10 +38,16 @@
         },
         {
             "name": {
-                "ja": "ライト使用中、透明プレイヤーを視認可能",
-                "en": "Can See Invisible Players While Using Light"
+                "ja": "ライト使用中に透明プレイヤーを視認可能",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "",
+                "en": "Always Ignore Blackout"
             }
         }
     ],
-    "from": "TOR"
+    "from": "Original"
 }

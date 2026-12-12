@@ -1,0 +1,55 @@
+{
+    "id": "shapeshifter",
+    "icon": "Shapeshifter.png",
+    "illust": "Shapeshifter.png",
+    "name": {
+        "ja": "シェイプシフター",
+        "en": ""
+    },
+    "team": "インポスター",
+    "color": "",
+    "intro": {
+        "ja": "殺戮者のウラオモテ",
+        "en": ""
+    },
+    "description": {
+        "ja": "他人に変身できるインポスターです。",
+        "en": ""
+    },
+    "abilities_title": {
+        "ja": "シェイプシフト",
+        "en": ""
+    },
+    "abilities": [
+        {
+            "button": "ShapeshifterShapeshiftButton.png",
+            "name": {
+                "ja": "変身",
+                "en": ""
+            },
+            "description": {
+                "ja": "パネルを開き、選択したプレイヤーに変身します。\nこの時、自身にアニメーションが再生されます。",
+                "en": ""
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "他プレイヤーに変身することができます。",
+        "en": ""
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "変身クールダウン",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "変身持続時間",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}

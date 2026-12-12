@@ -7,31 +7,15 @@
         "en": "Guts"
     },
     "team": "モディファイア",
-    "color": "255, 165, 0",
+    "color": "",
     "intro": {
-        "ja": "不落の残火",
-        "en": "The Unfallen Ember"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "一度のみ吊られても復活します。",
-        "en": "Revives once after being ejected."
+        "en": "Revives once, even after being voted out."
     },
-    "abilities_title": {
-        "ja": "根性",
-        "en": "Guts"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "根性",
-                "en": "Guts"
-            },
-            "description": {
-                "ja": "一度のみ吊られても復活します。",
-                "en": "Revives once after being ejected."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

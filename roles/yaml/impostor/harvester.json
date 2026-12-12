@@ -7,29 +7,29 @@
         "en": "Harvester"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "やがて星となって再会しよう",
-        "en": "Someday We Will Meet Again as Stars"
+        "en": "We'll meet again as stars"
     },
     "description": {
         "ja": "死者の役職を調べるインポスターです。",
         "en": "An Impostor who investigates the roles of the dead."
     },
     "abilities_title": {
-        "ja": "回収",
-        "en": "Harvest"
+        "ja": "魂の回収",
+        "en": ""
     },
     "abilities": [
         {
-            "button": "NoImage.png",
+            "button": "HarvesterMediumButton.png",
             "name": {
                 "ja": "回収",
-                "en": "Harvest"
+                "en": ""
             },
             "description": {
-                "ja": "会議中に死者の役職を調べることが出来ます。",
-                "en": "During a meeting, allows investigating the roles of dead players."
+                "ja": "死者の魂を回収し、役職を調べます。",
+                "en": ""
             }
         }
     ],
@@ -37,33 +37,47 @@
         {
             "name": {
                 "ja": "回収最大使用回数",
-                "en": "Maximum Number of Harvest Uses"
+                "en": "Max Harvest Uses"
             }
         },
         {
             "name": {
                 "ja": "1会議での最大回収回数",
-                "en": "Maximum Harvests per Meeting"
+                "en": "Max Harvests per Meeting"
             }
         },
         {
             "name": {
                 "ja": "キル時に回収回数を増加",
-                "en": "Increase Harvest Count on Kill"
+                "en": "Gain Harvest Uses on Kill"
+            }
+        },
+        {
+            "name": {
+                "ja": "増加回収数",
+                "en": "Harvest Uses Gained"
+            }
+        },
+        {
+            "name": {
+                "ja": "死因の確認",
+                "en": ""
             },
-            "options": [
-                {
-                    "name": {
-                        "ja": "増加回収数",
-                        "en": "Amount of Harvest Increase"
-                    }
-                }
-            ]
+            "description": {
+                "ja": "死者の死因も確認できるようになります。",
+                "en": ""
+            }
         },
         {
             "name": {
                 "ja": "回収結果",
                 "en": "Harvest Result"
+            }
+        },
+        {
+            "name": {
+                "ja": "死因 : %STATE%",
+                "en": ""
             }
         }
     ],

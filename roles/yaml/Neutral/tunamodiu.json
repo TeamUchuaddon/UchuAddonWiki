@@ -1,0 +1,21 @@
+{
+    "id": "tunamodiu",
+    "icon": "TunaModiU.png",
+    "illust": "TunaModiU.png",
+    "name": {
+        "ja": "マグロ",
+        "en": "Tuna"
+    },
+    "team": "ニュートラル",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "動き続けないと死んでしまいます。",
+        "en": "You die if you stop moving."
+    },
+    "abilities": [],
+    "from": "Original"
+}

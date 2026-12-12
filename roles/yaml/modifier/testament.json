@@ -4,34 +4,18 @@
     "illust": "Testament.png",
     "name": {
         "ja": "テスタメント",
-        "en": "Testament"
+        "en": ""
     },
     "team": "モディファイア",
-    "color": "212, 85, 180",
+    "color": "",
     "intro": {
-        "ja": "鎮魂検認",
-        "en": "Requiem Probate"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "自身が追放されたとき、自身の役職を公開します。",
-        "en": "When you are ejected, your role is revealed to everyone."
+        "en": ""
     },
-    "abilities_title": {
-        "ja": "遺言",
-        "en": "Last Will"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "遺言",
-                "en": "Last Will"
-            },
-            "description": {
-                "ja": "追放されたとき、自身の役職を公開します。",
-                "en": "When ejected, your role is revealed to everyone."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

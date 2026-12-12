@@ -7,18 +7,18 @@
         "en": "Slime"
     },
     "team": "クルーメイト",
-    "color": "36, 255, 12",
+    "color": "",
     "intro": {
         "ja": "変幻自在",
-        "en": "Ever-Changing Form"
+        "en": "Ever-Shifting"
     },
     "description": {
         "ja": "体を伸縮できるクルーメイトです。",
-        "en": "A Crewmate who can expand and shrink their body."
+        "en": "A Crewmate who can stretch and shrink their body."
     },
     "abilities_title": {
-        "ja": "サイズ変化",
-        "en": "Size Change"
+        "ja": "\"変幻自在の流動",
+        "en": "Ever-Shifting Flow"
     },
     "abilities": [
         {
@@ -28,8 +28,8 @@
                 "en": "Enlarge"
             },
             "description": {
-                "ja": "身体が巨大化します。同時に視界も広がります。",
-                "en": "Your body becomes huge. Your vision also expands."
+                "ja": "身体が巨大化します。この時、同時に視界も広がります。",
+                "en": "The body grows. Vision also expands while enlarged."
             }
         },
         {
@@ -39,11 +39,15 @@
                 "en": "Shrink"
             },
             "description": {
-                "ja": "身体が縮小します。視界が狭まる代わりに移動速度が上昇します。",
-                "en": "Your body shrinks. Your vision narrows, but movement speed increases."
+                "ja": "身体が縮小します。この時、視界が狭まる代わりに移動速度が上昇します。",
+                "en": "The body shrinks. Vision narrows but movement speed increases."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "身体を大きく、または小さくすることができます。",
+        "en": "Can make their body larger or smaller."
+    },
     "options": [
         {
             "name": {
@@ -60,7 +64,7 @@
         {
             "name": {
                 "ja": "巨大化サイズ",
-                "en": "Enlarged Size"
+                "en": "Enlarge Size"
             }
         },
         {
@@ -90,19 +94,19 @@
         {
             "name": {
                 "ja": "縮小サイズ",
-                "en": "Shrunk Size"
+                "en": "Shrink Size"
             }
         },
         {
             "name": {
                 "ja": "縮小中の移動速度",
-                "en": "Movement Speed While Shrunk"
+                "en": "Movement Speed While Shrunken"
             }
         },
         {
             "name": {
                 "ja": "縮小中の画面サイズ",
-                "en": "Screen Size While Shrunk"
+                "en": "Screen Size While Shrunken"
             }
         }
     ],

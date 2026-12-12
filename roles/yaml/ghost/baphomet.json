@@ -4,43 +4,43 @@
     "illust": "Baphomet.png",
     "name": {
         "ja": "バフォメット",
-        "en": "Baphomet"
+        "en": ""
     },
     "team": "ゴースト",
-    "color": "31, 26, 122",
+    "color": "",
     "intro": {
         "ja": "死より始まる黙示録",
-        "en": "An Apocalypse That Begins in Death"
+        "en": ""
     },
     "description": {
         "ja": "霊界から眷属と共に勝利を狙います。",
-        "en": "Aims to win from the spirit realm together with their servitors."
+        "en": ""
     },
     "abilities_title": {
         "ja": "アポカリプスメロディー",
-        "en": "Apocalypse Melody"
+        "en": ""
     },
     "abilities": [
         {
             "button": "BaphometFamilyButton.png",
             "name": {
                 "ja": "眷属",
-                "en": "Servitor"
+                "en": ""
             },
             "description": {
-                "ja": "自身の眷属となるファムルスを作成します。作成したことは全プレイヤーに通知されます。",
-                "en": "Creates a Famulus who becomes your servitor. All players are notified when one is created."
+                "ja": "自身の眷属となる、<b>ファムルス</b>を作成します。\n作成したことは全プレイヤーに通知されます。",
+                "en": ""
             }
         },
         {
-            "button": "BaphometDocument.png",
+            "button": "BaphometGaugeButton.png",
             "name": {
                 "ja": "バフォメットゲージ",
-                "en": "Baphomet Gauge"
+                "en": ""
             },
             "description": {
-                "ja": "勝利に必要なゲージです。自身のファムルスの周囲で停止することでゲージが進行します。進行中は生きているプレイヤーにのみ見える自身の亡霊がその場に出てしまいます。",
-                "en": "The gauge required for victory. It fills while you stand still near one of your Famulus. While filling, your phantom — visible only to living players — appears at your location."
+                "ja": "勝利に必要なゲージです。<b>自身のファムルス</b>の周囲で停止することでゲージが進行します。\n進行中は生きているプレイヤーにのみに見える、自身の亡霊がその場に出てしまいます。\n亡霊が出ていたらそれはバフォメットとファムルスです！",
+                "en": ""
             }
         }
     ],
@@ -48,17 +48,17 @@
         {
             "name": {
                 "ja": "勝利に必要なゲージ量",
-                "en": "Gauge Amount Required to Win"
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "会議終了時の消失ゲージ量",
-                "en": "Gauge Lost at Meeting End"
+                "en": ""
             },
             "description": {
                 "ja": "会議終了時に設定量ゲージから消えます。ゲージが満タンなら減りません",
-                "en": "The configured amount is removed from the gauge at the end of each meeting. It does not decrease when the gauge is full."
+                "en": ""
             }
         }
     ],

@@ -7,45 +7,45 @@
         "en": "Nimrod"
     },
     "team": "クルーメイト",
-    "color": "199, 162, 70",
+    "color": "",
     "intro": {
         "ja": "覚悟の一矢",
-        "en": "The Arrow of Resolve"
+        "en": "Arrow of Resolve"
     },
     "description": {
         "ja": "追放時に選んだ人を道連れするクルーメイトです。",
-        "en": "A Crewmate who drags a chosen player along upon ejection."
+        "en": "A Crewmate who takes the chosen player down with them when voted out."
     },
-    "abilities_title": {
-        "ja": "道連れ",
-        "en": "Drag Along"
-    },
-    "abilities": [
-        {
-            "button": "NimrodButton.png",
-            "name": {
-                "ja": "道連れ",
-                "en": "Drag Along"
-            },
-            "description": {
-                "ja": "会議中に指定したプレイヤーを道連れ追放することが出来ます。",
-                "en": "During a meeting, designates a player to be ejected along with the Nimrod."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "道連れ試行最大回数",
-                "en": "Maximum Drag Along Attempts"
+                "en": "Maximum Takedown Attempts"
             }
         },
         {
             "name": {
                 "ja": "道連れ可能な最大残会議時間",
-                "en": "Maximum Remaining Meeting Time to Drag Along"
+                "en": "Max Remaining Meeting Time to Take Down"
+            }
+        },
+        {
+            "name": {
+                "ja": "複数人の道連れ",
+                "en": ""
+            },
+            "description": {
+                "ja": "複数人選択して道連れすることが出来るようになります。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "会議ごとの道連れ使用可能数",
+                "en": ""
             }
         }
     ],
-    "from": "TOHY"
+    "from": "Original"
 }

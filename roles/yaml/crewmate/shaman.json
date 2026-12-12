@@ -1,16 +1,16 @@
 {
     "id": "shaman",
-    "icon": "Sherman.png",
+    "icon": "Shaman.png",
     "illust": "Shaman.png",
     "name": {
         "ja": "シャーマン",
         "en": "Shaman"
     },
     "team": "クルーメイト",
-    "color": "202, 80, 242",
+    "color": "",
     "intro": {
         "ja": "追憶憑依",
-        "en": "Memorial Possession"
+        "en": "Memories Possessed"
     },
     "description": {
         "ja": "生存してる非クルーメイト数を調べることが出来ます。",
@@ -18,71 +18,89 @@
     },
     "abilities_title": {
         "ja": "英霊の記憶",
-        "en": "Memory of the Heroic Spirits"
+        "en": "Memory of the Spirits"
     },
     "abilities": [
         {
             "button": "ShamanNecromancyButton.png",
             "name": {
                 "ja": "降霊術",
-                "en": "Necromancy"
+                "en": "Séance"
             },
             "description": {
-                "ja": "生存している非クルーメイト数を調べます。指定の部屋でしか使用できず、降霊中に動くとキャンセルされます。",
-                "en": "Investigates the number of living non-Crewmates. Can only be used in a designated room, and is canceled if you move during the necromancy."
+                "ja": "生存している非クルーメイト数を調べます。\n能力は指定の部屋でしか使用することができず、\n降霊中に動くと即座にキャンセルされます。\n結果は会議で届きます。",
+                "en": "Investigates the number of living non-Crewmates.\nThe ability can only be used in a designated room,\nand moving during the séance cancels it instantly.\nThe result is delivered at the next meeting."
             }
         },
         {
             "button": "ShamanNecromancyBoostButton.png",
             "name": {
                 "ja": "強化降霊術",
-                "en": "Enhanced Necromancy"
+                "en": "Enhanced Séance"
             },
             "description": {
-                "ja": "一定数のタスクを終えると強化されます。どの非クルーメイトが生存しているかまで分かります。",
-                "en": "Becomes enhanced after completing a certain number of tasks. You can also learn which non-Crewmates are alive."
+                "ja": "%NUMBOOST%個のタスクを終えると、降霊術が強化されます。\n強化された降霊術では、\nどの非クルーメイトが生存しているかまで分かります。",
+                "en": "After completing %NUMBOOST% tasks, the séance is enhanced.\nAn enhanced séance reveals\nwhich non-Crewmates are still alive."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "降霊術を使い、生存している非クルーメイト数を聞き出します。",
+        "en": "Uses a séance to find out the number of living non-Crewmates."
+    },
     "options": [
         {
             "name": {
                 "ja": "降霊術クールダウン",
-                "en": "Necromancy Cooldown"
+                "en": "Séance Cooldown"
             }
         },
         {
             "name": {
                 "ja": "降霊術所要時間",
-                "en": "Necromancy Duration"
+                "en": "Séance Duration"
             }
         },
         {
             "name": {
                 "ja": "降霊術使用可能数",
-                "en": "Number of Necromancy Uses"
+                "en": "Séance Uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "生存者数の表示",
+                "en": ""
+            },
+            "description": {
+                "ja": "能力使用時の生存者数が降霊術結果に記されるようになります。",
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "タスク完了時に部屋を再抽選",
-                "en": "Re-randomize Room on Task Completion"
+                "en": "Re-roll Room on Task Completion"
             }
         },
         {
             "name": {
                 "ja": "降霊術の強化",
-                "en": "Necromancy Enhancement"
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "強化されるタスク数",
-                        "en": "Tasks Required for Enhancement"
-                    }
-                }
-            ]
+                "en": "Enable Enhanced Séance"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化されるタスク数",
+                "en": "Tasks Required for Enhancement"
+            }
+        },
+        {
+            "name": {
+                "ja": "降霊術結果",
+                "en": "Séance Result"
+            }
         }
     ],
-    "from": "ExR"
+    "from": "Original"
 }

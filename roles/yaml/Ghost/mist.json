@@ -1,0 +1,69 @@
+{
+    "id": "mist",
+    "icon": "Mist.png",
+    "illust": "Mist.png",
+    "name": {
+        "ja": "ミスト",
+        "en": "Mist"
+    },
+    "team": "ゴースト",
+    "color": "",
+    "intro": {
+        "ja": "影の帳",
+        "en": "Veil of Shadows"
+    },
+    "description": {
+        "ja": "視界を狭める影を作り出せます。",
+        "en": "Can create shadows that narrow Vision."
+    },
+    "abilities_title": {
+        "ja": "夜霧",
+        "en": ""
+    },
+    "abilities": [
+        {
+            "button": "MistMistButton.png",
+            "name": {
+                "ja": "夜霧",
+                "en": ""
+            },
+            "description": {
+                "ja": "その場に視界を狭める影を生み出します。",
+                "en": ""
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "夜霧クールダウン",
+                "en": "Night Mist Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧持続時間",
+                "en": "Night Mist Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧使用可能数",
+                "en": "Night Mist Available Count"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧サイズ",
+                "en": "Night Mist Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧の領域内での視界",
+                "en": "Vision Inside Night Mist Area"
+            }
+        }
+    ],
+    "from": "Original"
+}

@@ -7,7 +7,7 @@
         "en": "Voyager"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "時の旅人",
         "en": "Traveler of Time"
@@ -22,28 +22,32 @@
     },
     "abilities": [
         {
-            "button": "PDiveButton.png",
+            "button": "VoyagerDiveButton.png",
             "name": {
                 "ja": "潜伏",
                 "en": "Dive"
             },
             "description": {
-                "ja": "新たな次元へ移動します。潜伏中は他プレイヤーの見た目がシャッフルされ、透明化・速度上昇が付与されます。",
-                "en": "Moves to a new dimension. While diving, other players' appearances are shuffled, and you gain invisibility and increased speed."
+                "ja": "新たな次元へ移動します。\n潜伏中は他プレイヤーの見た目がシャッフルされ、\n透明化・速度上昇が付与されます。",
+                "en": "Move into a new dimension.\nWhile diving, other players' appearances are shuffled,\nand you gain invisibility and a speed boost."
             }
         },
         {
-            "button": "PAwayButton.png",
+            "button": "VoyagerAwayButton.png",
             "name": {
                 "ja": "離脱",
-                "en": "Exit"
+                "en": "Return"
             },
             "description": {
                 "ja": "次元から離脱します。",
-                "en": "Exits the dimension."
+                "en": "Leave the other dimension."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "次元に潜伏することが出来ます。一定時間内に離脱しないと死亡してしまいます。",
+        "en": "Can hide inside another dimension. If you don't return within a set time, you die."
+    },
     "options": [
         {
             "name": {
@@ -60,7 +64,7 @@
         {
             "name": {
                 "ja": "潜伏中の速度",
-                "en": "Speed While Diving"
+                "en": "Dive Speed Multiplier"
             }
         }
     ],

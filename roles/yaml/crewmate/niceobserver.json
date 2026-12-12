@@ -1,57 +1,21 @@
 {
-    "id": "observer",
-    "icon": "Observer.png",
+    "id": "niceobserver",
+    "icon": "NiceObserver.png",
     "illust": "NiceObserver.png",
     "name": {
         "ja": "ナイスオブザーバー",
         "en": "Nice Observer"
     },
     "team": "クルーメイト",
-    "color": "0, 103, 144",
+    "color": "",
     "intro": {
         "ja": "映照の哨戒者",
-        "en": "The Reflecting Sentinel"
+        "en": "Sentinel of Reflection"
     },
     "description": {
         "ja": "カメラを設置するクルーメイトです。",
         "en": "A Crewmate who places cameras."
     },
-    "abilities_title": {
-        "ja": "カメラ設置",
-        "en": "Place Camera"
-    },
-    "abilities": [
-        {
-            "button": "ObserverPlaceButtonN.png",
-            "name": {
-                "ja": "カメラ設置",
-                "en": "Place Camera"
-            },
-            "description": {
-                "ja": "定点カメラを設置することができます。会議後に有効化し、好きなタイミングでカメラの近くを監視することができます。",
-                "en": "Places a stationary camera. It activates after a meeting, and you can monitor the area around the camera at any time."
-            }
-        }
-    ],
-    "options": [
-        {
-            "name": {
-                "ja": "カメラ最大数",
-                "en": "Maximum Cameras"
-            }
-        },
-        {
-            "name": {
-                "ja": "カメラ設置クールダウン",
-                "en": "Place Camera Cooldown"
-            }
-        },
-        {
-            "name": {
-                "ja": "他プレイヤーがカメラを視認可能",
-                "en": "Other Players Can See Cameras"
-            }
-        }
-    ],
+    "abilities": [],
     "from": "Original"
 }

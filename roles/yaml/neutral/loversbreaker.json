@@ -1,20 +1,20 @@
 {
     "id": "loversbreaker",
-    "icon": "LoversBeraker.png",
+    "icon": "LoversBreaker.png",
     "illust": "LoversBreaker.png",
     "name": {
         "ja": "爆ぜ師",
         "en": "LoversBreaker"
     },
     "team": "ニュートラル",
-    "color": "235, 0, 192",
+    "color": "",
     "intro": {
         "ja": "リア充は爆破せよ",
-        "en": "Blow the Happy Couples Apart"
+        "en": "Blow the Lovebirds Up"
     },
     "description": {
         "ja": "ラバーズを爆破する第三陣営です。",
-        "en": "A third-party faction who blows up Lovers."
+        "en": "A Neutral that blows up the Lovers."
     },
     "abilities_title": {
         "ja": "恋の断罪",
@@ -22,22 +22,26 @@
     },
     "abilities": [
         {
-            "button": "ExpButton.png",
+            "button": "LoversBreakerExpButton.png",
             "name": {
                 "ja": "爆破",
-                "en": "Detonate"
+                "en": "Blow Up"
             },
             "description": {
-                "ja": "ラバーズを爆破します。爆発しろ！",
-                "en": "Blows up Lovers. Explode!"
+                "ja": "ラバーズを爆破します。",
+                "en": "Blows up the Lovers."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "ラバーズを爆破します。爆破エフェクトが発生し、自身にのみSEが再生されます。",
+        "en": "Blows up the Lovers. An explosion effect plays, and a sound effect is heard only by you."
+    },
     "options": [
         {
             "name": {
                 "ja": "爆破クールダウン",
-                "en": "Detonate Cooldown"
+                "en": "Blow Up Cooldown"
             }
         },
         {
@@ -49,7 +53,7 @@
         {
             "name": {
                 "ja": "自爆までの失敗回数",
-                "en": "Failures Before Self-Destruction"
+                "en": "Failures Until Self-Destruct"
             }
         },
         {
@@ -59,15 +63,15 @@
             },
             "description": {
                 "ja": "オフにした場合、勝利条件を満たした時点で勝利します。",
-                "en": "When off, you win the moment the win condition is met."
+                "en": "When off, you win immediately upon meeting the win condition."
             }
         },
         {
             "name": {
                 "ja": "ラバーズになった瞬間死亡する",
-                "en": "Dies the Moment They Become a Lover"
+                "en": "Die Instantly Upon Becoming a Lover"
             }
         }
     ],
-    "from": "SNR"
+    "from": "Original"
 }

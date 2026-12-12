@@ -1,0 +1,72 @@
+{
+    "id": "citrusu",
+    "icon": "CitrusU.png",
+    "illust": "CitrusU.png",
+    "name": {
+        "ja": "シトラス",
+        "en": "Citrus"
+    },
+    "team": "ニュートラル",
+    "color": "",
+    "intro": {
+        "ja": "みかんせん",
+        "en": "Citrus Infection"
+    },
+    "description": {
+        "ja": "シトラスはプレイヤーを感染させることができます。\n感染させられたプレイヤーは判別できなくなります。",
+        "en": "Citrus can infect other players.\nInfected players become indistinguishable from one another."
+    },
+    "abilities_title": {
+        "ja": "柑染",
+        "en": "Citrus Infection"
+    },
+    "abilities": [
+        {
+            "button": "CitrusUInfectionButton.png",
+            "name": {
+                "ja": "感染",
+                "en": "Infect"
+            },
+            "description": {
+                "ja": "ターゲットを感染させます。",
+                "en": "Infects a target."
+            }
+        },
+        {
+            "button": "CitrusUSelfInfectionButton.png",
+            "name": {
+                "ja": "自己感染",
+                "en": "Self-Infect"
+            },
+            "description": {
+                "ja": "自分を感染させます。",
+                "en": "Infects yourself."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "自分以外の全生存者を感染させ、会議を生き延びると勝利します。",
+        "en": "Win by infecting all other surviving players."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "感染クールダウン",
+                "en": "Infection Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベントを使用可能",
+                "en": "Can Use Vents"
+            }
+        },
+        {
+            "name": {
+                "ja": "感染させられたプレイヤーがスタンプ・エモートを使用可能",
+                "en": "Infected Players Can Use Stamps/Emotes"
+            }
+        }
+    ],
+    "from": "Original"
+}

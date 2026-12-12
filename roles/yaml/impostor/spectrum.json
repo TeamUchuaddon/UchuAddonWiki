@@ -7,32 +7,16 @@
         "en": "Spectrum"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "違法改造",
-        "en": "Illegal Modification"
+        "en": "Illegal Mod"
     },
     "description": {
         "ja": "一部のクルー能力を使うことが出来ます。",
         "en": "Can use some Crewmate abilities."
     },
-    "abilities_title": {
-        "ja": "改造能力",
-        "en": "Modified Ability"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "改造能力",
-                "en": "Modified Ability"
-            },
-            "description": {
-                "ja": "一部のクルー役職の能力を使えます。",
-                "en": "Allows using the abilities of some Crewmate roles."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {

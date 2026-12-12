@@ -7,32 +7,24 @@
         "en": "Enchanter"
     },
     "team": "ニュートラル",
-    "color": "66, 245, 114",
+    "color": "",
     "intro": {
         "ja": "最強のガジェットを求めて",
-        "en": "In Search of the Ultimate Gadget"
+        "en": "In search of the ultimate gadget"
     },
     "description": {
-        "ja": "選んだ相手に対してモディファイアを渡すことができる第三陣営です。設定回数エンチャントすると追加勝利します。",
-        "en": "A third-party faction who can grant modifiers to chosen targets. Achieves an additional win after enchanting the configured number of times."
+        "ja": "選んだ相手に対してモディファイアを渡すことができる第三陣営です。",
+        "en": "A Neutral that can give Modifiers to chosen players."
     },
     "abilities_title": {
         "ja": "ドレスコード - リライト",
         "en": "Dress Code - Rewrite"
     },
-    "abilities": [
-        {
-            "button": "EnchanterButton.png",
-            "name": {
-                "ja": "エンチャント",
-                "en": "Enchant"
-            },
-            "description": {
-                "ja": "プレイヤーにモディファイアを付与します。エンチャントによって追加されたモディファイアのみ変化し続けます。\n勝利に必要な回数エンチャントしても、引き続き使用可能です。",
-                "en": "Grants a modifier to a player. Only modifiers added via Enchant continue to change.\nRemains usable even after reaching the number of enchants required to win."
-            }
-        }
-    ],
+    "abilities": [],
+    "ability_summary": {
+        "ja": "設定された回数分エンチャントをすると、追加勝利することができます。",
+        "en": "Achieve an extra win by enchanting the set number of times."
+    },
     "options": [
         {
             "name": {

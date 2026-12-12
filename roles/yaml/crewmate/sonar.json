@@ -7,10 +7,10 @@
         "en": "Sonar"
     },
     "team": "クルーメイト",
-    "color": "52, 115, 68",
+    "color": "",
     "intro": {
         "ja": "絶命の残響、共振す。",
-        "en": "The Echo of Death, Resonating."
+        "en": "Set Up the Antenna"
     },
     "description": {
         "ja": "キルを検知するアンテナを設置します。",
@@ -28,33 +28,37 @@
                 "en": "Place"
             },
             "description": {
-                "ja": "アンテナを設置します。設置したアンテナは自分にしか見えません。",
+                "ja": "その場にアンテナを設置します。\n<b>設置したアンテナは自分にしか見えません。</b>",
                 "en": "Places an antenna. Placed antennas are visible only to you."
             }
         },
         {
-            "button": "SonarAntenna.png",
+            "button": "SonarAntennaButton.png",
             "name": {
                 "ja": "アンテナ",
                 "en": "Antenna"
             },
             "description": {
-                "ja": "有効化しているアンテナです。周囲でキルが起こると通知します。",
-                "en": "An active antenna. Notifies you when a kill occurs nearby."
+                "ja": "有効化しているアンテナです。\n周囲でキルが起こるとサイレンを発信します。",
+                "en": "An active antenna. Notifies when a kill occurs nearby."
             }
         },
         {
-            "button": "SonarAntennaBreak.png",
+            "button": "SonarBreakButton.png",
             "name": {
                 "ja": "壊れたアンテナ",
                 "en": "Broken Antenna"
             },
             "description": {
-                "ja": "一度キルを検知するとアンテナは壊れてしまいます。この状態ではキルを検知できません。",
-                "en": "The antenna breaks once it detects a kill. In this state, it cannot detect kills."
+                "ja": "一度キルを検知するとアンテナは壊れてしまいます。\nこの状態のアンテナはキルを検知できません。",
+                "en": "An antenna breaks the first time it detects a kill.\nBroken antennas can no longer detect kills."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "",
+        "en": "Can place antennas.\nIf a kill happens near an antenna, all players are notified by a noise."
+    },
     "options": [
         {
             "name": {
@@ -65,7 +69,7 @@
         {
             "name": {
                 "ja": "アンテナ設置可能回数",
-                "en": "Number of Antenna Placements"
+                "en": "Antenna Placement Uses"
             }
         },
         {
@@ -76,8 +80,24 @@
         },
         {
             "name": {
-                "ja": "通知持続時間",
+                "ja": "サイレン持続時間",
                 "en": "Notification Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡位置にサイレンを発信",
+                "en": ""
+            },
+            "description": {
+                "ja": "オフにするとアンテナからサイレンが発信されます。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "壊れたアンテナを同期",
+                "en": ""
             }
         }
     ],

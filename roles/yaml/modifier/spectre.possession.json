@@ -1,38 +1,22 @@
 {
-    "id": "spectrePossession",
-    "icon": "SpectrePossession.png",
-    "illust": "SpectrePossession.png",
+    "id": "spectre.possession",
+    "icon": "Spectre.Possession.png",
+    "illust": "Spectre.Possession.png",
     "name": {
         "ja": "狐憑き",
-        "en": "Spectre Possession"
+        "en": "Fox Possession"
     },
     "team": "モディファイア",
-    "color": "185, 152, 197",
+    "color": "",
     "intro": {
-        "ja": "美しき呪い",
-        "en": "A Beautiful Curse"
+        "ja": "そして、彼の者に仕えよ",
+        "en": "And so, serve them"
     },
     "description": {
         "ja": "このモディファイアを持つプレイヤーは妖狐陣営になります。",
-        "en": "Players carrying this modifier join the Spectre faction."
+        "en": "A player with this modifier joins the Fox Spirit faction."
     },
-    "abilities_title": {
-        "ja": "妖の仮面",
-        "en": "Mask of the Spectre"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "狐憑き",
-                "en": "Spectre Possession"
-            },
-            "description": {
-                "ja": "このモディファイアを持つプレイヤーは妖狐陣営になります。",
-                "en": "Players carrying this modifier join the Spectre faction."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
@@ -44,15 +28,33 @@
             "name": {
                 "ja": "狂信者能力",
                 "en": "Fanatic Ability"
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信能力に制限を追加",
+                "en": "Add Limits to the Fanatic Ability"
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信発現タスク数",
+                "en": "Tasks to Awaken Fanatic"
             },
-            "options": [
-                {
-                    "name": {
-                        "ja": "狂信能力に制限を追加",
-                        "en": "Add Restrictions to the Fanatic Ability"
-                    }
-                }
-            ]
+            "description": {
+                "ja": "クルーメイトに狐憑きが付いた時\nこのタスク数を終えることで狂信能力を発現します。",
+                "en": "When a Crewmate gains Fox Possession,\ncompleting this many tasks awakens the Fanatic ability."
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信発現キル数",
+                "en": "Kills to Awaken Fanatic"
+            },
+            "description": {
+                "ja": "インポスターに狐憑きが付いた時\nこの回数キルをすることで狂信能力を発現します。",
+                "en": "When an Impostor gains Fox Possession,\nthis many kills awakens the Fanatic ability."
+            }
         }
     ],
     "from": "Original"

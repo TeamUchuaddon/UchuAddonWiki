@@ -4,34 +4,18 @@
     "illust": "Watcher.png",
     "name": {
         "ja": "ウォッチャー",
-        "en": "Watcher"
+        "en": ""
     },
     "team": "モディファイア",
-    "color": "87, 38, 166",
+    "color": "",
     "intro": {
-        "ja": "沈黙の裏を見る",
-        "en": "See Behind the Silence"
+        "ja": "",
+        "en": ""
     },
     "description": {
-        "ja": "匿名投票の影響を受けません。",
-        "en": "Unaffected by anonymous voting."
+        "ja": "匿名投票の影響を受けません",
+        "en": ""
     },
-    "abilities_title": {
-        "ja": "洞察",
-        "en": "Insight"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "洞察",
-                "en": "Insight"
-            },
-            "description": {
-                "ja": "匿名投票の影響を受けません。",
-                "en": "Unaffected by anonymous voting."
-            }
-        }
-    ],
-    "from": "TORGM"
+    "abilities": [],
+    "from": "Original"
 }

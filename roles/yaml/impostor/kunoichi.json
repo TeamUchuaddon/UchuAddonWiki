@@ -7,10 +7,10 @@
         "en": "Kunoichi"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "花は散り際こそ美しく",
-        "en": "Flowers Are Most Beautiful as They Fall"
+        "en": "A Flower Is Most Beautiful as It Falls"
     },
     "description": {
         "ja": "クナイを投げてキルするインポスターです。",
@@ -18,7 +18,7 @@
     },
     "abilities_title": {
         "ja": "桜花潜影",
-        "en": "Hidden Shadow of the Cherry Blossom"
+        "en": "Cherry Blossom Shadow"
     },
     "abilities": [
         {
@@ -33,28 +33,32 @@
             }
         },
         {
-            "button": "VanillaKillButton.png",
+            "button": "KunoichiKillButton.png",
             "name": {
-                "ja": "クナイ投げ",
-                "en": "Throw Kunai"
+                "ja": "クナイ",
+                "en": "Kunai"
             },
             "description": {
-                "ja": "装備したクナイを投げます。クナイがプレイヤーに一定回数ヒットすることでキルできます。",
-                "en": "Throws the equipped kunai. A player can be killed once they are hit a certain number of times."
+                "ja": "装備したクナイを投げます。\nクナイがプレイヤーに一定回数ヒットすることでキルできます。",
+                "en": "Throws an equipped kunai.\nA kill happens once a player is hit a set number of times."
             }
         },
         {
             "button": "KunoichiInvisibilyButton.png",
             "name": {
                 "ja": "透明化",
-                "en": "Invisibility"
+                "en": "Cloak"
             },
             "description": {
-                "ja": "一定時間止まることで透明化します。ボタンを押すか動くことで解除されます。",
-                "en": "Becomes invisible by standing still for a certain duration. Pressing the button or moving cancels it."
+                "ja": "一定時間止まることで透明化します。\nボタンを押すか動くことで透明化が解除されます。",
+                "en": "Become invisible by standing still for a time.\nPressing the button or moving ends the cloak."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "クナイを投げてプレイヤーをキルします。",
+        "en": "Throws kunai to kill players."
+    },
     "options": [
         {
             "name": {
@@ -71,13 +75,13 @@
         {
             "name": {
                 "ja": "クナイの投擲スピード",
-                "en": "Kunai Throwing Speed"
+                "en": "Kunai Throw Speed"
             }
         },
         {
             "name": {
                 "ja": "キルに必要なヒット数",
-                "en": "Hits Required for a Kill"
+                "en": "Hits Needed to Kill"
             }
         },
         {
@@ -88,46 +92,50 @@
         },
         {
             "name": {
+                "ja": "透明化にボタンを使用",
+                "en": "Use Button to Cloak"
+            },
+            "description": {
+                "ja": "オフにすると透明化が自動的に行われます。",
+                "en": "When off, the cloak activates automatically."
+            }
+        },
+        {
+            "name": {
+                "ja": "透明化所要時間",
+                "en": "Cloak Cast Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "透明化中にクナイを投げられる",
+                "en": "Can Throw Kunai While Cloaked"
+            }
+        },
+        {
+            "name": {
                 "ja": "クナイの壁衝突",
-                "en": "Kunai Wall Collision"
+                "en": "Kunai Breaks on Wall"
             }
         },
         {
             "name": {
                 "ja": "透明化能力",
-                "en": "Invisibility Ability"
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "透明化にボタンを使用",
-                        "en": "Use a Button to Activate Invisibility"
-                    },
-                    "description": {
-                        "ja": "オフにすると透明化が自動的に行われます。",
-                        "en": "When off, invisibility is triggered automatically."
-                    }
-                },
-                {
-                    "name": {
-                        "ja": "透明化所要時間",
-                        "en": "Time Required for Invisibility"
-                    }
-                },
-                {
-                    "name": {
-                        "ja": "透明化中にクナイを投げられる",
-                        "en": "Can Throw Kunai While Invisible"
-                    }
-                }
-            ]
+                "en": "Enable Cloak Ability"
+            }
         },
         {
             "name": {
                 "ja": "会議ごとにヒット数をリセット",
-                "en": "Reset Hit Count per Meeting"
+                "en": "Reset Hit Count Each Meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "キル時にクナイが残る",
+                "en": ""
             }
         }
     ],
-    "from": "SNR"
+    "from": "Original"
 }

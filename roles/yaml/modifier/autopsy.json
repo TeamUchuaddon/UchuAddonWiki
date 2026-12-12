@@ -7,31 +7,15 @@
         "en": "Autopsy"
     },
     "team": "モディファイア",
-    "color": "128, 255, 221",
+    "color": "",
     "intro": {
-        "ja": "斯くして奴は死んだ",
-        "en": "And Thus He Died"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "どこでもバイタルを見ることが出来ます。",
         "en": "Can check Vitals from anywhere."
     },
-    "abilities_title": {
-        "ja": "ポータブルバイタル",
-        "en": "Portable Vitals"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "ポータブルバイタル",
-                "en": "Portable Vitals"
-            },
-            "description": {
-                "ja": "どこでもバイタルを見ることが出来ます。",
-                "en": "Lets you check Vitals from anywhere."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

@@ -1,37 +1,21 @@
 {
     "id": "forensics",
-    "icon": "Forensic.png",
+    "icon": "Forensics.png",
     "illust": "Forensics.png",
     "name": {
         "ja": "フォレンジック",
-        "en": "Forensics"
+        "en": ""
     },
     "team": "モディファイア",
-    "color": "12, 90, 147",
+    "color": "",
     "intro": {
-        "ja": "その死こそが、最後の刻み。",
-        "en": "That Death Is the Final Mark."
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "追放されたプレイヤーがインポスターかそうでないかがわかります。",
-        "en": "You learn whether an ejected player was an Impostor or not."
+        "en": ""
     },
-    "abilities_title": {
-        "ja": "検視",
-        "en": "Forensics"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "検視",
-                "en": "Forensics"
-            },
-            "description": {
-                "ja": "追放されたプレイヤーがインポスターかそうでないかがわかります。",
-                "en": "Lets you learn whether an ejected player was an Impostor or not."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

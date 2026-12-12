@@ -7,32 +7,16 @@
         "en": "Magician"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "奇術の使い手",
         "en": "Master of Illusions"
     },
     "description": {
         "ja": "プレイヤーの位置をシャッフルするインポスターです。",
-        "en": "An Impostor who shuffles players' positions."
+        "en": "An Impostor who shuffles player positions."
     },
-    "abilities_title": {
-        "ja": "マジック",
-        "en": "Magic"
-    },
-    "abilities": [
-        {
-            "button": "MagicButton.png",
-            "name": {
-                "ja": "マジック",
-                "en": "Magic"
-            },
-            "description": {
-                "ja": "プレイヤーの位置をシャッフルします。",
-                "en": "Shuffles the positions of players."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
@@ -43,9 +27,9 @@
         {
             "name": {
                 "ja": "マジック使用可能回数",
-                "en": "Number of Magic Uses"
+                "en": "Magic Uses"
             }
         }
     ],
-    "from": "ExR"
+    "from": "Original"
 }

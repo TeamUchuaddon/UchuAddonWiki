@@ -7,31 +7,15 @@
         "en": "Gloom"
     },
     "team": "モディファイア",
-    "color": "68, 148, 83",
+    "color": "",
     "intro": {
-        "ja": "曇り日の暗雲",
-        "en": "Dark Clouds on a Gloomy Day"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "通常時と停電時の視界が逆転します。",
-        "en": "Your vision is inverted between normal and blackout conditions."
+        "en": "Vision inverts between normal and blackout."
     },
-    "abilities_title": {
-        "ja": "暗視",
-        "en": "Night Vision"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "暗視",
-                "en": "Night Vision"
-            },
-            "description": {
-                "ja": "通常時と停電時の視界が逆転します。",
-                "en": "Your vision is inverted between normal and blackout conditions."
-            }
-        }
-    ],
+    "abilities": [],
     "from": "Original"
 }

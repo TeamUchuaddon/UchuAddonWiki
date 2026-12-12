@@ -1,0 +1,25 @@
+{
+    "id": "nicesummoner",
+    "icon": "NiceSummoner.png",
+    "illust": "NiceSummoner.png",
+    "name": {
+        "ja": "",
+        "en": "Summoner"
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": "This Is Our Board"
+    },
+    "description": {
+        "ja": "",
+        "en": "Summons a contracted player to your location."
+    },
+    "abilities_title": {
+        "ja": "",
+        "en": "Summoning Magic"
+    },
+    "abilities": [],
+    "from": "Original"
+}

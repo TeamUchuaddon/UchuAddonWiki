@@ -4,70 +4,74 @@
     "illust": "Commander.png",
     "name": {
         "ja": "コマンダー",
-        "en": "Commander"
+        "en": ""
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "最高司令官",
-        "en": "Supreme Commander"
+        "en": ""
     },
     "description": {
-        "ja": "リーダーとしてインポスターを統率するインポスターです。",
-        "en": "An Impostor who leads and commands the other Impostors."
+        "ja": "インポスターへ指令を出します。",
+        "en": ""
     },
     "abilities_title": {
         "ja": "総司令",
-        "en": "Command"
+        "en": ""
     },
     "abilities": [
         {
             "button": "CommanderCommandButton.png",
             "name": {
                 "ja": "指令",
-                "en": "Command"
+                "en": ""
             },
             "description": {
-                "ja": "インポスター全員のキルクールダウンを短縮します\n指令後は一定時間ボタンのクールが進まない時間が発生します。",
-                "en": "Shortens the kill cooldown of all Impostors.\nAfter a command, there is a period during which the button cooldown does not progress."
+                "ja": "インポスター全員のキルクールダウンを%COOL%秒に短縮します。\n指令終了後は、%LOST%秒間ボタンクールが動かない待機時間が発生します。",
+                "en": ""
             }
         }
     ],
+    "ability_summary": {
+        "ja": "仲間のインポスターに対して指令を出します。",
+        "en": ""
+    },
     "options": [
         {
             "name": {
                 "ja": "指令使用可能数",
-                "en": "Number of Command Uses"
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "指令クールダウン",
-                "en": "Command Cooldown"
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "指令時のキルクールダウン",
-                "en": "Kill Cooldown During Command"
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "指令持続時間",
-                "en": "Command Duration"
+                "en": ""
             }
         },
         {
             "name": {
                 "ja": "指令後の待機時間",
-                "en": "Waiting Time After Command"
+                "en": ""
             },
             "description": {
                 "ja": "クールダウンの動かない待機時間の秒数を設定します。",
-                "en": "Sets the number of seconds during which the cooldown does not progress."
+                "en": ""
             }
         }
     ],
-    "from": "ExR"
+    "from": "Original"
 }

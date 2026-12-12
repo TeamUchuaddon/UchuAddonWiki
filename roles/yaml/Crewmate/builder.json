@@ -1,0 +1,49 @@
+{
+    "id": "builder",
+    "icon": "Builder.png",
+    "illust": "Builder.png",
+    "name": {
+        "ja": "ビルダー",
+        "en": ""
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "おやかたの大仕事",
+        "en": ""
+    },
+    "description": {
+        "ja": "壁を壊して新たな道を作れるクルーメイトです。",
+        "en": ""
+    },
+    "abilities_title": {
+        "ja": "豪快な改修工事",
+        "en": ""
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "壊すクールダウン",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "壁の破壊可能数",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "壁の耐久値",
+                "en": ""
+            },
+            "description": {
+                "ja": "何回壁を叩くと壊せるか設定できます。",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}

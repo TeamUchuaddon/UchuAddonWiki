@@ -7,43 +7,47 @@
         "en": "Anchor"
     },
     "team": "ニュートラル",
-    "color": "8, 0, 237",
+    "color": "",
     "intro": {
         "ja": "深淵を繋ぎ止めろ",
-        "en": "Tether the Abyss"
+        "en": "Hold the Abyss in Place"
     },
     "description": {
         "ja": "一定回数アンカーを設置する第三陣営です。",
-        "en": "A third-party faction who places a certain number of anchors."
+        "en": "A Neutral that places anchors a set number of times."
     },
     "abilities_title": {
-        "ja": "理論特異点",
-        "en": "Theoretical Singularity"
+        "ja": "論理特異点",
+        "en": "Logical Singularity"
     },
     "abilities": [
         {
-            "button": "AnchorButton.png",
+            "button": "AnchorPlaceButton.png",
             "name": {
                 "ja": "設置",
                 "en": "Place"
             },
             "description": {
                 "ja": "アンカーを設置します。設置した時周りに通知がされます。",
-                "en": "Places an anchor. A notification is sent to nearby players when placed."
+                "en": "Places an anchor. Surrounding players are notified when one is placed."
             }
         },
         {
-            "button": "AnchorFakeButton.png",
+            "button": "AnchorFakenoticeButton.png",
             "name": {
                 "ja": "幻聴",
                 "en": "Phantom Sound"
             },
             "description": {
                 "ja": "既にアンカーを設置した場所から通知を出すことができます。",
-                "en": "Emits a notification from a location where an anchor has already been placed."
+                "en": "Triggers a notification from a previously placed anchor."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "指定回数アンカーを設置した後直後の会議を生き残ることによって勝利します。",
+        "en": "Wins by surviving the meeting immediately after placing the required number of anchors."
+    },
     "options": [
         {
             "name": {
@@ -54,7 +58,7 @@
         {
             "name": {
                 "ja": "アンカー設置数",
-                "en": "Number of Anchor Placements"
+                "en": "Anchors to Place"
             }
         },
         {
@@ -66,19 +70,19 @@
         {
             "name": {
                 "ja": "ターン毎の設置可能回数",
-                "en": "Placements Allowed per Round"
+                "en": "Anchors per Turn"
             }
         },
         {
             "name": {
                 "ja": "幻聴回数",
-                "en": "Number of Phantom Sounds"
+                "en": "Phantom Sound Uses"
             }
         },
         {
             "name": {
                 "ja": "アンカーの通知が聞こえる範囲",
-                "en": "Range Within Which Anchor Notifications Are Heard"
+                "en": "Anchor Notification Range"
             }
         }
     ],

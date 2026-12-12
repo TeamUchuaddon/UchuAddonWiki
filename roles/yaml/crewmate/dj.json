@@ -7,53 +7,37 @@
         "en": "DJ"
     },
     "team": "クルーメイト",
-    "color": "173, 3, 252",
+    "color": "",
     "intro": {
         "ja": "沸け！虹色フェスティバル",
-        "en": "Ignite! Rainbow Festival"
+        "en": "Boil! Rainbow Festival"
     },
     "description": {
         "ja": "フロアを沸かせるクルーメイトです。",
-        "en": "A Crewmate who hypes up the dance floor."
+        "en": "A Crewmate that makes the Floor Admin boil.。"
     },
-    "abilities_title": {
-        "ja": "スクラッチ",
-        "en": "Scratch"
-    },
-    "abilities": [
-        {
-            "button": "DJButton.png",
-            "name": {
-                "ja": "スクラッチ",
-                "en": "Scratch"
-            },
-            "description": {
-                "ja": "周囲のプレイヤーの視界を光らせます。",
-                "en": "Flashes the vision of nearby players."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "スクラッチクールダウン",
-                "en": "Scratch Cooldown"
+                "en": "ScratchCooldown"
             }
         },
         {
             "name": {
                 "ja": "フラッシュ回数",
-                "en": "Number of Flashes"
+                "en": "Flash Count"
             },
             "description": {
-                "ja": "スキル使用時の視界フラッシュ回数を設定します。",
-                "en": "Sets the number of vision flashes when the ability is used."
+                "ja": "スキル使用時のフラッシュ回数を設定します。",
+                "en": "Set the number of flashes when using the skill."
             }
         },
         {
             "name": {
                 "ja": "スクラッチ範囲",
-                "en": "Scratch Range"
+                "en": "ScratchRange"
             }
         }
     ],

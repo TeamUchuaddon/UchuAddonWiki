@@ -1,48 +1,84 @@
 {
-  "id": "monitor",
-  "icon": "Proxy&Monitor.png",
-  "illust": "Monitor.png",
-  "name": {
-    "ja": "モニター",
-    "en": "Monitor"
-  },
-  "team": "クルーメイト",
-  "color": "198, 17, 17",
-  "intro": {
-    "ja": "万象を瞰る電子妖精",
-    "en": "The Digital Fairy Who Watches All"
-  },
-  "description": {
-    "ja": "プロキシと連携するマッドメイトです。",
-    "en": "A Madmate who cooperates with the Proxy."
-  },
-  "abilities_title": {
-    "ja": "CODE FAIRY",
-    "en": "CODE FAIRY"
-  },
-  "abilities": [
-    {
-      "button": "ProxyButton.png",
-      "name": {
-        "ja": "申請",
-        "en": "Request"
-      },
-      "description": {
-        "ja": "プロキシに役職チェンジをリクエストします。",
-        "en": "Requests a role change from the Proxy."
-      }
+    "id": "monitor",
+    "icon": "Monitor.png",
+    "illust": "Monitor.png",
+    "name": {
+        "ja": "モニター",
+        "en": "Monitor"
     },
-    {
-      "button": "ProxyRequestButton.png",
-      "name": {
-        "ja": "承認",
-        "en": "Approve"
-      },
-      "description": {
-        "ja": "リクエストされたプロキシがこのボタンを押すと役職がチェンジされます。",
-        "en": "When the requested Proxy presses this button, the role change takes effect."
-      }
-    }
-  ],
-  "from": "Original"
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "万象を瞰る電子妖精",
+        "en": "Electronic Fairy Observing All Things"
+    },
+    "description": {
+        "ja": "プロキシと連携するマッドメイトです。",
+        "en": "A Madmate that works with Proxy."
+    },
+    "abilities_title": {
+        "ja": "CODE FAIRY",
+        "en": "UniqueAbility \"CODE FAIRY\""
+    },
+    "abilities": [
+        {
+            "button": "MonitorRequestButton.png",
+            "name": {
+                "ja": "申請",
+                "en": "Application"
+            },
+            "description": {
+                "ja": "プロキシと役職を即座にチェンジします",
+                "en": "Requests a Role Change from a Proxy."
+            }
+        },
+        {
+            "button": "MonitorApprovalButton.png",
+            "name": {
+                "ja": "",
+                "en": "Approval"
+            },
+            "description": {
+                "ja": "",
+                "en": "When the requested Proxy presses this button\nthe Role is changed."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "モニターはプロキシをサポートするマッドメイトです。",
+        "en": "Monitor is a Madmate that supports Proxy."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "停電を修理可能",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "通信障害を修理可能",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "インポスター視界",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "ベントの使用",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "ベント間の移動",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
 }

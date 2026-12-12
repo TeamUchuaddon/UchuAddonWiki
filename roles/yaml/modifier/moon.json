@@ -7,31 +7,15 @@
         "en": "Moon"
     },
     "team": "モディファイア",
-    "color": "255, 255, 20",
+    "color": "",
     "intro": {
-        "ja": "Moon Light-Night",
-        "en": "Moon Light-Night"
+        "ja": "",
+        "en": "Satellite Under the Moon"
     },
     "description": {
-        "ja": "停電の影響を受けません。",
+        "ja": "停電の影響を受けません",
         "en": "Unaffected by blackouts."
     },
-    "abilities_title": {
-        "ja": "月光",
-        "en": "Moonlight"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "月光",
-                "en": "Moonlight"
-            },
-            "description": {
-                "ja": "停電の影響を受けません。",
-                "en": "Unaffected by blackouts."
-            }
-        }
-    ],
-    "from": "TOHK"
+    "abilities": [],
+    "from": "Original"
 }

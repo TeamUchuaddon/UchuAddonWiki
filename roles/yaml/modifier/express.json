@@ -7,39 +7,15 @@
         "en": "Express"
     },
     "team": "モディファイア",
-    "color": "121, 126, 208",
+    "color": "",
     "intro": {
-        "ja": "光速の指先で",
-        "en": "At the Speed of Light"
+        "ja": "",
+        "en": ""
     },
     "description": {
-        "ja": "足が速いです。",
-        "en": "You move fast."
+        "ja": "足が速いです",
+        "en": "Has fast feet."
     },
-    "abilities_title": {
-        "ja": "高速移動",
-        "en": "High-Speed Movement"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "高速移動",
-                "en": "High-Speed Movement"
-            },
-            "description": {
-                "ja": "足が速いです。",
-                "en": "You move fast."
-            }
-        }
-    ],
-    "options": [
-        {
-            "name": {
-                "ja": "速度倍率",
-                "en": "Speed Multiplier"
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

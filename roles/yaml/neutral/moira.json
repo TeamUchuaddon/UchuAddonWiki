@@ -7,14 +7,14 @@
         "en": "Moira"
     },
     "team": "ニュートラル",
-    "color": "194, 125, 207",
+    "color": "",
     "intro": {
         "ja": "万象の織り手",
-        "en": "Weaver of All Things"
+        "en": "Weaver of all things"
     },
     "description": {
-        "ja": "プレイヤーの役職を交換する第三陣営です。設定回数役職を交換すると勝利します。",
-        "en": "A third-party faction who swaps players' roles. Wins after swapping the configured number of times."
+        "ja": "モイラはプレイヤーの役職を交換することができます。交換は全員視点で通知されます。\nまた、全員の役職を把握することができます。",
+        "en": "Moira can swap players' roles. Swaps are announced to all players.\nMoira can also see everyone's roles."
     },
     "abilities_title": {
         "ja": "運命操作",
@@ -29,7 +29,7 @@
             },
             "description": {
                 "ja": "ターゲットを交換対象に追加します。",
-                "en": "Adds the target to the list of swap candidates."
+                "en": "Adds a target to the swap candidates."
             }
         },
         {
@@ -39,25 +39,27 @@
                 "en": "Manipulate"
             },
             "description": {
-                "ja": "選択した二人の役職を入れ替えます。交換は全員視点で通知されます。",
-                "en": "Swaps the roles of the two selected players. The swap is announced to everyone."
+                "ja": "選択した二人の役職を入れ替えます。",
+                "en": "Swaps the roles of two selected players."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "設定回数役職を交換後、%WIN%勝利します。",
+        "en": "After swapping roles the set number of times, %WIN% win."
+    },
     "options": [
         {
             "name": {
                 "ja": "交換に啓示が必要",
-                "en": "Revelation Required to Swap"
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "啓示クールダウン",
-                        "en": "Revelation Cooldown"
-                    }
-                }
-            ]
+                "en": "Revelation Required for Swap"
+            }
+        },
+        {
+            "name": {
+                "ja": "啓示クールダウン",
+                "en": "Revelation Cooldown"
+            }
         },
         {
             "name": {
@@ -73,12 +75,48 @@
             "options": [
                 {
                     "name": {
-                        "ja": "勝利に生存が必要",
-                        "en": "Must Survive to Win"
+                        "ja": "単独勝利",
+                        "en": "Solo Win"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "共存勝利",
+                        "en": "Coexist Win"
                     }
                 }
             ]
+        },
+        {
+            "name": {
+                "ja": "勝利に生存が必要",
+                "en": "Must Be Alive to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "投票先を視認可能",
+                "en": "Can See Votes"
+            }
+        },
+        {
+            "name": {
+                "ja": "他人の役職を視認可能",
+                "en": "Can See Others' Roles"
+            }
+        },
+        {
+            "name": {
+                "ja": "緊急会議ボタンを使用可能",
+                "en": "Can Use Emergency Button"
+            }
+        },
+        {
+            "name": {
+                "ja": "投票数も交換する",
+                "en": "Also Swap Vote Counts"
+            }
         }
     ],
-    "from": "SNR"
+    "from": "Original"
 }

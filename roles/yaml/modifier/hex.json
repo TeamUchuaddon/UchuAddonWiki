@@ -7,31 +7,15 @@
         "en": "Hex"
     },
     "team": "モディファイア",
-    "color": "236, 0, 140",
+    "color": "",
     "intro": {
-        "ja": "魂の対価",
-        "en": "The Price of a Soul"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "追放された際、ランダムで1人が道連れされます。",
-        "en": "When ejected, one random player is dragged down with you."
+        "en": "When voted out, takes a random player down with them."
     },
-    "abilities_title": {
-        "ja": "呪縛",
-        "en": "Curse"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "呪縛",
-                "en": "Curse"
-            },
-            "description": {
-                "ja": "追放された際、ランダムで1人が道連れされます。",
-                "en": "When ejected, one random player is dragged down with you."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

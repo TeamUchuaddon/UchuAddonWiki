@@ -7,80 +7,129 @@
         "en": "Admiral"
     },
     "team": "クルーメイト",
-    "color": "61, 88, 179",
+    "color": "",
     "intro": {
-        "ja": "絶対権限",
-        "en": "Absolute Authority"
+        "ja": "その旗のもとに",
+        "en": "Absolute Command"
     },
     "description": {
-        "ja": "提督権限を行使し追放を防ぐクルーメイトです。",
-        "en": "A Crewmate who exercises the Admiral's authority to prevent ejections."
+        "ja": "提督として船を導くクルーメイトです。",
+        "en": "A Crewmate who can exercise Admiral Authority to prevent Expulsion."
     },
     "abilities_title": {
-        "ja": "絶対的提督権限",
-        "en": "Absolute Admiral's Authority"
+        "ja": "総員、応答せよ！",
+        "en": "Inherent Ability \"Absolute Admiral Command\""
     },
     "abilities": [
         {
-            "button": "AdmiralSkillButton.png",
+            "button": "AdmiralCallButton.png",
             "name": {
-                "ja": "提督権限",
-                "en": "Admiral's Authority"
+                "ja": "点呼",
+                "en": ""
             },
             "description": {
-                "ja": "追放を防ぎます。能力を発動した会議は追放者が出ても死にません。",
-                "en": "Prevents an ejection. During the meeting in which this ability is used, no one will be ejected even if a player receives the majority of votes."
+                "ja": "プレイヤー全員に点呼を呼びかけます。",
+                "en": ""
+            }
+        },
+        {
+            "button": "AdmiralResponseButton.png",
+            "name": {
+                "ja": "応答",
+                "en": ""
+            },
+            "description": {
+                "ja": "点呼に応答します。\nマップで<b>位置</b>を選択し、その位置をアドミラルに送信します。",
+                "en": ""
+            }
+        },
+        {
+            "button": "AdmiralCloseButton.png",
+            "name": {
+                "ja": "点呼終了",
+                "en": ""
+            },
+            "description": {
+                "ja": "点呼を締め切ります。\n終了することで、送信された位置を確認できるようになります。",
+                "en": ""
+            }
+        },
+        {
+            "button": "AdmiralSkillButton.png",
+            "name": {
+                "ja": "",
+                "en": "Admiral Command"
+            },
+            "description": {
+                "ja": "",
+                "en": "Prevents Expulsion. Deaths are prevented in meetings where the ability is activated even if someone is expelled."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "点呼を呼びかけ、他プレイヤーから位置を集めます。\n議論を整理し、会議を導きましょう！",
+        "en": "Admiral is a Crewmate that prevents Expulsion. Meetings using the ability prevent Expulsion."
+    },
     "options": [
         {
             "name": {
-                "ja": "提督権限使用可能回数",
-                "en": "Number of Times Admiral's Authority Can Be Used"
+                "ja": "点呼使用可能数",
+                "en": ""
             }
         },
         {
             "name": {
-                "ja": "役職を公開",
+                "ja": "投票先の視認",
+                "en": "Anonymous Vote Penetration"
+            },
+            "description": {
+                "ja": "匿名投票がオンでも、プレイヤーの投票先が分かります。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "アドミラルの処理を停止",
+                "en": ""
+            },
+            "description": {
+                "ja": "【注意】このオプションは応答ボタンが条件を無視して出現してしまう問題を修正するための物です。\nアドミラルでプレイする際は絶対にオンにしないでください、正しく動作しなくなります。\nオプションがオンの場合、応答ボタンが必ず生成されなくなります。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "",
+                "en": "Available Uses of Admiral Authority"
+            }
+        },
+        {
+            "name": {
+                "ja": "",
                 "en": "Reveal Role"
             },
             "description": {
-                "ja": "設定量のタスクを終えた時、アドミラルの名前が変色します。",
-                "en": "When the set number of tasks is completed, the Admiral's name changes color."
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "役職公開タスク数",
-                        "en": "Tasks Required to Reveal Role"
-                    }
-                }
-            ]
-        },
-        {
-            "name": {
-                "ja": "匿名投票貫通",
-                "en": "Bypass Anonymous Voting"
+                "ja": "",
+                "en": "When the set number of Tasks are completed, Admiral's name changes color."
             }
         },
         {
             "name": {
-                "ja": "アドミラル推察不可",
-                "en": "Admiral Cannot Be Guessed"
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "役職非公開時推察可能",
-                        "en": "Allow Guessing When Role Is Not Revealed"
-                    },
-                    "description": {
-                        "ja": "役職が開示されていない場合に推察可能にします",
-                        "en": "Allows guessing when the role has not yet been revealed."
-                    }
-                }
-            ]
+                "ja": "",
+                "en": "Role Reveal Task Count"
+            }
+        },
+        {
+            "name": {
+                "ja": "",
+                "en": "Cannot Guess Admiral"
+            }
+        },
+        {
+            "name": {
+                "ja": "",
+                "en": "Can Guess When Role is Private"
+            }
         }
     ],
     "from": "Original"

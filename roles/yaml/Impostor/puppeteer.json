@@ -1,0 +1,83 @@
+{
+    "id": "puppeteer",
+    "icon": "Puppeteer.png",
+    "illust": "Puppeteer.png",
+    "name": {
+        "ja": "パペッティア",
+        "en": ""
+    },
+    "team": "インポスター",
+    "color": "",
+    "intro": {
+        "ja": "囚われの傀儡",
+        "en": ""
+    },
+    "description": {
+        "ja": "死体を操り動かすインポスターです。",
+        "en": ""
+    },
+    "abilities_title": {
+        "ja": "絡繰りドール",
+        "en": ""
+    },
+    "abilities": [
+        {
+            "button": "PuppeteerPuppetButton.png",
+            "name": {
+                "ja": "操る",
+                "en": ""
+            },
+            "description": {
+                "ja": "",
+                "en": ""
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "操るクールダウン",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "キルと能力クールダウンの同期",
+                "en": ""
+            },
+            "description": {
+                "ja": "オンにすると、キル時・能力使用時にキルクールダウンと能力クールダウンが共々リセットされます。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "死体の移動速度",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "死体の灯り",
+                "en": ""
+            },
+            "description": {
+                "ja": "オンにすると操られてる死体が微かに光るようになります。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "微かな手掛かり",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "キルしたのは%COLOR%のプレイヤーのようだ...",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}

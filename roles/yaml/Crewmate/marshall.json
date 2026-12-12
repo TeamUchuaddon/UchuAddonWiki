@@ -1,0 +1,49 @@
+{
+    "id": "marshall",
+    "icon": "Marshall.png",
+    "illust": "Marshall.png",
+    "name": {
+        "ja": "マーシャル",
+        "en": "Marshall"
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "タクティカルシステム",
+        "en": "Tactical System"
+    },
+    "description": {
+        "ja": "プレイヤーにキルボタンを付与できるクルーメイトです。",
+        "en": "This is a crewmate that can grant players a kill button."
+    },
+    "abilities_title": {
+        "ja": "タクティカルオーダー",
+        "en": "Inherent Ability [Tactical Orders]"
+    },
+    "abilities": [
+        {
+            "button": "MarshallProvisionButton.png",
+            "name": {
+                "ja": "支給",
+                "en": "Provision"
+            },
+            "description": {
+                "ja": "プレイヤーに<b>モディファイアデプロイド</b>を付与します。\n<b>デプロイド</b>が付与されると、一度だけプレイヤーをキルできるようになります。",
+                "en": "Grants the player <b>Modifier Deployed</b>. When\n<b>Deploy</b> is applied, the player gains the ability to kill another player once."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プレイヤーにキルボタンを付与することができます。",
+        "en": "You can give players a kill button."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "支給可能回数",
+                "en": "Number of Provision"
+            }
+        }
+    ],
+    "from": "Original"
+}

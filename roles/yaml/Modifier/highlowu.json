@@ -1,0 +1,41 @@
+{
+    "id": "highlowu",
+    "icon": "HighLowU.png",
+    "illust": "HighLowU.png",
+    "name": {
+        "ja": "",
+        "en": "High Low"
+    },
+    "team": "モディファイア",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "",
+        "en": "On a lucky vote, the configured number of votes is added.\nOn an unlucky vote, the configured number is subtracted."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "成功する確率",
+                "en": "Success Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "成功時の票数",
+                "en": "Vote Count on Success"
+            }
+        },
+        {
+            "name": {
+                "ja": "失敗時の票数",
+                "en": "Vote Count on Failure"
+            }
+        }
+    ],
+    "from": "Original"
+}

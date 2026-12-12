@@ -4,34 +4,18 @@
     "illust": "Toughness.png",
     "name": {
         "ja": "タフネス",
-        "en": "Toughness"
+        "en": ""
     },
     "team": "モディファイア",
-    "color": "222, 223, 255",
+    "color": "",
     "intro": {
-        "ja": "神の加護",
-        "en": "Divine Protection"
+        "ja": "",
+        "en": ""
     },
     "description": {
-        "ja": "1度だけキルを防ぎます。",
-        "en": "Blocks a kill once."
+        "ja": "1度だけキルを防ぎます",
+        "en": ""
     },
-    "abilities_title": {
-        "ja": "バリア",
-        "en": "Barrier"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "バリア展開",
-                "en": "Deploy Barrier"
-            },
-            "description": {
-                "ja": "タスクをこなすことでキルを防ぐバリアを展開します。",
-                "en": "Completing tasks deploys a barrier that blocks a kill."
-            }
-        }
-    ],
-    "from": "TOHY"
+    "abilities": [],
+    "from": "Original"
 }

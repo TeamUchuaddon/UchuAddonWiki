@@ -7,37 +7,21 @@
         "en": "Bakery"
     },
     "team": "クルーメイト",
-    "color": "3, 252, 111",
+    "color": "",
     "intro": {
         "ja": "今日も平和を届ける",
-        "en": "Delivering Peace Today as Well"
+        "en": "Delivering Peace Today, Too"
     },
     "description": {
         "ja": "毎ターンパンを焼くクルーメイトです。",
-        "en": "A Crewmate who bakes bread each round."
+        "en": "A Crewmate who bakes bread every turn."
     },
-    "abilities_title": {
-        "ja": "パン焼き",
-        "en": "Bread Baking"
-    },
-    "abilities": [
-        {
-            "button": "passBreadButton.png",
-            "name": {
-                "ja": "渡す",
-                "en": "Pass"
-            },
-            "description": {
-                "ja": "焼いたパンをプレイヤーに渡します。",
-                "en": "Passes a baked bread to a player."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "渡すクールダウン",
-                "en": "Pass Cooldown"
+                "en": "Hand-Off Cooldown"
             }
         },
         {

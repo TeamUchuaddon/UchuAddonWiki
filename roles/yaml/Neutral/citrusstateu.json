@@ -1,0 +1,21 @@
+{
+    "id": "citrusstateu",
+    "icon": "CitrusStateU.png",
+    "illust": "CitrusStateU.png",
+    "name": {
+        "ja": "柑橘状態",
+        "en": "Citrus State"
+    },
+    "team": "ニュートラル",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "シトラスによって感染させられたプレイヤーです。\n自身が死亡する、もしくは感染させたシトラスが死亡すると解除されます。",
+        "en": "A player infected by Citrus.\nThe state is removed when you die or when the Citrus who infected you dies."
+    },
+    "abilities": [],
+    "from": "Original"
+}

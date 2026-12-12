@@ -7,7 +7,7 @@
         "en": "Trigger"
     },
     "team": "クルーメイト",
-    "color": "227, 227, 227",
+    "color": "",
     "intro": {
         "ja": "銀の銃弾",
         "en": "Silver Bullet"
@@ -28,22 +28,15 @@
                 "en": "Analyze"
             },
             "description": {
-                "ja": "ベントを解析します。解析したベントを誰かが使うと会議で報告を受け取ります。",
-                "en": "Analyzes a vent. If someone uses an analyzed vent, you receive a report during a meeting."
-            }
-        },
-        {
-            "button": "TriggerDragButton.png",
-            "name": {
-                "ja": "移設",
-                "en": "Relocate"
-            },
-            "description": {
-                "ja": "ベントを掴み、移設します。",
-                "en": "Grabs a vent and relocates it."
+                "ja": "ベントを解析します。解析したベントを誰かが使うと\n様々な報告を受け取ります。",
+                "en": "Analyzes a vent. When someone uses an analyzed vent,\nyou receive a report at the next meeting."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "ベントを解析・移設することが出来ます。",
+        "en": "Can analyze and relocate vents."
+    },
     "options": [
         {
             "name": {
@@ -54,17 +47,17 @@
         {
             "name": {
                 "ja": "解析使用可能回数",
-                "en": "Number of Analyze Uses"
+                "en": "Analyze Uses"
             }
         },
         {
             "name": {
                 "ja": "明暗の表示",
-                "en": "Show Light/Dark Result"
+                "en": "Show Light/Dark"
             },
             "description": {
                 "ja": "解析の結果に明暗結果を追加します。",
-                "en": "Adds a light/dark result to the analysis output."
+                "en": "Adds a light/dark indicator to the analyze result."
             }
         },
         {
@@ -77,6 +70,38 @@
             "name": {
                 "ja": "移設持続時間",
                 "en": "Relocate Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベントの使用を検知しました。",
+                "en": "Vent use detected"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "解析報告",
+                        "en": "Analysis Report"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "%COLOR%",
+                        "en": ""
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "明暗結果：明",
+                "en": "Light/Dark Result: Light"
+            }
+        },
+        {
+            "name": {
+                "ja": "明暗結果：暗",
+                "en": "Light/Dark Result: Dark"
             }
         }
     ],

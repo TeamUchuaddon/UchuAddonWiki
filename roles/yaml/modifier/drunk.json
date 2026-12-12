@@ -7,37 +7,21 @@
         "en": "Drunk"
     },
     "team": "モディファイア",
-    "color": "247, 195, 148",
+    "color": "",
     "intro": {
         "ja": "昨日は飲みすぎた...",
-        "en": "Had Too Much Last Night..."
+        "en": "I drank too much yesterday..."
     },
     "description": {
         "ja": "常に移動方向がおかしくなります。",
-        "en": "Your movement direction is always off."
+        "en": "Movement direction is always off."
     },
-    "abilities_title": {
-        "ja": "泥酔",
-        "en": "Dead Drunk"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "泥酔",
-                "en": "Dead Drunk"
-            },
-            "description": {
-                "ja": "常に移動方向がおかしくなります。",
-                "en": "Your movement direction is always off."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "会議後に移動方向を再シャッフル",
-                "en": "Reshuffle Movement Direction After Meetings"
+                "en": "Re-shuffle Direction After Meeting"
             }
         }
     ],

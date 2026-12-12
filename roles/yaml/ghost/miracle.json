@@ -7,14 +7,14 @@
         "en": "Miracle"
     },
     "team": "ゴースト",
-    "color": "243, 255, 163",
+    "color": "",
     "intro": {
         "ja": "天文確率のキセキ",
-        "en": "A Miracle of Astronomical Odds"
+        "en": "Astronomical Odds"
     },
     "description": {
         "ja": "生きているプレイヤーと自身の役職を交換します。",
-        "en": "Swaps roles with a living player."
+        "en": "Swaps your role with a living player's role."
     },
     "abilities_title": {
         "ja": "ミラクルスワップ",
@@ -22,14 +22,14 @@
     },
     "abilities": [
         {
-            "button": "MiracleButton.png",
+            "button": "MiracleSwapButton.png",
             "name": {
                 "ja": "スワップ",
                 "en": "Swap"
             },
             "description": {
-                "ja": "対象のプレイヤーと、次の会議後役職を交換します。",
-                "en": "Swaps roles with the target player after the next meeting."
+                "ja": "対象のプレイヤーと、次の会議後\n役職を交換します。\n%ACTION%",
+                "en": "Swap roles with the target player\nafter the next meeting.\n%ACTION%"
             }
         }
     ],
@@ -43,7 +43,7 @@
         {
             "name": {
                 "ja": "スワップ使用可能数",
-                "en": "Number of Swap Uses"
+                "en": "Swap Uses"
             }
         },
         {
@@ -61,7 +61,7 @@
                 {
                     "name": {
                         "ja": "第三陣営以外",
-                        "en": "Except Third-Party Factions"
+                        "en": "Exclude Neutral"
                     }
                 },
                 {

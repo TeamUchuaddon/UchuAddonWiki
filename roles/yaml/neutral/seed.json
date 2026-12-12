@@ -7,32 +7,16 @@
         "en": "Seed"
     },
     "team": "ニュートラル",
-    "color": "106, 178, 189",
+    "color": "",
     "intro": {
         "ja": "涙の花",
-        "en": "Flower of Tears"
+        "en": "Flower of tears"
     },
     "description": {
         "ja": "共生相手と共に勝利する第三陣営です。",
-        "en": "A third-party faction who wins alongside a symbiotic partner."
+        "en": "A Neutral that wins together with their symbiotic partner."
     },
-    "abilities_title": {
-        "ja": "咲き始めのクローバー",
-        "en": "Budding Clover"
-    },
-    "abilities": [
-        {
-            "button": "SeedButton.png",
-            "name": {
-                "ja": "共生",
-                "en": "Symbiosis"
-            },
-            "description": {
-                "ja": "対象と共生します。共生相手と共に勝利することが出来ます。",
-                "en": "Enters a symbiotic bond with the target. You can win alongside your symbiotic partner."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
@@ -43,7 +27,17 @@
         {
             "name": {
                 "ja": "共生使用可能回数",
-                "en": "Number of Symbiosis Uses"
+                "en": "Symbiosis Uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "役職の視認",
+                "en": ""
+            },
+            "description": {
+                "ja": "オンにすると共生対象の役職が見えるようになります。",
+                "en": ""
             }
         },
         {
@@ -54,33 +48,37 @@
         },
         {
             "name": {
+                "ja": "死亡した共生対象に追加勝利不可",
+                "en": ""
+            }
+        },
+        {
+            "name": {
                 "ja": "シードゲージ",
                 "en": "Seed Gauge"
             },
             "description": {
                 "ja": "勝利にシードゲージを必要にします。",
-                "en": "Requires the Seed Gauge for victory."
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "勝利に必要なゲージ量",
-                        "en": "Gauge Amount Required to Win"
-                    }
-                },
-                {
-                    "name": {
-                        "ja": "余剰ゲージ量",
-                        "en": "Surplus Gauge Amount"
-                    }
-                },
-                {
-                    "name": {
-                        "ja": "シードゲージの減少速度",
-                        "en": "Seed Gauge Decay Rate"
-                    }
-                }
-            ]
+                "en": "Requires the Seed Gauge to win."
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利に必要なゲージ量",
+                "en": "Gauge Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "余剰ゲージ量",
+                "en": "Surplus Gauge Amount"
+            }
+        },
+        {
+            "name": {
+                "ja": "シードゲージの減少速度",
+                "en": "Seed Gauge Decay Rate"
+            }
         }
     ],
     "from": "Original"

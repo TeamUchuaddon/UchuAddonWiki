@@ -7,49 +7,33 @@
         "en": "Operator"
     },
     "team": "クルーメイト",
-    "color": "107, 242, 154",
+    "color": "",
     "intro": {
         "ja": "逆行する砂時計",
-        "en": "The Reversing Hourglass"
+        "en": "Emergency Operation"
     },
     "description": {
         "ja": "会議時間を増やすクルーメイトです。",
-        "en": "A Crewmate who extends meeting time."
+        "en": "A Crewmate that increases Meeting Duration."
     },
-    "abilities_title": {
-        "ja": "オペレート",
-        "en": "Operate"
-    },
-    "abilities": [
-        {
-            "button": "OperateButton.png",
-            "name": {
-                "ja": "オペレート",
-                "en": "Operate"
-            },
-            "description": {
-                "ja": "会議時間を増加させる申請を出します。",
-                "en": "Submits a request to extend the meeting time."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "オペレート使用可能数",
-                "en": "Number of Operate Uses"
+                "en": "OperateAvailable Count"
             }
         },
         {
             "name": {
                 "ja": "増加会議時間",
-                "en": "Added Meeting Time"
+                "en": "Increase Meeting Duration"
             }
         },
         {
             "name": {
                 "ja": "オペレート時スキップ不可",
-                "en": "Cannot Skip When Operate Is Used"
+                "en": "Cannot Skip During Operate"
             }
         }
     ],

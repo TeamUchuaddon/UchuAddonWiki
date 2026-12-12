@@ -7,32 +7,16 @@
         "en": "Static"
     },
     "team": "モディファイア",
-    "color": "228, 255, 25",
+    "color": "",
     "intro": {
-        "ja": "電脳の潰散",
-        "en": "Collapse of the Cyber Mind"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "アドミン・バイタルの情報が正しく表示されません。",
-        "en": "Admin and Vitals information is not displayed correctly."
+        "en": "Admin/Vitals information not displayed correctly."
     },
-    "abilities_title": {
-        "ja": "妨害電波",
-        "en": "Jamming Signal"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "妨害電波",
-                "en": "Jamming Signal"
-            },
-            "description": {
-                "ja": "アドミン・バイタルの情報が正しく表示されません。",
-                "en": "Admin and Vitals information is not displayed correctly."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {

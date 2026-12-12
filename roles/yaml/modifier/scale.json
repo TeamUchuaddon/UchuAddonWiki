@@ -7,43 +7,27 @@
         "en": "Scale"
     },
     "team": "モディファイア",
-    "color": "115, 107, 107",
+    "color": "",
     "intro": {
-        "ja": "身体への異常現象",
-        "en": "Anomalies of the Body"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "体の大きさが変わります。",
-        "en": "Your body size changes."
+        "en": "Body size changes."
     },
-    "abilities_title": {
-        "ja": "異常現象",
-        "en": "Anomaly"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "異常現象",
-                "en": "Anomaly"
-            },
-            "description": {
-                "ja": "体の大きさが変わります。",
-                "en": "Your body size changes."
-            }
-        }
-    ],
-"options": [
+    "abilities": [],
+    "options": [
         {
             "name": {
-                "ja": "<b>サイズ設定</b>",
-                "en": "<b>Size Settings</b>"
+                "ja": "サイズ設定",
+                "en": "Size Settings"
             }
         },
         {
             "name": {
                 "ja": "サイズ設定方法",
-                "en": "Size Setting Method"
+                "en": "Size Selection Mode"
             },
             "options": [
                 {
@@ -61,7 +45,7 @@
                 {
                     "name": {
                         "ja": "選出",
-                        "en": "Selected"
+                        "en": "Select"
                     }
                 }
             ]
@@ -70,8 +54,7 @@
             "name": {
                 "ja": "サイズ",
                 "en": "Size"
-            },
-            "description": ""
+            }
         },
         {
             "name": {
@@ -87,8 +70,26 @@
         },
         {
             "name": {
-                "ja": "会議後にサイズを再抽選",
-                "en": "Re-draw size after meeting"
+                "ja": "会議後に再抽選",
+                "en": "Re-roll After Meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "セレクト枠数",
+                "en": "Selection Slots"
+            }
+        },
+        {
+            "name": {
+                "ja": "選出枠",
+                "en": "Selection Pool"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議後に再選出",
+                "en": "Re-select After Meeting"
             }
         }
     ],

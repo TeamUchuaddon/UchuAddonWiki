@@ -7,37 +7,21 @@
         "en": "Straw Doll"
     },
     "team": "クルーメイト",
-    "color": "163, 149, 112",
+    "color": "",
     "intro": {
         "ja": "人を呪わば穴二つ",
-        "en": "Curses, Like Chickens, Come Home to Roost"
+        "en": "Curse Another, Dig Two Graves"
     },
     "description": {
         "ja": "自身への投票を蓄積するクルーメイトです。",
-        "en": "A Crewmate who accumulates votes cast against themselves."
+        "en": "A Crewmate who accumulates votes cast against them."
     },
-    "abilities_title": {
-        "ja": "呪い",
-        "en": "Curse"
-    },
-    "abilities": [
-        {
-            "button": "CurseButton.png",
-            "name": {
-                "ja": "呪う",
-                "en": "Curse"
-            },
-            "description": {
-                "ja": "蓄積した投票数を使い、次の会議で特定の行動を行います。",
-                "en": "Uses accumulated votes to perform a specific action in the next meeting."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "呪う使用時スキップ投票可能",
-                "en": "Can Vote Skip When Using Curse"
+                "en": "Allow Skip Vote When Cursing"
             }
         },
         {

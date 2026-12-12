@@ -7,47 +7,29 @@
         "en": "Hunch"
     },
     "team": "モディファイア",
-    "color": "73, 166, 104",
+    "color": "",
     "intro": {
-        "ja": "その死を見逃すな",
-        "en": "Don't Let That Death Slip By"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "死を感知するモディファイアです。",
-        "en": "A modifier who senses death."
+        "en": "A modifier that senses death."
     },
-    "abilities_title": {
-        "ja": "死の感知",
-        "en": "Death Sense"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "死の感知",
-                "en": "Death Sense"
-            },
-            "description": {
-                "ja": "近くで死亡が起こると感知します。",
-                "en": "Senses when a death occurs nearby."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
                 "ja": "感知する範囲を制限",
-                "en": "Limit Sensing Range"
-            },
-            "options": [
-                {
-                    "name": {
-                        "ja": "死亡感知範囲",
-                        "en": "Death Sensing Range"
-                    }
-                }
-            ]
+                "en": "Limit Detection Range"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡感知範囲",
+                "en": "Death Detection Range"
+            }
         }
     ],
-    "from": "TOHY"
+    "from": "Original"
 }

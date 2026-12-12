@@ -1,37 +1,21 @@
 {
     "id": "famulus",
     "icon": "Famulus.png",
-    "illust": "Baphomet.png",
+    "illust": "Famulus.png",
     "name": {
         "ja": "ファムルス",
-        "en": "Famulus"
+        "en": ""
     },
     "team": "モディファイア",
-    "color": "31, 26, 122",
+    "color": "",
     "intro": {
-        "ja": "無音に響く弔鐘",
-        "en": "A Funeral Bell Tolling in Silence"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "バフォメットと共に勝利を狙います。",
-        "en": "Aims to win alongside Baphomet."
+        "en": ""
     },
-    "abilities_title": {
-        "ja": "眷属",
-        "en": "Servitor"
-    },
-    "abilities": [
-        {
-            "button": "NoImage.png",
-            "name": {
-                "ja": "眷属",
-                "en": "Servitor"
-            },
-            "description": {
-                "ja": "バフォメットの眷属となります。バフォメットの勝利条件達成に協力します。",
-                "en": "Becomes a servitor of Baphomet. Helps Baphomet fulfill their win condition."
-            }
-        }
-    ],
+    "abilities": [],
     "from": "Original"
 }

@@ -7,31 +7,23 @@
         "en": "Resonance"
     },
     "team": "モディファイア",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
-        "ja": "虐殺コミュニケート",
-        "en": "Slaughter Communiqué"
+        "ja": "",
+        "en": ""
     },
     "description": {
         "ja": "味方のインポスターがキルした時フラッシュします。",
-        "en": "Flashes when a fellow Impostor performs a kill."
+        "en": "Flashes when an allied Impostor gets a kill."
     },
-    "abilities_title": {
-        "ja": "共鳴",
-        "en": "Resonance"
-    },
-    "abilities": [
+    "abilities": [],
+    "options": [
         {
-            "button": "NoImage.png",
             "name": {
-                "ja": "共鳴",
-                "en": "Resonance"
-            },
-            "description": {
-                "ja": "味方のインポスターがキルした時フラッシュします。",
-                "en": "Flashes when a fellow Impostor performs a kill."
+                "ja": "死亡者のプレイヤーカラーでフラッシュ",
+                "en": ""
             }
         }
     ],
-    "from": "TOUMR"
+    "from": "Original"
 }

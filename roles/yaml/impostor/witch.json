@@ -7,32 +7,36 @@
         "en": "Witch"
     },
     "team": "インポスター",
-    "color": "198, 17, 17",
+    "color": "",
     "intro": {
         "ja": "死の詠唱者",
-        "en": "Chanter of Death"
+        "en": "Caster of Death"
     },
     "description": {
-        "ja": "プレイヤーを呪うインポスターです。",
-        "en": "An Impostor who puts players under a spell."
+        "ja": "魔術を唱えるインポスターです。",
+        "en": "An Impostor who curses players."
     },
     "abilities_title": {
-        "ja": "魔術",
-        "en": "Spell"
+        "ja": "死の詠唱者",
+        "en": ""
     },
     "abilities": [
         {
             "button": "WitchSpellButton.png",
             "name": {
                 "ja": "魔術",
-                "en": "Spell"
+                "en": ""
             },
             "description": {
-                "ja": "プレイヤーに魔術をかけます。魔術をかけられたプレイヤーは会議でウィッチを追放・推察しないと死亡してしまいます。",
-                "en": "Puts a spell on a player. A player under the spell will die unless the Witch is ejected or guessed during a meeting."
+                "ja": "プレイヤーに呪いの魔術をかけます。\n呪われたプレイヤーは会議でウィッチを排除しないと死亡してしまいます。",
+                "en": ""
             }
         }
     ],
+    "ability_summary": {
+        "ja": "プレイヤーを呪えます。呪われたプレイヤーには<b>魔術のマーク</b>がネームプレートに表示されます。",
+        "en": ""
+    },
     "options": [
         {
             "name": {
@@ -43,21 +47,15 @@
         {
             "name": {
                 "ja": "魔術所要時間",
-                "en": "Spell Duration"
+                "en": "Spell Cast Time"
             }
         },
         {
             "name": {
                 "ja": "1ターンの最大魔術使用可能数",
-                "en": "Maximum Spell Uses per Round"
-            }
-        },
-        {
-            "name": {
-                "ja": "通常キル使用可能",
-                "en": "Normal Kill Available"
+                "en": "Max Spells per Round"
             }
         }
     ],
-    "from": "TOR"
+    "from": "Original"
 }

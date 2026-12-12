@@ -7,32 +7,16 @@
         "en": "Obolus"
     },
     "team": "ニュートラル",
-    "color": "189, 135, 26",
+    "color": "",
     "intro": {
         "ja": "最後の一撃",
-        "en": "The Final Strike"
+        "en": "The final strike"
     },
     "description": {
-        "ja": "インポスターをキルすると勝利します。ただし、キルは1ターンに1度しか行えません。",
-        "en": "Wins by killing an Impostor. However, kills can only be performed once per round."
+        "ja": "インポスターをキルすると勝利します。\nただし、キルは1ターンに1度しか行えません",
+        "en": "Win by killing an Impostor.\nHowever, you can only kill once per turn."
     },
-    "abilities_title": {
-        "ja": "暗殺",
-        "en": "Assassination"
-    },
-    "abilities": [
-        {
-            "button": "KillButtonOrange.png",
-            "name": {
-                "ja": "キル",
-                "en": "Kill"
-            },
-            "description": {
-                "ja": "インポスターをキルします。キルは1ターンに1度しか行えません。",
-                "en": "Kills an Impostor. Kills can only be performed once per round."
-            }
-        }
-    ],
+    "abilities": [],
     "options": [
         {
             "name": {
@@ -43,17 +27,17 @@
         {
             "name": {
                 "ja": "キル封印ターン数",
-                "en": "Rounds Kill is Sealed"
+                "en": "Kill Lock Turns"
             },
             "description": {
                 "ja": "<b>設定ターン</b>が経過するまで、キルボタンをロックします",
-                "en": "Locks the Kill button until the <b>configured number of rounds</b> has passed."
+                "en": "Locks the kill button until the <b>set number of turns</b> have passed."
             }
         },
         {
             "name": {
                 "ja": "隠れているプレイヤーをキル可能",
-                "en": "Can Kill Hidden Players"
+                "en": "Can Kill Players Hiding in Vents"
             }
         },
         {
@@ -70,12 +54,42 @@
         },
         {
             "name": {
-                "ja": "追加勝利",
-                "en": "Additional Win"
+                "ja": "オボルスの存在をキラーに開示",
+                "en": ""
             },
             "description": {
-                "ja": "勝利条件を満たすと追加勝利するようになります。",
-                "en": "Grants an additional win when the win condition is met."
+                "ja": "オボルスの存在がキル対象に知らされるようになります。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "いつ開示するか",
+                "en": ""
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "初手会議",
+                        "en": ""
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "キル解放時",
+                        "en": ""
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "オボルスの死亡を開示",
+                "en": ""
+            },
+            "description": {
+                "ja": "オボルスの死亡がキル対象に知らされるようになります。",
+                "en": ""
             }
         },
         {
@@ -86,20 +100,60 @@
         },
         {
             "name": {
-                "ja": "<color=#08bef5>ジャッカル</color>へのキルでも勝利可能",
-                "en": "Can Also Win by Killing <color=#08bef5>Jackal</color>"
+                "ja": "ジャッカルへのキルでも勝利可能",
+                "en": "Can Also Win by Killing Jackal"
             }
         },
         {
             "name": {
-                "ja": "<color=#b98900>タイラント</color>へのキルでも勝利可能",
-                "en": "Can Also Win by Killing <color=#b98900>Tyrant</color>"
+                "ja": "タイラントへのキルでも勝利可能",
+                "en": "Can Also Win by Killing Tyrant"
             }
         },
         {
             "name": {
-                "ja": "<color=#bd871a>オボルス</color>へのキルでも勝利可能",
-                "en": "Can Also Win by Killing <color=#bd871a>Obolus</color>"
+                "ja": "オボルスへのキルでも勝利可能",
+                "en": "Can Also Win by Killing Obolus"
+            }
+        },
+        {
+            "name": {
+                "ja": "ローグへのキルでも勝利可能",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "追加勝利",
+                "en": "Extra Win"
+            },
+            "description": {
+                "ja": "勝利条件を満たすと追加勝利するようになります。",
+                "en": "Winning becomes an extra win upon meeting the win condition."
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスに気をつけろ。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "何物かが影からあなたを狙っているようだ。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "気配が消えた。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスが一人いなくなったようだ。",
+                "en": ""
             }
         }
     ],
