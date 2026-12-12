@@ -23,7 +23,7 @@
             "trigger.json",
             "waraningyou.json"
         ],
-        [
+        "impostor": [
             "beetamer.json",
             "bomber.json",
             "boxer.json",
@@ -57,7 +57,7 @@
             "warlock.json",
             "witch.json",
             "xinobi.json"
-        ]
+        ],
 
         "neutral": [
             "alice.json",
