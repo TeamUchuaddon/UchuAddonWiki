@@ -19,7 +19,7 @@ const CATEGORY_CONFIG = {
         name: { ja: 'タイトル', en: 'Title' },
         description: 'UchuAddonの公式ロゴ',
         order: 1,
-        fixedFiles: ['UchuAddonTitleLogo.png','UchuAddonTitleFront.png']
+        fixedFiles: ['TitleLogoWinter.png','UchuAddonTitleFront.png']
     },
     'rolebutton': {
         name: { ja: 'ゲーム内イラスト', en: 'In-Game Assets' },
