@@ -9,7 +9,13 @@
         },
         "description": "UchuAddonの公式ロゴ",
         "images": [
-            "UchuAddonTitleFront.png"
+            "TitleLogoWinter.png",
+            "TitleLogoHalloweern.png",
+            "TitleLogoNormal.png",
+            "UchuAddonTitleFront.png",
+            "UchuAddonlogo.png",
+            "UchuLogo.png",
+            "UchuMenuIcon.png"
         ]
     },
     "rolebutton": {
