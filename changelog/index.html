@@ -6,13 +6,13 @@
     <title data-i18n="meta.site_title_changelog">Uchu Addon Wiki - バージョン履歴</title>
     <meta property="og:title" content="Uchu Addon Wiki - バージョン履歴">
     <meta property="og:description" content="Uchu Addon のバージョンアップ履歴をまとめています。">
-    <meta property="og:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/components/CoverIllust.png">
+    <meta property="og:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/UchuAddonTitleLogo.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://teamuchuaddon.github.io/UchuAddonWiki/changelog/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Uchu Addon Wiki - バージョン履歴">
     <meta name="twitter:description" content="Uchu Addon のバージョンアップ履歴をまとめています。">
-    <meta name="twitter:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/components/CoverIllust.png">
+    <meta name="twitter:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/UchuAddonTitleLogo.png">
     <link rel="icon" type="image/png" href="../resource/UchuLogo.png">
     <link rel="stylesheet" href="../components/styles-common.css">
     <script src="../components/theme.js"></script>
@@ -173,11 +173,14 @@
 		margin-bottom: 2px;
 		}
 
-		.cat-language{ color: #9333ea;border-color: rgba(147,51,234,0.3);background: rgba(147,51,234,0.08); }
-		.cat-new    { color: #2563eb; border-color: rgba(37,99,235,0.3); background: rgba(37,99,235,0.08); }
-		.cat-fix    { color: #dc2626; border-color: rgba(220,38,38,0.3); background: rgba(220,38,38,0.08); }
-		.cat-change { color: #d97706; border-color: rgba(217,119,6,0.3); background: rgba(217,119,6,0.08); }
-		.cat-remove { color: #6b7280; border-color: rgba(107,114,128,0.3); background: rgba(107,114,128,0.08); }
+		.cat-season  { color: #b9d08b; border-color: rgba(185,208,139,0.3); background: rgba(185,208,139,0.08); }
+		.cat-language{ color: #9333ea; border-color: rgba(147,51,234,0.3); background: rgba(147,51,234,0.08); }
+		.cat-rework  { color: #78afd6; border-color: rgba(120,175,214,0.3); background: rgba(120,175,214,0.08); }
+		.cat-new     { color: #2563eb; border-color: rgba(37,99,235,0.3); background: rgba(37,99,235,0.08); }
+		.cat-change  { color: #d97706; border-color: rgba(217,119,6,0.3); background: rgba(217,119,6,0.08); }
+		.cat-fix     { color: #dc2626; border-color: rgba(220,38,38,0.3); background: rgba(220,38,38,0.08); }
+		.cat-android { color: #3ddc84; border-color: rgba(61,220,132,0.30; baclground: rgba(61,220,132,0.08); }
+		.cat-remove  { color: #6b7280; border-color: rgba(107,114,128,0.3); background: rgba(107,114,128,0.08); }
 		.cat-caution { color: #b45309; border-color: rgba(180,83,9,0.3); background: rgba(180,83,9,0.08); }
 
 		.change-items {
@@ -300,15 +303,18 @@
         };
 
         const CAT_LABEL = {
+			season:  { ja: 'Season',   en: 'Season'   },
 		    language:{ ja: 'Language', en: 'Language' },
+			rework:  { ja: 'Rework',   en: 'Rework'   },
             new:     { ja: 'New',      en: 'New'      },
+			change:  { ja: 'Change',   en: 'Change'   },
             fix:     { ja: 'Bug Fix',  en: 'Bug Fix'  },
-            change:  { ja: 'Change',   en: 'Change'   },
+			android: { ja: 'Android'   en: 'Android'  },
             remove:  { ja: 'Remove',   en: 'Remove'   },
             caution: { ja: 'Caution',  en: 'Caution'  },
         };
 
-        const CAT_ORDER = ['language', 'new', 'change', 'fix', 'remove', 'caution'];
+        const CAT_ORDER = ['season', 'language', 'rework', 'new', 'change', 'fix', 'android', 'remove', 'caution'];
 
         function getLang() {
             try { return localStorage.getItem('uchuLang') === 'en' ? 'en' : 'ja'; } catch(e) { return 'ja'; }

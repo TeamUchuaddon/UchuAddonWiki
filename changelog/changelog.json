@@ -1,6 +1,654 @@
 {
-    "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/new/change/fix/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
+    "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/rework/new/change/fix/android/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
     "versions": [
+        {
+            "version": "1.5.0b",
+            "date": "2026-12-11",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "巣箱の状態が変わらない問題を修正しました。",
+                    "en": "Fixed an issue where the beehive's state would not change."
+                }
+            ]
+        },
+        {
+            "version": "1.5.0a",
+            "date": "2026-12-10",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "蜂に独自の死因を追加しました。",
+                    "en": "Added a unique death reason for bees."
+                },
+                {
+                    "ja": "ビーテイマーの襲撃ボタンのキーを変更しました。",
+                    "en": "Changed the key binding for Beetamer's attack button."
+                },
+                {
+                    "ja": "パーク「ハリボテウェポン」のリーチを伸ばしました。",
+                    "en": "Increased the reach of the \"Fake Weapon\" perk."
+                }
+            ]
+        },
+        {
+            "version": "1.5.0",
+            "date": "2026-12-09",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、ビーテイマー（Beetamer）を追加しました。",
+                    "en": "Added a new role, Beetamer."
+                }
+            ]
+        },
+        {
+            "version": "1.4.9",
+            "date": "2026-12-08",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新機能「チャットスタイル」を追加しました。",
+                    "en": "Added a new feature: Chat Styles."
+                }
+            ]
+        },
+        {
+            "version": "1.4.8a",
+            "date": "2026-12-05",
+            "type": "hotfix",
+            "android": [
+                {
+                    "ja": "Novaが動作しない問題を修正しました。",
+                    "en": "Fixed an issue where Nova was not working."
+                },
+                {
+                    "ja": "SEが正常に再生されない問題を修正しました。",
+                    "en": "Fixed an issue where sound effects were not playing correctly."
+                }
+            ]
+        },
+        {
+            "version": "1.4.8",
+            "date": "2026-12-05",
+            "type": "release",
+            "android": [
+                {
+                    "ja": "Starlightに対応しました。",
+                    "en": "Added support for Starlight."
+                }
+            ]
+        },
+        {
+            "version": "1.4.7b",
+            "date": "2026-12-04",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "ロビーでエモートが使えない問題を修正しました。",
+                    "en": "Fixed an issue where emotes could not be used in the lobby."
+                }
+            ]
+        },
+        {
+            "version": "1.4.7a",
+            "date": "2026-12-04",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "不要なファイルを削除しました。",
+                    "en": "Removed unnecessary files."
+                }
+            ]
+        },
+        {
+            "version": "1.4.7",
+            "date": "2026-12-03",
+            "type": "release",
+            "season": [
+                {
+                    "ja": "ロゴを冬仕様に変更しました。",
+                    "en": "Updated the logo with a winter theme."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "Moiraでスワップしたプレイヤーが追放された場合にも役職がスワップされるように変更しました。",
+                    "en": "Changed Moira so that roles are swapped even if one of the swapped players is ejected."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Among Us v19.1.0以降に対応しました。",
+                    "en": "Added support for Among Us v19.1.0 and later."
+                },
+                {
+                    "ja": "Moiraが異なる陣営のプレイヤーをスワップした時に上手くスワップされないことがある問題を修正しました。",
+                    "en": "Fixed an issue where Moira would sometimes fail to properly swap players from different factions."
+                }
+            ]
+        },
+        {
+            "version": "1.4.6",
+            "date": "2026-11-25",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新モディファイア「ハウジング」を追加しました。",
+                    "en": "Added a new modifier: Housing."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "ソナーのサイレンの見た目を専用アイコンに変更しました。",
+                    "en": "Replaced Sonar's siren appearance with a dedicated icon."
+                }
+            ]
+        },
+        {
+            "version": "1.4.5",
+            "date": "2026-11-19",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "全体アナウンス機能を追加しました。",
+                    "en": "Added a global announcement feature."
+                },
+                {
+                    "ja": "Alchemistに称号を追加しました。",
+                    "en": "Added a title to Alchemist."
+                },
+                {
+                    "ja": "Prosecutorをアマルガムに対応させました。",
+                    "en": "Added Amalgam support for Prosecutor."
+                },
+                {
+                    "ja": "Gardenerをアマルガムに対応させました。",
+                    "en": "Added Amalgam support for Gardener."
+                }
+            ],
+            "change": [
+                {
+                    "ja": "一部のアマルガム対応役職のグループを見直しました。",
+                    "en": "Revised the groups of some roles with Amalgam support."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "UchuAddonを導入しているとNebulaのNewsが届かない問題を修正しました。",
+                    "en": "Fixed an issue where Nebula News would not be received when UchuAddon was installed."
+                },
+                {
+                    "ja": "Citrusの一部のオプションが動作していない問題を修正しました。",
+                    "en": "Fixed an issue where some Citrus options were not working."
+                }
+            ]
+        },
+        {
+            "version": "1.4.4",
+            "date": "2026-11-14",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新たな非クルー専用パーク「ハリボテウェポン」を追加しました。",
+                    "en": "Added a new non-Crewmate-exclusive perk, \"Fake Weapon\"."
+                },
+                {
+                    "ja": "新たな共通パーク「ばくれつボム」を追加しました。",
+                    "en": "Added a new universal perk, \"Explosive Bomb\"."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "一部のパークが死後も使用できる問題を修正しました。",
+                    "en": "Fixed an issue where some perks could still be used after death."
+                }
+            ]
+        },
+        {
+            "version": "1.4.3",
+            "date": "2026-11-11",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "イレイサーで第三陣営の役職を消去したとき、置き換える役職をオポチュニスト、シード、クルーメイトから選べるようになりました。",
+                    "en": "You can now choose whether to replace a third-party role with Opportunist, Seed, or Crewmate when erased by Eraser."
+                },
+                {
+                    "ja": "イレイサーでインポスターを消去したとき、通常のインポスターになるようにしました。",
+                    "en": "Players whose roles are erased by Eraser will now become regular Impostors if they were originally Impostors."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "イレイサーをマッド化、ジャッカル化、タイラント化などした場合、インポスターのプレイヤーの役職を消去できない問題を修正しました。",
+                    "en": "Fixed an issue where Eraser could not erase an Impostor player's role when Eraser was converted into a Madmate, Jackal, Tyrant, or similar role."
+                }
+            ]
+        },
+        {
+            "version": "1.4.2",
+            "date": "2026-11-09",
+            "type": "release",
+            "change": [
+                {
+                    "ja": "内部コードの変更を一部行いました。",
+                    "en": "Made some internal code changes."
+                },
+                {
+                    "ja": "一時的に「キノコの侵略」パークと「ぬーん」パークを削除しました。",
+                    "en": "Temporarily removed the \"Mushroom Invasion\" and \"Nuun\" perks."
+                }
+            ]
+        },
+        {
+            "version": "1.4.1a",
+            "date": "2026-11-08",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Aliceが必要数キルしていても勝利できない問題を修正しました。",
+                    "en": "Fixed an issue where Alice could not win even after reaching the required number of kills."
+                }
+            ]
+        },
+        {
+            "version": "1.4.1",
+            "date": "2026-11-07",
+            "type": "release",
+            "season": [
+                {
+                    "ja": "ハロウィン期間を終了しました。",
+                    "en": "The Halloween event has ended."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "欠けていた翻訳を追加しました。",
+                    "en": "Added missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.4.0",
+            "date": "2026-11-04",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "「タヌキのベタクル」連携のための変更を一部行いました。",
+                    "en": "Made some changes to support integration with TanukiBCL."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Amnesiaのチャレンジ称号が入手できない問題を暫定修正しました。",
+                    "en": "Temporarily fixed an issue where Amnesia's challenge title could not be obtained."
+                }
+            ]
+        },
+        {
+            "version": "10.31d",
+            "date": "2026-11-03",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Gluttonyにアドオンタグを追加しました。",
+                    "en": "Added an addon tag to Gluttony."
+                },
+                {
+                    "ja": "Treatにアドオンタグを追加しました。",
+                    "en": "Added an addon tag to Treat."
+                },
+                {
+                    "ja": "Gluttonyのtipsを削除しました。",
+                    "en": "Removed Gluttony's tips."
+                },
+                {
+                    "ja": "Boogeymanのイラスト位置を調整しました。",
+                    "en": "Adjusted the position of Boogeyman's illustration."
+                }
+            ]
+        },
+        {
+            "version": "10.31c",
+            "date": "2026-10-31",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "ブギーマンの複数のバグを修正しました。",
+                    "en": "Fixed several bugs with Boogeyman."
+                }
+            ]
+        },
+        {
+            "version": "10.31b",
+            "date": "2026-10-31",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "タスク中はトリートのお菓子が表示されないようにしました。",
+                    "en": "Treat's candy is no longer displayed while performing tasks."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "ブギーマンのいたずらが複数付与されることがある問題を修正しました。",
+                    "en": "Fixed an issue where Boogeyman could apply multiple pranks to the same player."
+                },
+                {
+                    "ja": "ブギーマンの転倒の角度が戻らない問題を修正しました。",
+                    "en": "Fixed an issue where Boogeyman's falling angle would not reset."
+                }
+            ]
+        },
+        {
+            "version": "10.31a",
+            "date": "2026-10-31",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "グラトニーのキル後、「飲み込む」のクールダウンが発生しない問題を修正しました。",
+                    "en": "Fixed an issue where the \"Swallow\" cooldown would not activate after Gluttony kills a player."
+                }
+            ]
+        },
+        {
+            "version": "10.31",
+            "date": "2026-10-31",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新役職、グラトニー（Gluttony）を実装しました。",
+                    "en": "A new role, Gluttony, has been implemented."
+                },
+                {
+                    "ja": "新役職、トリート（Treat）を実装しました。",
+                    "en": "A new role, Treat, has been implemented."
+                },
+                {
+                    "ja": "新役職、ブギーマン（Boogeyman）を実装しました。",
+                    "en": "A new role, Boogeyman, has been implemented."
+                }
+            ]
+        },
+        {
+            "version": "1.3.9.1",
+            "date": "2026-10-25",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "不要なdatファイルを削除しました。",
+                    "en": "Removed unnecessary .dat files."
+                }
+            ]
+        },
+        {
+            "version": "1.3.9",
+            "date": "2026-10-24",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Seedに新オプション「CanSeeRoleOption」を追加しました。",
+                    "en": "Added new options to Seed: CanSeeRoleOption."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Snapshot 26.10.24aに対応しました。",
+                    "en": "Added support for Snapshot 26.10.24a."
+                },
+                {
+                    "ja": "「雄叫び」パークのクールダウンがリセットされない問題を修正しました。",
+                    "en": "Fixed an issue where the Berserk perk's cooldown would not reset."
+                }
+            ]
+        },
+        {
+            "version": "1.3.8b",
+            "date": "2026-10-23",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Seedが勝利できないことがある問題を改善しました。",
+                    "en": "Improved an issue where Seed would sometimes fail to win."
+                },
+                {
+                    "ja": "Rogueがバスカーを奪ったとき、偽装死から復活できない問題を修正しました。",
+                    "en": "Fixed an issue where Rogue could not revive from fake death after stealing Busker's ability."
+                },
+                {
+                    "ja": "欠けていた役職イラストを追加しました。",
+                    "en": "Added missing role illustrations."
+                }
+            ]
+        },
+        {
+            "version": "1.3.8a",
+            "date": "2026-10-16",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "一部の称号が入手できない問題を修正しました。",
+                    "en": "Fixed an issue where some titles could not be obtained."
+                },
+                {
+                    "ja": "欠けていた翻訳を追加しました。",
+                    "en": "Added missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.3.8",
+            "date": "2026-10-16",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "新パーク「雄叫び（Berserk）」を実装しました。",
+                    "en": "Added a new perk: Berserk."
+                },
+                {
+                    "ja": "Shamanに新オプション「ResultViewAlivePlayers」を追加しました。",
+                    "en": "Added new options to Shaman: ResultViewAlivePlayers."
+                }
+            ]
+        },
+        {
+            "version": "1.3.7c",
+            "date": "2026-10-13",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Prosecutorでクルーメイトを追放した際、自身がクルーメイトではない場合は自身まで追放されないようにしました。",
+                    "en": "Prosecutor no longer gets exiled when exiling a Crewmate if they are not a Crewmate themselves."
+                }
+            ]
+        },
+        {
+            "version": "1.3.7b",
+            "date": "2026-10-13",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "Obolusに新オプション「ObolusBreakdownInDead」を追加しました。",
+                    "en": "Added new options to Obolus: ObolusBreakdownInDead."
+                },
+                {
+                    "ja": "Harvesterに新オプション「HarvestPlayerState」を追加しました。",
+                    "en": "Added new options to Harvester: HarvestPlayerState."
+                }
+            ]
+        },
+        {
+            "version": "1.3.7a",
+            "date": "2026-10-10",
+            "type": "hotfix",
+            "new": [
+                {
+                    "ja": "Nimrodに新オプション「NumOfInvolvePerMeeting」を追加しました。",
+                    "en": "Added new options to Nimrod: NumOfInvolvePerMeeting."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Citrusの感染者が切断された場合、動作がおかしくなることがある問題を修正しました。",
+                    "en": "Fixed an issue where Citrus could behave incorrectly when an infected player disconnected."
+                },
+                {
+                    "ja": "Witchのマークが表示されないことがある問題を修正しました。",
+                    "en": "Fixed an issue where Witch's mark would sometimes not appear."
+                }
+            ]
+        },
+        {
+            "version": "1.3.7",
+            "date": "2026-10-08",
+            "type": "release",
+            "new": [
+                {
+                    "ja": "シェイプシフター（Shapeshifter）を実装しました。",
+                    "en": "A new role, Shapeshifter, has been implemented."
+                },
+                {
+                    "ja": "ファントム（Phantom）を実装しました。",
+                    "en": "A new role, Phantom, has been implemented."
+                },
+                {
+                    "ja": "エンジニア（Engineer）を実装しました。",
+                    "en": "A new role, Engineer, has been implemented."
+                }
+            ]
+        },
+        {
+            "version": "1.3.6c",
+            "date": "2026-10-07",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Witchの処理を最適化しました。",
+                    "en": "Optimized Witch's processes."
+                },
+                {
+                    "ja": "すでに死亡したプレイヤーにWitchのマークが付かないように変更しました。",
+                    "en": "Witch's mark is no longer applied to players who are already dead."
+                }
+            ]
+        },
+        {
+            "version": "1.3.6b",
+            "date": "2026-10-05",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Admiralの点呼に正しく応答できない問題を修正しました。",
+                    "en": "Fixed an issue where players could not respond correctly to Admiral's roll call."
+                },
+                {
+                    "ja": "Decoratorがマッドメイトに配れてしまう問題を修正しました。",
+                    "en": "Fixed an issue where Decorator could be assigned to Madmates."
+                }
+            ]
+        },
+        {
+            "version": "1.3.6a-β",
+            "date": "2026-10-03",
+            "type": "beta",
+            "fix": [
+                {
+                    "ja": "Admiralの応答ボタンが条件不明で表示されてしまう問題を改善しました。",
+                    "en": "Improved an issue where Admiral's response button would appear under unclear conditions."
+                }
+            ]
+        },
+        {
+            "version": "1.3.6a",
+            "date": "2026-09-29",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "正しく起動しない問題を修正しました。",
+                    "en": "Fixed an issue that prevented the game from launching properly."
+                }
+            ]
+        },
+        {
+            "version": "1.3.6",
+            "date": "2026-09-29",
+            "type": "release",
+            "rework": [
+                {
+                    "ja": "Admiralをリワークしました。",
+                    "en": "Reworked Admiral."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Glitchがオプションに関わらず即時復活してしまう問題を修正しました。",
+                    "en": "Fixed an issue where Glitch would respawn immediately regardless of the options."
+                }
+            ]
+        },
+        {
+            "version": "1.3.5d",
+            "date": "2026-09-27",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Glitchのタスクが正しく設定されなかった問題を修正しました。",
+                    "en": "Fixed an issue where Glitch's tasks were not set correctly."
+                }
+            ]
+        },
+        {
+            "version": "1.3.5c",
+            "date": "2026-09-21",
+            "type": "hotfix",
+            "fix": [
+                {
+                    "ja": "Nebula on the Ship Snapshot 26.09.21aに対応しました。",
+                    "en": "Added support for Nebula on the Ship 26.09.21a."
+                }
+            ]
+        },
+        {
+            "version": "1.3.5b",
+            "date": "2026-09-19",
+            "type": "hotfix",
+            "new": [
+                {
+                    "ja": "Acemateに称号を追加しました。",
+                    "en": "Added a title to Acemate."
+                }
+            ],
+            "fix": [
+                {
+                    "ja": "Nebula on the Ship Snapshot 26.09.18aに対応しました。",
+                    "en": "Added support for Nebula on the Ship Snapshot 26.09.18a."
+                },
+                {
+                    "ja": "欠落していた翻訳を追加しました。",
+                    "en": "Added missing translations."
+                }
+            ]
+        },
+        {
+            "version": "1.3.5a",
+            "date": "2026-09-17",
+            "type": "hotfix",
+            "change": [
+                {
+                    "ja": "Chickenが乗っ取り条件を満たしているか分かりやすくしました。",
+                    "en": "Made it easier to tell whether Chicken meets the takeover conditions."
+                },
+                {
+                    "ja": "Prosecutorが能力を使用したことを分かりやすくしました。",
+                    "en": "Made it easier to tell when Prosecutor has used their ability."
+                },
+                {
+                    "ja": "GlitchをDecoratorのフィルター対象から除きました。",
+                    "en": "Excluded Glitch from Decorator's filter."
+                }
+            ]
+        },
         {
             "version": "1.3.5",
             "date": "2026-09-16",
@@ -20,7 +668,7 @@
             "new": [
                 {
                     "ja": "TunaModifierに新オプション、TaskStopTimerを追加しました。",
-                    "en": ""
+                    "en": "Added a new option to TunaModifier: TaskStopTimer."
                 }
             ],
             "change": [
