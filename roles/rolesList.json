@@ -6,7 +6,6 @@
             "admiral.json",
             "alchemist.json",
             "bakery.json",
-            "chicken.json",
             "dj.json",
             "guardian.json",
             "lighter.json",
@@ -22,13 +21,11 @@
             "slime.json",
             "sonar.json",
             "trigger.json",
-            "visor.json",
             "waraningyou.json"
         ],
         "impostor": [
             "commander.json",
             "eclipse.json",
-            "eraser.json",
             "evildecorator.json",
             "evilhawk.json",
             "evilobserver.json",
@@ -40,7 +37,6 @@
             "proxy.json",
             "rocket.json",
             "sentinel.json",
-            "serialkiller.json",
             "spectrum.json",
             "vampire.json",
             "voyager.json",
@@ -53,19 +49,16 @@
             "amnesia.json",
             "anchor.json",
             "bettor.json",
-            "citrus.json",
             "enchanter.json",
             "epidemic.json",
             "loversbreaker.json",
             "moira.json",
             "obolus.json",
-            "seed.json",
-            "tuna.json"
+            "seed.json"
         ],
         "modifier": [
             "alert.json",
             "autopsy.json",
-            "chickenmodifier.json",
             "drunk.json",
             "egoist.json",
             "express.json",
@@ -75,7 +68,6 @@
             "guest.json",
             "guts.json",
             "hex.json",
-            "highlow.json",
             "hunch.json",
             "invisible.json",
             "miasma.json",
@@ -84,13 +76,10 @@
             "resonance.json",
             "scale.json",
             "spectre.possession.json",
-            "star.json",
             "static.json",
             "testament.json",
             "timer.json",
             "toughness.json",
-            "tunamodi.json",
-            "visor.json",
             "watcher.json"
         ],
         "ghost": [
@@ -98,8 +87,6 @@
             "miracle.json"
         ],
         "perk": [],
-        "secret": [
-            "Comment1.json"
-        ]
+        "secret": []
     }
 }
