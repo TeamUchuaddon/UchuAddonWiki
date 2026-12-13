@@ -1,0 +1,29 @@
+{
+    "id": "nekokabocha",
+    "icon": "Nekokabocha.png",
+    "illust": "Nekokabocha.png",
+    "name": {
+        "ja": "ネコカボチャ",
+        "en": "Nekokabocha"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "命掴む冥界の尻尾",
+        "en": "The Underworld's Tail That Seizes Lives"
+    },
+    "description": {
+        "ja": "プレイヤーを道連れにするインポスターです。",
+        "en": "An Impostor who takes other players down with them."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "追放の巻き込み",
+                "en": "Drag Others Along When Exiled"
+            }
+        }
+    ],
+    "from": "TORGM"
+}

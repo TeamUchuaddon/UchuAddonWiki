@@ -1,0 +1,100 @@
+{
+    "id": "gluttony",
+    "icon": "Gluttony.png",
+    "illust": "Gluttony.png",
+    "name": {
+        "ja": "グラトニー",
+        "en": "Gluttony"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "暴飲暴食のマモノ",
+        "en": "A Monster of Gluttony"
+    },
+    "description": {
+        "ja": "プレイヤーを呑み込むインポスターです。",
+        "en": "An Impostor who swallows players."
+    },
+    "abilities_title": {
+        "ja": "暴飲暴食のマモノ",
+        "en": "A Monster of Gluttony"
+    },
+    "abilities": [
+        {
+            "button": "GluttonyKillButton.png",
+            "name": {
+                "ja": "キル",
+                "en": "Kill"
+            },
+            "description": {
+                "ja": "プレイヤーを呑み込んでいる場合特殊なキルボタンに変化します。\n吞み込んでるプレイヤーをキルしその場に死体を残します。",
+                "en": "While you have a swallowed player, the kill button changes to a special one.\nIt kills the swallowed player and leaves their body on the spot."
+            }
+        },
+        {
+            "button": "GluttonySwallowButton.png",
+            "name": {
+                "ja": "呑み込む",
+                "en": "Swallow"
+            },
+            "description": {
+                "ja": "プレイヤーを呑み込みます。\n設定した秒数、呑み込んでいると、ペナルティとして血の足跡が付いてしまいます。(設定可能)",
+                "en": "Swallows a player.\nIf you keep a player swallowed for the set number of seconds, you leave bloody footprints as a penalty. (Configurable)"
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プレイヤーを呑み込みます。呑み込まれたプレイヤーは死亡しておらず\n呑み込んでいるグラトニーが死亡することで解放されます。(設定可能)",
+        "en": "Swallows a player. The swallowed player is not dead,\nand is released when the Gluttony holding them dies. (Configurable)"
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "呑み込むクールダウン",
+                "en": "Swallow CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議開始時のアクション",
+                "en": "Actions at the Start of a Meeting"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "キル",
+                        "en": "Kill"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "解放",
+                        "en": "Liberation"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "呑み込みペナルティ",
+                "en": "Swallowing Penalty"
+            },
+            "description": {
+                "ja": "一定時間呑み込んでいると<b>血の足跡</b>が付くようになります。",
+                "en": "If you keep a player swallowed for a certain amount of time, you will start leaving <b>bloody footprints</b>."
+            }
+        },
+        {
+            "name": {
+                "ja": "血の足跡ペナルティの作動時間",
+                "en": "Bloody footprints penalty activation time"
+            },
+            "description": {
+                "ja": "何秒呑み込んでいるとペナルティが作動するか設定します。",
+                "en": "Sets how many seconds a player must be kept swallowed before the penalty activates."
+            }
+        }
+    ],
+    "from": "Original"
+}

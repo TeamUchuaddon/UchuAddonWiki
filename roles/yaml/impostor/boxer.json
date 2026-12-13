@@ -1,0 +1,120 @@
+{
+    "id": "boxer",
+    "icon": "Boxer.png",
+    "illust": "Boxer.png",
+    "name": {
+        "ja": "ボクサー",
+        "en": "Boxer"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "闘士の炎",
+        "en": "The Fighter's Flame"
+    },
+    "description": {
+        "ja": "ボクシングタスクをして専用のキルボタンを手に入れるインポスターです。",
+        "en": "This is an Imposter who completes the Boxing Task to obtain a special kill button."
+    },
+    "abilities_title": {
+        "ja": "チャンピオンへの道のり",
+        "en": "The Road to the Championship"
+    },
+    "abilities": [
+        {
+            "button": "BoxerButton.png",
+            "name": {
+                "ja": "ボクシング",
+                "en": "Boxing"
+            },
+            "description": {
+                "ja": "ボクシングタスクを行い、キルボタンを手に入れます。\nボクシングを終えると、その場に<b>壊れたサンドバッグ</b>が残ります。",
+                "en": "Complete the boxing task to obtain the Kill Button. \nOnce you finish boxing, a <b>broken punching bag</b> will remain at that location."
+            }
+        },
+        {
+            "button": "VanillaKillButton.png",
+            "name": {
+                "ja": "チャンピオンキル",
+                "en": "Champion Kill"
+            },
+            "description": {
+                "ja": "キルモーションのない、使い切り式のキルボタンです。(設定可能)\nキルボタンを使い切ってしまったらもうもう一度鍛えましょう！",
+                "en": "This is a one-time-use kill button with no kill animation. (Configurable)\nOnce you've used up all your kill buttons, it's time to train again!"
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "鍛えてキルボタンを獲得します。通常のキルボタンは持ちません。",
+        "en": "Earn the Kill Button by training. You do not have a standard Kill Button."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "ボクシングクールダウン",
+                "en": "Boxing CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "壊れたサンドバッグの残存ターン数",
+                "en": "Remaining Turns for the Broken Sandbag"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルの設定",
+                "en": "Kill Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "獲得できるキルボタン数",
+                "en": "Number of Kill Buttons You Can Earn"
+            }
+        },
+        {
+            "name": {
+                "ja": "ターン終了時にキルボタンロスト",
+                "en": "Kill Button Lost at the End of the Turn"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルのブリンク",
+                "en": "Kill's Blink"
+            },
+            "description": {
+                "ja": "オフにすると、キルモーションが発生しません。",
+                "en": "If you turn this off, the kill animation will not play."
+            }
+        },
+        {
+            "name": {
+                "ja": "更に強力なキル",
+                "en": "An Even More Powerful Kill"
+            },
+            "description": {
+                "ja": "キルボタンが更に強力になり、周囲のプレイヤーまで巻き込むようになります。",
+                "en": "The Kill Button will become even more powerful and will now affect nearby players as well."
+            }
+        },
+        {
+            "name": {
+                "ja": "キル範囲",
+                "en": "Kill Range"
+            }
+        },
+        {
+            "name": {
+                "ja": "フレンドリーファイア",
+                "en": "Friendly Fire"
+            },
+            "description": {
+                "ja": "インポスターまで巻き込むようになります。",
+                "en": "It will even end up involving the imposter."
+            }
+        }
+    ],
+    "from": "Original"
+}

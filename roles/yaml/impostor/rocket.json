@@ -1,0 +1,84 @@
+{
+    "id": "rocket",
+    "icon": "Rocket.png",
+    "illust": "Rocket.png",
+    "name": {
+        "ja": "ロケット",
+        "en": "Rocket"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "大気圏ツアー、ご案内",
+        "en": "Your Atmospheric Tour Awaits"
+    },
+    "description": {
+        "ja": "プレイヤーをロケットと共に打ち上げるインポスターです。",
+        "en": "An Impostor who launches players along with a rocket."
+    },
+    "abilities_title": {
+        "ja": "ロケット発射！",
+        "en": "Rocket Launch!"
+    },
+    "abilities": [
+        {
+            "button": "RocketHoldButton.png",
+            "name": {
+                "ja": "掴む",
+                "en": "Grab"
+            },
+            "description": {
+                "ja": "プレイヤーを掴みます。二人目以降を掴む場合はクールタイムが変化します。",
+                "en": "Grab a player. The cooldown changes when you grab a second player or later."
+            }
+        },
+        {
+            "button": "RocketLaunchButton.png",
+            "name": {
+                "ja": "発射",
+                "en": "Launch"
+            },
+            "description": {
+                "ja": "プレイヤーを発射します。掴んでいるプレイヤーが複数人の場合は全員を発射します",
+                "en": "Launch the player. If you are holding multiple players, all of them are launched."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "ロケットはプレイヤーをロケットにくくりつけて発射し、死体が発生しないキルをすることができます\n一度に何人でもつかむことができますが、掴んでいる途中でも会議に入ることはできます。\n発射した際には全員から大きな音が聞こえるので、キルのタイミングを把握されてしまいます。",
+        "en": "The Rocket straps players to a rocket and launches them, allowing kills that leave no body.\nYou can grab any number of players at once, and meetings can still start while you are holding them.\nWhen you launch, everyone hears a loud sound, so the timing of the kill will be known."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "掴みクールダウン",
+                "en": "Grab Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "二人目以降の掴みクールダウン",
+                "en": "Grab Cooldown for Second Player Onward"
+            }
+        },
+        {
+            "name": {
+                "ja": "発射クールダウン",
+                "en": "Launch Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "通常キル使用可能",
+                "en": "Can Use Normal Kill"
+            }
+        },
+        {
+            "name": {
+                "ja": "掴まれているプレイヤーがカウンター可能",
+                "en": "Grabbed Players Can Counter"
+            }
+        }
+    ],
+    "from": "SNR"
+}

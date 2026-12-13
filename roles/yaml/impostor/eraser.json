@@ -1,0 +1,41 @@
+{
+    "id": "eraser",
+    "icon": "Eraser.png",
+    "illust": "Eraser.png",
+    "name": {
+        "ja": "イレイサー",
+        "en": "Eraser"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "改竄抹消",
+        "en": "Tamper and Erase"
+    },
+    "description": {
+        "ja": "プレイヤーの役職を削除するインポスターです。",
+        "en": "This is an Imposter that removes a player's role."
+    },
+    "abilities_title": {
+        "ja": "役職消去プロトコル",
+        "en": "Role Erasure Protocol"
+    },
+    "abilities": [
+        {
+            "button": "EraserEraseButton.png",
+            "name": {
+                "ja": "削除",
+                "en": "Delete"
+            },
+            "description": {
+                "ja": "プレイヤーの役職を消去し、強制的にクルーメイトにします。\n変更は次の会議後に反映されます。",
+                "en": "Erases a player's role and forcibly turns them into a Crewmate.\nThe change takes effect after the next meeting."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プレイヤーの役職を消去できます。",
+        "en": "You can erase a player's role."
+    },
+    "from": "TOR"
+}

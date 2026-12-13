@@ -1,0 +1,61 @@
+{
+    "id": "phantom",
+    "icon": "Phantom.png",
+    "illust": "Phantom.png",
+    "name": {
+        "ja": "ファントム",
+        "en": "Phantom"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "姿なき亡霊",
+        "en": "The Formless Specter"
+    },
+    "description": {
+        "ja": "透明化し、姿を消すインポスターです。",
+        "en": "An Impostor who turns invisible and vanishes from sight."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "消えるクールダウン",
+                "en": "Vanish Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "消える持続時間",
+                "en": "Vanish Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "透明化中のキル",
+                "en": "Kill While Invisible"
+            }
+        },
+        {
+            "name": {
+                "ja": "味方インポスターの透明視認",
+                "en": "See Invisible Fellow Impostors"
+            },
+            "description": {
+                "ja": "味方のインポスターが透明になってることを視認できるようになります。",
+                "en": "You can see when fellow Impostors are invisible."
+            }
+        },
+        {
+            "name": {
+                "ja": "透明化SEの可聴",
+                "en": "Audible Invisibility Sound Effect"
+            },
+            "description": {
+                "ja": "オンにすると透明化時のSEが周囲のプレイヤーにも聞こえるようになります。",
+                "en": "When on, nearby players can also hear the sound effect when you turn invisible."
+            }
+        }
+    ],
+    "from": "AU"
+}

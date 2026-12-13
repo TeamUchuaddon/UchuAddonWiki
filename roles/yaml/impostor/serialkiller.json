@@ -1,0 +1,21 @@
+{
+    "id": "serialkiller",
+    "icon": "SerialKiller.png",
+    "illust": "SerialKiller.png",
+    "name": {
+        "ja": "シリアルキラー",
+        "en": "SerialKiller"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "連続殺人鬼",
+        "en": "Serial Killer"
+    },
+    "description": {
+        "ja": "キルクールダウンが早い変わりに時間で自殺するインポスターです。",
+        "en": "An Impostor with a fast kill cooldown, at the cost of dying by suicide after a set time."
+    },
+    "abilities": [],
+    "from": "SNR"
+}

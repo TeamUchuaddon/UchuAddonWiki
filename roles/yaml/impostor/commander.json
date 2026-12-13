@@ -1,0 +1,77 @@
+{
+    "id": "commander",
+    "icon": "Commander.png",
+    "illust": "Commander.png",
+    "name": {
+        "ja": "コマンダー",
+        "en": "Commander"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "最高司令官",
+        "en": "Commander-in-Chief"
+    },
+    "description": {
+        "ja": "インポスターへ指令を出します。",
+        "en": "Issue commands to the Impostors."
+    },
+    "abilities_title": {
+        "ja": "総司令",
+        "en": "Commander-in-Chief"
+    },
+    "abilities": [
+        {
+            "button": "CommanderCommandButton.png",
+            "name": {
+                "ja": "指令",
+                "en": "Instructions"
+            },
+            "description": {
+                "ja": "インポスター全員のキルクールダウンを設定した秒数に短縮します。\n指令終了後は、設定した秒数の間ボタンクールが動かない待機時間が発生します。",
+                "en": "Reduces the kill cooldown for all Impostors to the specified number of seconds. \nAfter the command ends, there will be a waiting period during which button cooldowns will not activate for the specified number of seconds."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "仲間のインポスターに対して指令を出します。",
+        "en": "Issue commands to your fellow impostors"
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "指令使用可能数",
+                "en": "Number of Commands Available"
+            }
+        },
+        {
+            "name": {
+                "ja": "指令クールダウン",
+                "en": "Command Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "指令時のキルクールダウン",
+                "en": "Kill Cooldown When Issuing a Command"
+            }
+        },
+        {
+            "name": {
+                "ja": "指令持続時間",
+                "en": "Command Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "指令後の待機時間",
+                "en": "Waiting Time After the Command"
+            },
+            "description": {
+                "ja": "クールダウンの動かない待機時間の秒数を設定します。",
+                "en": "Set the number of seconds for the idle time during the cooldown."
+            }
+        }
+    ],
+    "from": "Original"
+}

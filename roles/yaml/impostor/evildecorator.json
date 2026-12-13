@@ -1,0 +1,29 @@
+{
+    "id": "evildecorator",
+    "icon": "EvilDecorator.png",
+    "illust": "EvilDecorator.png",
+    "name": {
+        "ja": "イビルデコレーター",
+        "en": "EvilDecorator"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "粉飾としての美",
+        "en": "Beauty as Window Dressing"
+    },
+    "description": {
+        "ja": "他の人の役職を変更するインポスターです。",
+        "en": "An Impostor who changes other players' roles."
+    },
+    "abilities_title": {
+        "ja": "デコレーション",
+        "en": "Decoration"
+    },
+    "abilities": [],
+    "ability_summary": {
+        "ja": "イビルデコレーターは他のプレイヤーの役職を変えることが出来ます。\n第三陣営やマッドメイトに対してデコレーションを使用すると、デコレーションの使用回数を無駄にしてしまいます。\nフィルターで排出されると選んだ役職のみ排出され、クルーメイトがインポスターになること等はありません。",
+        "en": "Evil Decorator can change other players' roles.\nUsing Decoration on a Neutral role or a Madmate will waste a use of Decoration.\nWhen roles are drawn through the filter, only the selected roles will be drawn, so a Crewmate will never become an Impostor, for example."
+    },
+    "from": "Original"
+}

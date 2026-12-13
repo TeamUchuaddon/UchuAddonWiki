@@ -1,0 +1,21 @@
+{
+    "id": "evilhawk",
+    "icon": "EvilHawk.png",
+    "illust": "EvilHawk.png",
+    "name": {
+        "ja": "イビルホーク",
+        "en": "EvilHawk"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "邪悪な俯瞰者",
+        "en": "The Wicked Overseer"
+    },
+    "description": {
+        "ja": "視界を広げるインポスターです。",
+        "en": "An Impostor who widens their field of view."
+    },
+    "abilities": [],
+    "from": "SNR"
+}

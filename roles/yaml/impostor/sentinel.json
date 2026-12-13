@@ -1,0 +1,51 @@
+{
+    "id": "sentinel",
+    "icon": "Sentinel.png",
+    "illust": "Sentinel.png",
+    "name": {
+        "ja": "センチネル",
+        "en": "Sentinel"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "テクノロジーの歩哨兵",
+        "en": "The Sentry of Technology"
+    },
+    "description": {
+        "ja": "情報機器の周囲にプレイヤーがいるとリアルタイムで報告されます。",
+        "en": "Players near information devices are reported in real time."
+    },
+    "abilities_title": {
+        "ja": "アンチデバイス",
+        "en": "Anti-Device"
+    },
+    "abilities": [
+        {
+            "button": "SentinelDeviceButton.png",
+            "name": {
+                "ja": "device",
+                "en": "Device"
+            },
+            "description": {
+                "ja": "情報機器の周辺にプレイヤーがいるかどうかを左下のUIで確認できます。\nまた、情報機器周辺のプレイヤーをキルすると<b>キルクールが短縮されます。</b>",
+                "en": "You can check in the bottom-left UI whether any players are near information devices.\nAlso, killing a player near an information device <b>shortens your kill cooldown.</b>"
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "インポスターを検知しない",
+                "en": "Do Not Detect Impostors"
+            }
+        },
+        {
+            "name": {
+                "ja": "機器周辺のプレイヤーキル時のキルクール",
+                "en": "Kill Cooldown When Killing a Player Near a Device"
+            }
+        }
+    ],
+    "from": "Original"
+}

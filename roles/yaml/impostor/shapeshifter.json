@@ -1,0 +1,55 @@
+{
+    "id": "shapeshifter",
+    "icon": "Shapeshifter.png",
+    "illust": "Shapeshifter.png",
+    "name": {
+        "ja": "シェイプシフター",
+        "en": "Shapeshifter"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "殺戮者のウラオモテ",
+        "en": "The Two Faces of a Killer"
+    },
+    "description": {
+        "ja": "他人に変身できるインポスターです。",
+        "en": "An Impostor who can transform into other players."
+    },
+    "abilities_title": {
+        "ja": "シェイプシフト",
+        "en": "Shapeshift"
+    },
+    "abilities": [
+        {
+            "button": "ShapeshifterShapeshiftButton.png",
+            "name": {
+                "ja": "変身",
+                "en": "Shapeshift"
+            },
+            "description": {
+                "ja": "パネルを開き、選択したプレイヤーに変身します。\nこの時、自身にアニメーションが再生されます。",
+                "en": "Open the panel and transform into the selected player.\nAn animation plays on yourself when you do."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "他プレイヤーに変身することができます。",
+        "en": "You can transform into other players."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "変身クールダウン",
+                "en": "Shapeshift Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "変身持続時間",
+                "en": "Shapeshift Duration"
+            }
+        }
+    ],
+    "from": "AU"
+}

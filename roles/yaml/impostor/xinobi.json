@@ -1,0 +1,72 @@
+{
+    "id": "xinobi",
+    "icon": "Xinobi.png",
+    "illust": "Xinobi.png",
+    "name": {
+        "ja": "シノビ",
+        "en": "Xinobi"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "刃の心を宿れ",
+        "en": "Let the Heart of the Blade Dwell Within"
+    },
+    "description": {
+        "ja": "オブジェクトに変化するインポスターです。",
+        "en": "An Impostor who transforms into objects."
+    },
+    "abilities_title": {
+        "ja": "忍術",
+        "en": "Ninjutsu"
+    },
+    "abilities": [
+        {
+            "button": "XinobiPossessButton.png",
+            "name": {
+                "ja": "変化",
+                "en": "Transform"
+            },
+            "description": {
+                "ja": "対象のオブジェクトに変化します。",
+                "en": "Transform into the targeted object."
+            }
+        },
+        {
+            "button": "XinobiVentButton.png",
+            "name": {
+                "ja": "ベン遁",
+                "en": "Vent Escape"
+            },
+            "description": {
+                "ja": "一番近くのベントに遠隔で入ります。",
+                "en": "Enter the nearest vent remotely."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "シノビは<b>変化の術</b>と<b>ベン遁の術</b>の二つの忍術を使用することが出来ます。\nまた、ベントにクールダウン・持続時間がある代わりに、全てのベントが接続されています。",
+        "en": "The Xinobi can use two ninjutsu: the <b>Transformation Jutsu</b> and the <b>Vent Escape Jutsu</b>.\nAlso, vents have a cooldown and a duration, but in exchange all vents are connected to each other."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "キルクールダウン",
+                "en": "Kill Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベン遁クールダウン",
+                "en": "Vent Escape Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベントの設定",
+                "en": "Vent Settings"
+            }
+        }
+    ],
+    "from": "Original"
+}

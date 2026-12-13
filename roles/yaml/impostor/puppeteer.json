@@ -1,0 +1,83 @@
+{
+    "id": "puppeteer",
+    "icon": "Puppeteer.png",
+    "illust": "Puppeteer.png",
+    "name": {
+        "ja": "パペッティア",
+        "en": "Puppeteer"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "囚われの傀儡",
+        "en": "The Captive Puppet"
+    },
+    "description": {
+        "ja": "死体を操り動かすインポスターです。",
+        "en": "An Impostor who controls and moves dead bodies."
+    },
+    "abilities_title": {
+        "ja": "絡繰りドール",
+        "en": "Mechanical Doll"
+    },
+    "abilities": [
+        {
+            "button": "PuppeteerPuppetButton.png",
+            "name": {
+                "ja": "操る",
+                "en": "Control"
+            },
+            "description": {
+                "ja": "",
+                "en": ""
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "操るクールダウン",
+                "en": "Control Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルと能力クールダウンの同期",
+                "en": "Sync Kill and Ability Cooldown"
+            },
+            "description": {
+                "ja": "オンにすると、キル時・能力使用時にキルクールダウンと能力クールダウンが共々リセットされます。",
+                "en": "When on, both the kill cooldown and the ability cooldown are reset together whenever you kill or use your ability."
+            }
+        },
+        {
+            "name": {
+                "ja": "死体の移動速度",
+                "en": "Body Movement Speed"
+            }
+        },
+        {
+            "name": {
+                "ja": "死体の灯り",
+                "en": "Body Glow"
+            },
+            "description": {
+                "ja": "オンにすると操られてる死体が微かに光るようになります。",
+                "en": "When on, a controlled body glows faintly."
+            }
+        },
+        {
+            "name": {
+                "ja": "微かな手掛かり",
+                "en": "Faint Clue"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルしたのは%COLOR%のプレイヤーのようだ...",
+                "en": "The killer seems to be a %COLOR% player..."
+            }
+        }
+    ],
+    "from": "Original"
+}

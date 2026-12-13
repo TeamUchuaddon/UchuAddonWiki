@@ -1,0 +1,67 @@
+{
+    "id": "warlock",
+    "icon": "Warlock.png",
+    "illust": "Warlock.png",
+    "name": {
+        "ja": "ウォーロック",
+        "en": "Warlock"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "自他の支配者",
+        "en": "Master of Self and Others"
+    },
+    "description": {
+        "ja": "呪われたプレイヤーにキルをさせるインポスターです。",
+        "en": "An Impostor who makes cursed players do the killing."
+    },
+    "abilities_title": {
+        "ja": "隷属の黒魔術",
+        "en": "Black Magic of Servitude"
+    },
+    "abilities": [
+        {
+            "button": "WarlockCurseButton.png",
+            "name": {
+                "ja": "呪う",
+                "en": "Curse"
+            },
+            "description": {
+                "ja": "プレイヤーを呪います。一度に一人までしか呪うことができません。",
+                "en": "Curse a player. You can only curse one player at a time."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "ウォーロックは対象に「呪い」をかけることができます。呪われたプレイヤーは呪われていることを自覚できません。\nウォーロックが呪ったプレイヤーの近くに別のプレイヤーがいると呪殺ボタンが有効化され、\n使用することで呪ったプレイヤーに近くのプレイヤーのキルを強制させることができます。",
+        "en": "The Warlock can place a “curse” on a target. Cursed players cannot tell that they are cursed.\nWhen another player is near the cursed player, the Curse Kill button becomes available,\nand using it forces the cursed player to kill the nearby player."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "呪殺クールダウン",
+                "en": "Curse Kill Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "呪いクールダウン",
+                "en": "Curse Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "同チームのプレイヤーを呪殺可能",
+                "en": "Can Curse Kill Teammates"
+            }
+        },
+        {
+            "name": {
+                "ja": "キル後の硬直時間",
+                "en": "Freeze Time After Kill"
+            }
+        }
+    ],
+    "from": "TOR"
+}

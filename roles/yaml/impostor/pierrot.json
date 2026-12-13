@@ -1,0 +1,41 @@
+{
+    "id": "pierrot",
+    "icon": "Pierrot.png",
+    "illust": "Pierrot.png",
+    "name": {
+        "ja": "ピエロ",
+        "en": "Pierrot"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "いたずらサーカス",
+        "en": "The Mischievous Circus"
+    },
+    "description": {
+        "ja": "会議をめちゃくちゃにするインポスターです。",
+        "en": "An Impostor who throws meetings into chaos."
+    },
+    "abilities_title": {
+        "ja": "狂気のカーテンコール",
+        "en": "Curtain Call of Madness"
+    },
+    "abilities": [
+        {
+            "button": "PierrotReportButton.png",
+            "name": {
+                "ja": "サーカス",
+                "en": "Circus"
+            },
+            "description": {
+                "ja": "ピエロがキルした死体が通報されると\n会議画面がめちゃくちゃになり、一部の会議能力が使えなくなります。",
+                "en": "When a body killed by the Pierrot is reported,\nthe meeting screen descends into chaos and some meeting abilities become unusable."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "ピエロのキルはキルワープが発生しません。",
+        "en": "The Pierrot's kills do not cause a kill warp."
+    },
+    "from": "Original"
+}

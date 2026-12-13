@@ -1,0 +1,83 @@
+{
+    "id": "hypersaw",
+    "icon": "Hypersaw.png",
+    "illust": "Hypersaw.png",
+    "name": {
+        "ja": "ハイパーソー",
+        "en": "Hypersaw"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "最大出力の周波数",
+        "en": "Frequency at Maximum Output"
+    },
+    "description": {
+        "ja": "ハイパーソーはチェンソーを使用してクルーをキルすることのできるインポスターです。",
+        "en": "The Hypersaw is an Impostor who can kill Crewmates with a chainsaw."
+    },
+    "abilities_title": {
+        "ja": "オーバードライブ",
+        "en": "Overdrive"
+    },
+    "abilities": [
+        {
+            "button": "HypersawChainsawButton.png",
+            "name": {
+                "ja": "装備",
+                "en": "Equip"
+            },
+            "description": {
+                "ja": "チェンソーを取り出し、チェンソーに触れたプレイヤーをキルします。\n一定時間経つと</b>オーバーヒート</b>を起こしこのボタンはクールダウンに入ります。\nまた、効果中にボタンを再度押すことで手動でチェンソーを収納できます。\n%SPEED%",
+                "en": "Take out a chainsaw and kill any player it touches.\nAfter a set time, it <b>overheats</b> and this button goes on cooldown.\nYou can also press the button again during the effect to put the chainsaw away manually.\n%SPEED%"
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "チェンソーを振り回します。",
+        "en": "Swing a chainsaw around."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "チェンソーの当たり判定",
+                "en": "Chainsaw Hitbox"
+            }
+        },
+        {
+            "name": {
+                "ja": "チェンソークールダウン",
+                "en": "Chainsaw Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "オーバーヒートまでの時間",
+                "en": "Time Until Overheat"
+            },
+            "description": {
+                "ja": "一定時間チェンソーを構えると、オーバーヒートしクールダウンに入ります。",
+                "en": "If you hold the chainsaw for a set time, it overheats and goes on cooldown."
+            }
+        },
+        {
+            "name": {
+                "ja": "チェンソー装備中の移動速度",
+                "en": "Movement Speed While Chainsaw Is Equipped"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルクールダウンを同期",
+                "en": "Sync Kill Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "SE可聴範囲",
+                "en": "Sound Effect Audible Range"
+            }
+        }
+    ],
+    "from": "Original"
+}

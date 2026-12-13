@@ -1,0 +1,73 @@
+{
+    "id": "harvester",
+    "icon": "Harvester.png",
+    "illust": "Harvester.png",
+    "name": {
+        "ja": "ハーヴェスター",
+        "en": "Harvester"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "やがて星となって再会しよう",
+        "en": "Someday, we'll meet again as stars."
+    },
+    "description": {
+        "ja": "死者の役職を調べるインポスターです。",
+        "en": "An Impostor who investigates the roles of the dead."
+    },
+    "abilities_title": {
+        "ja": "魂の回収",
+        "en": "Soul Collection"
+    },
+    "abilities": [
+        {
+            "button": "HarvesterMediumButton.png",
+            "name": {
+                "ja": "回収",
+                "en": "Collection"
+            },
+            "description": {
+                "ja": "死者の魂を回収し、役職を調べます。",
+                "en": "Collects a dead player's soul and checks their role."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "回収最大使用回数",
+                "en": "Maximum collection uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "1会議での最大回収回数",
+                "en": "Maximum collections per meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "キル時に回収回数を増加",
+                "en": "Gain collection uses on kill"
+            }
+        },
+        {
+            "name": {
+                "ja": "増加回収数",
+                "en": "Collection uses gained"
+            }
+        },
+        {
+            "name": {
+                "ja": "死因の確認",
+                "en": "Check cause of death"
+            },
+            "description": {
+                "ja": "死者の死因も確認できるようになります。",
+                "en": "You can also check the cause of death of dead players."
+            }
+        }
+    ],
+    "from": "Original"
+}

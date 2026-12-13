@@ -1,0 +1,25 @@
+{
+    "id": "evilgardener",
+    "icon": "EvilGardener.png",
+    "illust": "EvilGardener.png",
+    "name": {
+        "ja": "イビルガーデナー",
+        "en": "EvilGardener"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "Anemone Petricor",
+        "en": "Anemone Petricor"
+    },
+    "description": {
+        "ja": "人外専用パークを植えるインポスターです。",
+        "en": "An Impostor who plants Perks exclusive to non-Crewmates."
+    },
+    "abilities_title": {
+        "ja": "サプライズガーデン",
+        "en": "Surprise Garden"
+    },
+    "abilities": [],
+    "from": "Original"
+}

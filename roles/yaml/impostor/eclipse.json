@@ -1,0 +1,126 @@
+{
+    "id": "eclipse",
+    "icon": "Eclipse.png",
+    "illust": "Eclipse.png",
+    "name": {
+        "ja": "エクリプス",
+        "en": "Eclipse"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "災いが降り注ぐ",
+        "en": "Calamity rains down."
+    },
+    "description": {
+        "ja": "隕石を召喚するインポスターです。",
+        "en": "This is an imposter that summons meteorites."
+    },
+    "abilities_title": {
+        "ja": "宇宙からの厄災",
+        "en": "A Catastrophe from Space"
+    },
+    "abilities": [
+        {
+            "button": "EclipseMarkButton.png",
+            "name": {
+                "ja": "マーク",
+                "en": "Mark"
+            },
+            "description": {
+                "ja": "隕石の着弾地点をマークをします",
+                "en": "Mark the meteorite's impact site."
+            }
+        },
+        {
+            "button": "EclipseBlastButton.png",
+            "name": {
+                "ja": "メテオ",
+                "en": "Meteo"
+            },
+            "description": {
+                "ja": "マークをした場所に、隕石を降らせます。\nマーク地点がないと使用できません。",
+                "en": "A meteorite will fall at the marked location. \nThis ability cannot be used if no location is marked."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "マークの設定",
+                "en": "Mark Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "マーククールダウン",
+                "en": "Mark Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "マークの所要時間",
+                "en": "Mark's Estimated Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議時マーク地点リセット",
+                "en": "Reset Marker Locations During Meetings"
+            }
+        },
+        {
+            "name": {
+                "ja": "マーク使用時メテオクールをリセット",
+                "en": "Reset Meteor Cool When Using the Mark"
+            }
+        },
+        {
+            "name": {
+                "ja": "マーク設定SE",
+                "en": "Mark Settings SE"
+            },
+            "description": {
+                "ja": "周囲のプレイヤーにも設置SEが聞こえるようになります。",
+                "en": "Other players nearby will now be able to hear the placement sound effect."
+            }
+        },
+        {
+            "name": {
+                "ja": "SE範囲",
+                "en": "SE Scope"
+            }
+        },
+        {
+            "name": {
+                "ja": "メテオの設定",
+                "en": "Meteo Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "メテオクールダウン",
+                "en": "Meteor Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "メテオ使用可能回数",
+                "en": "Number of Times Meteor Can Be Used"
+            }
+        },
+        {
+            "name": {
+                "ja": "メテオ警告時間",
+                "en": "Meteor Warning Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "メテオサイズ",
+                "en": "Meteor Size"
+            }
+        }
+    ],
+    "from": "Original"
+}

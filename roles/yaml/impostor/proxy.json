@@ -1,0 +1,91 @@
+{
+    "id": "proxy",
+    "icon": "Proxy.png",
+    "illust": "Proxy&Monitor.png",
+    "name": {
+        "ja": "プロキシ",
+        "en": "Proxy"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "境界を跨ぐ結節点",
+        "en": "The Node That Crosses the Boundary"
+    },
+    "description": {
+        "ja": "モニターと連携するインポスターです。",
+        "en": "An Impostor who works in tandem with the Monitor."
+    },
+    "abilities_title": {
+        "ja": "巡れ、電脳連携",
+        "en": "Circulate, Cyber Link"
+    },
+    "abilities": [
+        {
+            "button": "ProxyRequestButton.png",
+            "name": {
+                "ja": "交換",
+                "en": "Swap"
+            },
+            "description": {
+                "ja": "モニターと役職を即座にチェンジします。",
+                "en": "Instantly swap roles with the Monitor."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プロキシはモニターとのコンビネーションです。上手く連携しましょう",
+        "en": "The Proxy works as a combination with the Monitor. Coordinate well!"
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "交換クールダウン",
+                "en": "Swap Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "プロキシ モニター間で矢印表示",
+                "en": "Show Arrow Between Proxy and Monitor"
+            }
+        },
+        {
+            "name": {
+                "ja": "後追いアクション",
+                "en": "Follow-in-Death Action"
+            },
+            "description": {
+                "ja": "プロキシ モニターのペアが後追いする条件を設定します。",
+                "en": "Sets the condition under which the Proxy and Monitor pair follows the other in death."
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "後追いなし",
+                        "en": "No Follow"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "プロキシ死亡時",
+                        "en": "When Proxy Dies"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "モニター死亡時",
+                        "en": "When Monitor Dies"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "どちらか死亡時",
+                        "en": "When Either Dies"
+                    }
+                }
+            ]
+        }
+    ],
+    "from": "Original"
+}

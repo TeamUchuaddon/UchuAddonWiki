@@ -1,0 +1,61 @@
+{
+    "id": "witch",
+    "icon": "Witch.png",
+    "illust": "Witch.png",
+    "name": {
+        "ja": "ウィッチ",
+        "en": "Witch"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "死の詠唱者",
+        "en": "Chanter of Death"
+    },
+    "description": {
+        "ja": "魔術を唱えるインポスターです。",
+        "en": "An Impostor who casts spells."
+    },
+    "abilities_title": {
+        "ja": "死の詠唱者",
+        "en": "Chanter of Death"
+    },
+    "abilities": [
+        {
+            "button": "WitchSpellButton.png",
+            "name": {
+                "ja": "魔術",
+                "en": "Spell"
+            },
+            "description": {
+                "ja": "プレイヤーに呪いの魔術をかけます。\n呪われたプレイヤーは会議でウィッチを排除しないと死亡してしまいます。",
+                "en": "Cast a cursing spell on a player.\nA cursed player will die unless the Witch is exiled in a meeting."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プレイヤーを呪えます。呪われたプレイヤーには<b>魔術のマーク</b>がネームプレートに表示されます。",
+        "en": "You can curse players. Cursed players show a <b>spell mark</b> on their nameplate."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "魔術クールダウン",
+                "en": "Spell Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "魔術所要時間",
+                "en": "Spell Casting Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "1ターンの最大魔術使用可能数",
+                "en": "Maximum Spells per Turn"
+            }
+        }
+    ],
+    "from": "TOR"
+}

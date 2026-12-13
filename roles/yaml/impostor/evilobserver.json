@@ -1,0 +1,21 @@
+{
+    "id": "evilobserver",
+    "icon": "EvilObserver.png",
+    "illust": "EvilObserver.png",
+    "name": {
+        "ja": "イビルオブザーバー",
+        "en": "EvilObserver"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "逃れ得ぬ監視網",
+        "en": "A Net Without Escape"
+    },
+    "description": {
+        "ja": "カメラを設置するインポスターです。",
+        "en": "An Impostor who places cameras."
+    },
+    "abilities": [],
+    "from": "Original"
+}

@@ -1,0 +1,21 @@
+{
+    "id": "vampire",
+    "icon": "Vampire.png",
+    "illust": "Vampire.png",
+    "name": {
+        "ja": "ヴァンパイア",
+        "en": "Vampire"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "明けない夜と、癒えない渇き。",
+        "en": "A Night That Never Dawns, a Thirst That Never Heals."
+    },
+    "description": {
+        "ja": "遅延してキルをすることができるインポスターです。",
+        "en": "An Impostor who can kill with a delay."
+    },
+    "abilities": [],
+    "from": "AU"
+}

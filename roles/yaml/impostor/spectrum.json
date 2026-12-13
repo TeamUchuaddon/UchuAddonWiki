@@ -1,0 +1,29 @@
+{
+    "id": "spectrum",
+    "icon": "Spectrum.png",
+    "illust": "Spectrum.png",
+    "name": {
+        "ja": "スペクトラム",
+        "en": "Spectrum"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "違法改造",
+        "en": "Illegal Modification"
+    },
+    "description": {
+        "ja": "一部のクルー能力を使うことが出来ます。",
+        "en": "You can use some Crewmate abilities."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "キルクールダウン",
+                "en": "Kill Cooldown"
+            }
+        }
+    ],
+    "from": "Original"
+}
