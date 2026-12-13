@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "VisorAdminButton.png",
+            "button": "VisorAdminButton .png",
             "name": {
                 "ja": "アドミン",
                 "en": "Admin"
