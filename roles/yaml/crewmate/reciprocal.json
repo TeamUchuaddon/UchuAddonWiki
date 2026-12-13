@@ -1,0 +1,89 @@
+{
+    "id": "reciprocal",
+    "icon": "Reciprocal.png",
+    "illust": "Reciprocal.png",
+    "name": {
+        "ja": "レシプロカル",
+        "en": ""
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "ここが、僕らの盤上",
+        "en": ""
+    },
+    "description": {
+        "ja": "召喚魔法を操るクルーメイトです。",
+        "en": ""
+    },
+    "abilities_title": {
+        "ja": "召喚魔術",
+        "en": ""
+    },
+    "abilities": [
+        {
+            "button": "ReciprocalMarkButton.png",
+            "name": {
+                "ja": "契約",
+                "en": ""
+            },
+            "description": {
+                "ja": "プレイヤーと契約します。",
+                "en": ""
+            }
+        },
+        {
+            "button": "ReciprocalSummonButton.png",
+            "name": {
+                "ja": "召喚",
+                "en": ""
+            },
+            "description": {
+                "ja": "契約対象を自身の位置に召喚します。",
+                "en": ""
+            }
+        },
+        {
+            "button": "ReciprocalSummon2Button.png",
+            "name": {
+                "ja": "転移",
+                "en": ""
+            },
+            "description": {
+                "ja": "契約対象の位置に、自身が転移します。",
+                "en": ""
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "召喚クールダウン",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "能力使用時契約対象リセット",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "特殊モードの設定",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "トイレモード",
+                "en": ""
+            },
+            "description": {
+                "ja": "トイレの位置に召喚 転移するようになります。\nPolusとAirShipでのみ使用可能です。",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}

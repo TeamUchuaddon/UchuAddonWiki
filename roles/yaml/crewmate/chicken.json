@@ -1,0 +1,97 @@
+{
+    "id": "chickenu",
+    "icon": "ChickenU.png",
+    "illust": "ChickenU.png",
+    "name": {
+        "ja": "チキン",
+        "en": "Chicken"
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "あなたは臆病者",
+        "en": "You are a coward"
+    },
+    "description": {
+        "ja": "とても臆病で貧弱なクルーメイトです。",
+        "en": "A very cowardly and frail Crewmate."
+    },
+    "abilities_title": {
+        "ja": "貧弱",
+        "en": "Frail"
+    },
+    "abilities": [],
+    "ability_summary": {
+        "ja": "とても貧弱ですぐ死んでしまいますが<b>最後まで生存するとクルーメイトが乗っ取り勝利します。</b>\n乗っ取り勝利するには%TASK%%以上のタスクを完了させないといけません。",
+        "en": "Very frail and dies easily, but if Chicken survives until the end, the Crewmates take the win."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "必要タスク数",
+                "en": ""
+            },
+            "description": {
+                "ja": "乗っ取り勝利に必要なタスク数を設定します。",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "死因の設定",
+                "en": ""
+            }
+        },
+        {
+            "name": {
+                "ja": "ベント確率",
+                "en": "Vent Death Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "はしご確率",
+                "en": "Ladder Death Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "ジップライン確率",
+                "en": "Zipline Death Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "昇降機確率",
+                "en": "Elevator Death Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "ドア確率",
+                "en": "Door Death Chance"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡する停電経過時間",
+                "en": "Blackout Time Until Death"
+            },
+            "description": {
+                "ja": "停電が何秒継続したら死亡するかを設定します。",
+                "en": "Set how many seconds of blackout must pass before Chicken dies."
+            }
+        },
+        {
+            "name": {
+                "ja": "",
+                "en": "Vent Stumble Range"
+            },
+            "description": {
+                "ja": "",
+                "en": "Set the range within which Chicken can die from a vent."
+            }
+        }
+    ],
+    "from": "Original"
+}

@@ -1,0 +1,21 @@
+{
+    "id": "glitch",
+    "icon": "Glitch.png",
+    "illust": "Glitch.png",
+    "name": {
+        "ja": "グリッチ",
+        "en": ""
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "歪みの存在",
+        "en": ""
+    },
+    "description": {
+        "ja": "初手会議で死亡するクルーメイトです。\nタスクを終えることで復活することが出来ます。\n復活すると<b>設定された相手にグリッチへの矢印</b>が表示されます。",
+        "en": ""
+    },
+    "abilities": [],
+    "from": "Original"
+}
