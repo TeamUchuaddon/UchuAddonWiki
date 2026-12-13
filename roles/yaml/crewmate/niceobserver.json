@@ -1,7 +1,7 @@
 {
     "id": "niceobserver",
-    "icon": "NiceObserver.png",
-    "illust": "NiceObserver.png",
+    "icon": "Observer.png",
+    "illust": "Observer.png",
     "name": {
         "ja": "ナイスオブザーバー",
         "en": "NiceObserver"
