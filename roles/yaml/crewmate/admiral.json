@@ -53,17 +53,6 @@
                 "ja": "点呼を締め切ります。\n終了することで、送信された位置を確認できるようになります。",
                 "en": ""
             }
-        },
-        {
-            "button": "AdmiralSkillButton.png",
-            "name": {
-                "ja": "",
-                "en": "Admiral Command"
-            },
-            "description": {
-                "ja": "",
-                "en": "Prevents Expulsion. Deaths are prevented in meetings where the ability is activated even if someone is expelled."
-            }
         }
     ],
     "ability_summary": {
