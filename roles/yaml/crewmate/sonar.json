@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "SonarAntennaButton.png",
+            "button": "SonarAntennaDocument.png",
             "name": {
                 "ja": "アンテナ",
                 "en": "Antenna"
@@ -44,7 +44,7 @@
             }
         },
         {
-            "button": "SonarBreakButton.png",
+            "button": "SonarAntennaBreakDocument.png",
             "name": {
                 "ja": "壊れたアンテナ",
                 "en": "Broken Antenna"
