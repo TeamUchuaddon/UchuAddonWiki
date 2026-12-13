@@ -1,0 +1,29 @@
+{
+    "id": "restore",
+    "icon": "Restore.png",
+    "illust": "Restore.png",
+    "name": {
+        "ja": "",
+        "en": "Restore"
+    },
+    "team": "ゴースト",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": "Mechanic of the Beyond"
+    },
+    "description": {
+        "ja": "",
+        "en": "Consumes tasks to fix sabotages."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "",
+                "en": "Tasks Consumed"
+            }
+        }
+    ],
+    "from": "Original"
+}
