@@ -63,12 +63,18 @@
             "amnesia.json",
             "anchor.json",
             "bettor.json",
+            "boogeyman.json",
+            "citrus.json",
+            "citrusstate.json",
+            "crewnate.json",
             "enchanter.json",
             "epidemic.json",
             "loversbreaker.json",
             "moira.json",
             "obolus.json",
-            "seed.json"
+            "rogue.json",
+            "seed.json",
+            "tuna.json"
         ],
         "modifier": [
             "alert.json",
