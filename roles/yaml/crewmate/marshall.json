@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "MarshallProvisionButton.png",
+            "button": "MarshallButton.png",
             "name": {
                 "ja": "支給",
                 "en": "Payment"
