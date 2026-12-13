@@ -28,8 +28,8 @@
                 "en": "Kill"
             },
             "description": {
-                "ja": "キルを試みます。相手が奪える能力を持っている場合奪います。\n%VENT%",
-                "en": "Attempt to kill. If the target has an ability that can be stolen, you steal it.\n%VENT%"
+                "ja": "キルを試みます。相手が奪える能力を持っている場合奪います。",
+                "en": "Attempt to kill. If the target has an ability that can be stolen, you steal it."
             }
         },
         {
@@ -41,17 +41,6 @@
             "description": {
                 "ja": "奪える能力がない場合、代わりにクールダウン変速能力を獲得します。",
                 "en": "If there is no ability to steal, you gain the Cooldown Shift ability instead."
-            }
-        },
-        {
-            "button": "RogueEchoButton.png",
-            "name": {
-                "ja": "探知",
-                "en": "Detect"
-            },
-            "description": {
-                "ja": "周囲の奪える能力を持っているプレイヤーを探知します。",
-                "en": "Detect nearby players who have stealable abilities."
             }
         }
     ],
