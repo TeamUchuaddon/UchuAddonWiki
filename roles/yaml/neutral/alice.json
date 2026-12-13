@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "AliceKillButton.png",
+            "button": "VanillaKillButton.png",
             "name": {
                 "ja": "キル",
                 "en": "Kill"
