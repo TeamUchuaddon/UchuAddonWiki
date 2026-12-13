@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "MiracleSwapButton.png",
+            "button": "MiracleButton.png",
             "name": {
                 "ja": "スワップ",
                 "en": "Swap"

@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "BuzzerBuzzerButton.png",
+            "button": "BuzzerButton.png",
             "name": {
                 "ja": "ブザー",
                 "en": ""

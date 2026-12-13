@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "MistMistButton.png",
+            "button": "MistButton.png",
             "name": {
                 "ja": "夜霧",
                 "en": "Yogiri"
