@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "AliceEchoButton.png",
+            "button": "AlicePremonitionButton.png",
             "name": {
                 "ja": "予感",
                 "en": "Premonition"
