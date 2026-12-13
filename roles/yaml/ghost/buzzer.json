@@ -10,26 +10,26 @@
     "color": "255, 25, 25",
     "intro": {
         "ja": "幽霊密告",
-        "en": ""
+        "en": "Ghost Informant"
     },
     "description": {
         "ja": "生きているインポスターに通知を送ります。",
-        "en": ""
+        "en": "Send a notification to the living imposter"
     },
     "abilities_title": {
         "ja": "警戒サイレン",
-        "en": ""
+        "en": "Warning Siren"
     },
     "abilities": [
         {
             "button": "BuzzerButton.png",
             "name": {
                 "ja": "ブザー",
-                "en": ""
+                "en": "Buzzer"
             },
             "description": {
                 "ja": "インポスターのみに見える通知をその場に出します。",
-                "en": ""
+                "en": "Displays a notification visible only to the imposter right then and there"
             }
         }
     ],
@@ -37,7 +37,7 @@
         {
             "name": {
                 "ja": "ブザークールダウン",
-                "en": ""
+                "en": "Buzzer CoolDown"
             }
         }
     ],
