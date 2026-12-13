@@ -1,0 +1,81 @@
+{
+    "id": "admiral",
+    "icon": "Admiral.png",
+    "illust": "Admiral.png",
+    "name": {
+        "ja": "アドミラル",
+        "en": "Admiral"
+    },
+    "team": "クルーメイト",
+    "color": "61, 88, 179",
+    "intro": {
+        "ja": "その旗のもとに",
+        "en": "Absolute Command"
+    },
+    "description": {
+        "ja": "提督として船を導くクルーメイトです。",
+        "en": "A Crewmate who can exercise Admiral Authority to prevent Expulsion."
+    },
+    "abilities_title": {
+        "ja": "総員、応答せよ！",
+        "en": "Inherent Ability \"Absolute Admiral Command\""
+    },
+    "abilities": [
+        {
+            "button": "AdmiralCallButton.png",
+            "name": {
+                "ja": "点呼",
+                "en": "Roll Call"
+            },
+            "description": {
+                "ja": "プレイヤー全員に点呼を呼びかけます。",
+                "en": "Call roll for all players"
+            }
+        },
+        {
+            "button": "AdmiralResponseButton.png",
+            "name": {
+                "ja": "応答",
+                "en": "Response"
+            },
+            "description": {
+                "ja": "点呼に応答します。\nマップで<b>位置</b>を選択し、その位置をアドミラルに送信します。",
+                "en": "I'm responding to the roll call. \nSelect the location </b> on the map <b> and send that location to the Admiral."
+            }
+        },
+        {
+            "button": "AdmiralCloseButton.png",
+            "name": {
+                "ja": "点呼終了",
+                "en": "Roll Call Complete"
+            },
+            "description": {
+                "ja": "点呼を締め切ります。\n終了することで、送信された位置を確認できるようになります。",
+                "en": "We are closing the roll call. \nOnce it is closed, you will be able to view the submitted locations."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "点呼を呼びかけ、他プレイヤーから位置を集めます。\n議論を整理し、会議を導きましょう！",
+        "en": "Admiral is a Crewmate that prevents Expulsion. Meetings using the ability prevent Expulsion."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "点呼使用可能数",
+                "en": "Roll Call: Possible Numbers"
+            }
+        },
+        {
+            "name": {
+                "ja": "投票先の視認",
+                "en": "Anonymous Vote Penetration"
+            },
+            "description": {
+                "ja": "匿名投票がオンでも、プレイヤーの投票先が分かります。",
+                "en": "Even when anonymous voting is enabled, you can still see who players voted for."
+            }
+        }
+    ],
+    "from": "Original"
+}

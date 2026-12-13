@@ -1,0 +1,21 @@
+{
+    "id": "acemate",
+    "icon": "Acemate.png",
+    "illust": "Acemate.png",
+    "name": {
+        "ja": "エースメイト",
+        "en": "Acemate"
+    },
+    "team": "クルーメイト",
+    "color": "255, 200, 0",
+    "intro": {
+        "ja": "究極のマルチタスク",
+        "en": "The Ultimate Multitasking"
+    },
+    "description": {
+        "ja": "タスク画面を開いていても移動することが出来ます。",
+        "en": "You can move around even while the Tasks screen is open."
+    },
+    "abilities": [],
+    "from": "Original"
+}
