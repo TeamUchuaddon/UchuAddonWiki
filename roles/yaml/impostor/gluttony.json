@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "GluttonyKillButton.png",
+            "button": "VanillaKillButton.png",
             "name": {
                 "ja": "キル",
                 "en": "Kill"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "GluttonySwallowButton.png",
+            "button": "GluttonyButton.png",
             "name": {
                 "ja": "呑み込む",
                 "en": "Swallow"

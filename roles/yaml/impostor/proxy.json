@@ -1,7 +1,7 @@
 {
     "id": "proxy",
-    "icon": "Proxy.png",
-    "illust": "Proxy&Monitor.png",
+    "icon": "Proxy&Monitor.png",
+    "illust": "Proxy.png",
     "name": {
         "ja": "プロキシ",
         "en": "Proxy"

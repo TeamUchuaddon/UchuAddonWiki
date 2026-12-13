@@ -1,7 +1,7 @@
 {
     "id": "evilobserver",
-    "icon": "EvilObserver.png",
-    "illust": "EvilObserver.png",
+    "icon": "Observer.png",
+    "illust": "Observer.png",
     "name": {
         "ja": "イビルオブザーバー",
         "en": "EvilObserver"

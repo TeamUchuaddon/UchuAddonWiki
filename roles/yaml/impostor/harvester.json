@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "HarvesterMediumButton.png",
+            "button": "MeetingButton1.png",
             "name": {
                 "ja": "回収",
                 "en": "Collection"
