@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "PierrotReportButton.png",
+            "button": "ReportButton.png",
             "name": {
                 "ja": "サーカス",
                 "en": "Circus"

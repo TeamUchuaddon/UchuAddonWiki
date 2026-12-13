@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "HypersawChainsawButton.png",
+            "button": "HypersawButton.png",
             "name": {
                 "ja": "装備",
                 "en": "Equip"

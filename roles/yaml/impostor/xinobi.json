@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "XinobiPossessButton.png",
+            "button": "XinobiButton.png",
             "name": {
                 "ja": "変化",
                 "en": "Transform"

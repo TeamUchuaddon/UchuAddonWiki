@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "ShapeshifterShapeshiftButton.png",
+            "button": "Shapeshifter.png",
             "name": {
                 "ja": "変身",
                 "en": "Shapeshift"

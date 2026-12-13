@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "EpidemicInfectionButton.png",
+            "button": "EpidemicInfectButton.png",
             "name": {
                 "ja": "感染",
                 "en": "Infect"
@@ -44,7 +44,7 @@
             }
         },
         {
-            "button": "EpidemicBoxButton.png",
+            "button": "EpidemicBoxDocument.png",
             "name": {
                 "ja": "除染箱",
                 "en": "Decontamination Box"
@@ -55,7 +55,7 @@
             }
         },
         {
-            "button": "EpidemicBoxBreakButton.png",
+            "button": "EpidemicBoxBreak.png",
             "name": {
                 "ja": "壊された除染箱",
                 "en": "Broken Decontamination Box"

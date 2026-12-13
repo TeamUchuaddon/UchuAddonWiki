@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "LoversBreakerExpButton.png",
+            "button": "ExpButton.png",
             "name": {
                 "ja": "爆破",
                 "en": "Detonate"

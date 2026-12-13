@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "CitrusUInfectionButton.png",
+            "button": "CitrusInfectionButton.png",
             "name": {
                 "ja": "感染",
                 "en": "Infect"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "CitrusUSelfInfectionButton.png",
+            "button": "CitrusSelfInfectionButton.png",
             "name": {
                 "ja": "自己感染",
                 "en": "Self-Infect"

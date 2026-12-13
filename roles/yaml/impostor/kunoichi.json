@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "KunoichiKillButton.png",
+            "button": "VanillaKillButton.png",
             "name": {
                 "ja": "クナイ",
                 "en": "Kunai"

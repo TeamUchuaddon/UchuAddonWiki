@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "EclipseMarkButton.png",
+            "button": "MeteorMark.png",
             "name": {
                 "ja": "マーク",
                 "en": "Mark"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "EclipseBlastButton.png",
+            "button": "MeteorButton.png",
             "name": {
                 "ja": "メテオ",
                 "en": "Meteo"

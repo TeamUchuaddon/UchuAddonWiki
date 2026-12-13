@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "RocketHoldButton.png",
+            "button": "HoldButton.png",
             "name": {
                 "ja": "掴む",
                 "en": "Grab"

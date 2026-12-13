@@ -22,9 +22,9 @@
     },
     "abilities": [
         {
-            "button": "SentinelDeviceButton.png",
+            "button": "SentinelDeviceDocument.png",
             "name": {
-                "ja": "device",
+                "ja": "デバイス",
                 "en": "Device"
             },
             "description": {

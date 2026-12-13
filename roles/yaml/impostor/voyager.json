@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "VoyagerDiveButton.png",
+            "button": "PDiveButton.png",
             "name": {
                 "ja": "潜伏",
                 "en": "Dive"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "VoyagerAwayButton.png",
+            "button": "PAwayButton.png",
             "name": {
                 "ja": "離脱",
                 "en": "Leave"
