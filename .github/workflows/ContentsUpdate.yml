@@ -27,11 +27,6 @@ jobs:
         with:
           node-version: '18'
       
-      # 役職リスト更新
-      - name: Update rolesList.json
-        run: |
-          cd roles
-          node update-roles-list.js
       
       # 変更確認
       - name: Check for changes

@@ -64,7 +64,10 @@
         ],
         "ghost": [
             "baphomet.json",
-            "miracle.json"
+            "buzzer.json",
+            "miracle.json",
+            "mist.json",
+            "restore.json"
         ],
         "perk": [],
         "secret": []
