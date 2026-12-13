@@ -33,12 +33,6 @@ jobs:
           cd roles
           node update-roles-list.js
       
-      # ギャラリーリスト更新
-      - name: Update gallery.json
-        run: |
-          cd gallery
-          node update-gallery.js
-      
       # 変更確認
       - name: Check for changes
         id: check_changes
