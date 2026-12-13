@@ -44,7 +44,7 @@
             }
         },
         {
-            "button": "BettorIdentifyButton.png",
+            "button": "IdentifyButton.png",
             "name": {
                 "ja": "特定",
                 "en": "Identify"
