@@ -10,7 +10,7 @@ on:
 
 jobs:
   update-contents:
-    runs-on: ubuntu-latest
+    runs-on: workflow_dispatch
     
     permissions:
       contents: write  # 書き込み権限を明示的に付与
