@@ -1,0 +1,114 @@
+{
+    "id": "slime",
+    "icon": "Slime.png",
+    "illust": "Slime.png",
+    "name": {
+        "ja": "スライム",
+        "en": "Slime"
+    },
+    "team": "クルーメイト",
+    "color": "36, 255, 12",
+    "intro": {
+        "ja": "変幻自在",
+        "en": "Ever-Changing"
+    },
+    "description": {
+        "ja": "体を伸縮できるクルーメイトです。",
+        "en": "This is a crewmate that can stretch and shrink."
+    },
+    "abilities_title": {
+        "ja": "変幻自在の流動",
+        "en": "Ever-Changing Flow"
+    },
+    "abilities": [
+        {
+            "button": "SlimeJumboButton.png",
+            "name": {
+                "ja": "拡大",
+                "en": "Enlarge"
+            },
+            "description": {
+                "ja": "身体が巨大化します。この時、同時に視界も広がります。",
+                "en": "Your body grows to a gigantic size. At the same time, your field of vision expands."
+            }
+        },
+        {
+            "button": "SlimeMiniButton.png",
+            "name": {
+                "ja": "縮小",
+                "en": "Shrink"
+            },
+            "description": {
+                "ja": "身体が縮小します。この時、視界が狭まる代わりに移動速度が上昇します。",
+                "en": "Your body shrinks. When this happens, your field of vision narrows, but your movement speed increases."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "身体を大きく、または小さくすることができます。",
+        "en": "You can make your body bigger or smaller."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "巨大化クールダウン",
+                "en": "Gigantification Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "巨大化持続時間",
+                "en": "Duration of Gigantification"
+            }
+        },
+        {
+            "name": {
+                "ja": "巨大化サイズ",
+                "en": "Gigantic Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "巨大化中の視野",
+                "en": "A Field of View That's Growing Larger"
+            }
+        },
+        {
+            "name": {
+                "ja": "巨大化中の画面サイズ",
+                "en": "Screen Sizes Are Getting Bigger"
+            }
+        },
+        {
+            "name": {
+                "ja": "縮小クールダウン",
+                "en": "Shrink Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "縮小持続時間",
+                "en": "Shrink Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "縮小サイズ",
+                "en": "Shrinked Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "縮小中の移動速度",
+                "en": "Movement Speed While Shrinking"
+            }
+        },
+        {
+            "name": {
+                "ja": "縮小中の画面サイズ",
+                "en": "Screen size while shrunk"
+            }
+        }
+    ],
+    "from": "Original"
+}

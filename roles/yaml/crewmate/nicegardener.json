@@ -1,0 +1,25 @@
+{
+    "id": "nicegardener",
+    "icon": "NiceGardener.png",
+    "illust": "NiceGardener.png",
+    "name": {
+        "ja": "ナイスガーデナー",
+        "en": "NiceGardener"
+    },
+    "team": "クルーメイト",
+    "color": "32, 212, 56",
+    "intro": {
+        "ja": "優雅に見惚れて",
+        "en": "Captivated by its elegance"
+    },
+    "description": {
+        "ja": "共通パークを植えるクルーメイトです。",
+        "en": "This is a crewmate who plants shared parks."
+    },
+    "abilities_title": {
+        "ja": "サプライズガーデン",
+        "en": "Surprise Garden"
+    },
+    "abilities": [],
+    "from": "Original"
+}

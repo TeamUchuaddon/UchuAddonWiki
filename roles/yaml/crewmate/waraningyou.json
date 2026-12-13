@@ -1,0 +1,35 @@
+{
+    "id": "waraningyou",
+    "icon": "Waraningyou.png",
+    "illust": "Waraningyou.png",
+    "name": {
+        "ja": "わら人形",
+        "en": "Waraningyou"
+    },
+    "team": "クルーメイト",
+    "color": "163, 149, 112",
+    "intro": {
+        "ja": "人を呪わば穴二つ",
+        "en": "If you curse another, dig two graves."
+    },
+    "description": {
+        "ja": "自身への投票を蓄積するクルーメイトです。",
+        "en": "This is a crewmate that accumulates votes for itself."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "呪う使用時スキップ投票可能",
+                "en": "You can skip the vote when using \"Curse\""
+            }
+        },
+        {
+            "name": {
+                "ja": "票数の初期値",
+                "en": "Default number of votes"
+            }
+        }
+    ],
+    "from": "Original"
+}

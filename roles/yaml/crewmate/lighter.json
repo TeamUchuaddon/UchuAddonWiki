@@ -1,0 +1,47 @@
+{
+    "id": "lighter",
+    "icon": "Lighter.png",
+    "illust": "Lighter.png",
+    "name": {
+        "ja": "ライター",
+        "en": "Lighter"
+    },
+    "team": "クルーメイト",
+    "color": "255, 200, 0",
+    "intro": {
+        "ja": "私を照らして",
+        "en": "Shine a light on me."
+    },
+    "description": {
+        "ja": "ライトを使って視界を広げることができ、停電の影響を常に受けません。",
+        "en": "You can use lights to improve visibility, so you won't be affected by power outages."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "ライトクールダウン",
+                "en": "Light CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "ライト持続時間",
+                "en": "Light Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "ライト倍率",
+                "en": "Light Magnification"
+            }
+        },
+        {
+            "name": {
+                "ja": "ライト使用中に透明プレイヤーを視認可能",
+                "en": "Transparent players are visible while the light is on"
+            }
+        }
+    ],
+    "from": "TOR"
+}

@@ -1,0 +1,51 @@
+{
+    "id": "nimrod",
+    "icon": "Nimrod.png",
+    "illust": "Nimrod.png",
+    "name": {
+        "ja": "ニムロッド",
+        "en": "Nimrod"
+    },
+    "team": "クルーメイト",
+    "color": "199, 162, 70",
+    "intro": {
+        "ja": "覚悟の一矢",
+        "en": "A Shot Fired with Resolve"
+    },
+    "description": {
+        "ja": "追放時に選んだ人を道連れするクルーメイトです。",
+        "en": "This is a crewmate who takes the person you chose with you when you're exiled."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "道連れ試行最大回数",
+                "en": "Maximum Number of Attempts for \"Travel Companion\""
+            }
+        },
+        {
+            "name": {
+                "ja": "道連れ可能な最大残会議時間",
+                "en": "Maximum remaining meeting time allowed for participants"
+            }
+        },
+        {
+            "name": {
+                "ja": "複数人の道連れ",
+                "en": "A Group of Companions"
+            },
+            "description": {
+                "ja": "複数人選択して道連れすることが出来るようになります。",
+                "en": "You'll be able to select multiple people and take them with you."
+            }
+        },
+        {
+            "name": {
+                "ja": "会議ごとの道連れ使用可能数",
+                "en": "Maximum Number of Companions Allowed per Meeting"
+            }
+        }
+    ],
+    "from": "TOHY"
+}

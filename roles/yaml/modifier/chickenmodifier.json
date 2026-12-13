@@ -1,0 +1,21 @@
+{
+    "id": "chickenmodifieru",
+    "icon": "ChickenModifierU.png",
+    "illust": "ChickenModifierU.png",
+    "name": {
+        "ja": "チキン",
+        "en": "Chicken"
+    },
+    "team": "モディファイア",
+    "color": "255, 238, 0",
+    "intro": {
+        "ja": "あなたは臆病者",
+        "en": "You're a coward."
+    },
+    "description": {
+        "ja": "とても臆病で貧弱なモディファイアです。",
+        "en": "It's a very timid and weak modifier."
+    },
+    "abilities": [],
+    "from": "Original"
+}

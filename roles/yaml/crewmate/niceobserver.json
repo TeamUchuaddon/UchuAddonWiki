@@ -1,0 +1,21 @@
+{
+    "id": "niceobserver",
+    "icon": "NiceObserver.png",
+    "illust": "NiceObserver.png",
+    "name": {
+        "ja": "ナイスオブザーバー",
+        "en": "NiceObserver"
+    },
+    "team": "クルーメイト",
+    "color": "0, 103, 144",
+    "intro": {
+        "ja": "映照の哨戒者",
+        "en": "The Sentinel of Light"
+    },
+    "description": {
+        "ja": "カメラを設置するクルーメイトです。",
+        "en": "I'm the crewmate in charge of setting up the camera."
+    },
+    "abilities": [],
+    "from": "Original"
+}

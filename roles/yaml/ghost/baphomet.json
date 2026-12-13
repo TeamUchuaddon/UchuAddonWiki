@@ -1,0 +1,66 @@
+{
+    "id": "baphomet",
+    "icon": "Baphomet.png",
+    "illust": "Baphomet.png",
+    "name": {
+        "ja": "バフォメット",
+        "en": "Baphomet"
+    },
+    "team": "ゴースト",
+    "color": "31, 26, 122",
+    "intro": {
+        "ja": "死より始まる黙示録",
+        "en": "An Apocalypse Born of Death."
+    },
+    "description": {
+        "ja": "霊界から眷属と共に勝利を狙います。",
+        "en": "You aim for victory from the spirit world, together with your familiars."
+    },
+    "abilities_title": {
+        "ja": "アポカリプスメロディー",
+        "en": "Apocalypse Melody"
+    },
+    "abilities": [
+        {
+            "button": "BaphometFamilyButton.png",
+            "name": {
+                "ja": "眷属",
+                "en": "Familiar"
+            },
+            "description": {
+                "ja": "自身の眷属となる、<b>ファムルス</b>を作成します。\n作成したことは全プレイヤーに通知されます。",
+                "en": "Create a <b>Famulus</b> to become your familiar. \nAll players will be notified of its creation."
+            }
+        },
+        {
+            "button": "BaphometGaugeButton.png",
+            "name": {
+                "ja": "バフォメットゲージ",
+                "en": "Baphomet Gauge"
+            },
+            "description": {
+                "ja": "勝利に必要なゲージです。<b>自身のファムルス</b>の周囲で停止することでゲージが進行します。\n進行中は生きているプレイヤーにのみに見える、自身の亡霊がその場に出てしまいます。\n亡霊が出ていたらそれはバフォメットとファムルスです！",
+                "en": "This gauge is necessary for victory. <b> The gauge fills as you come to a stop near your own Famulus </b>. \nWhile the gauge is filling, a ghost of yourself—visible only to living players—will appear at that spot. \nIf a ghost appears, it’s Baphomet and your Famulus!"
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "勝利に必要なゲージ量",
+                "en": "Amount of Gauge Needed to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議終了時の消失ゲージ量",
+                "en": "Amount of gauge lost at the end of the meeting"
+            },
+            "description": {
+                "ja": "会議終了時に設定量ゲージから消えます。ゲージが満タンなら減りません",
+                "en": "It disappears from the set amount gauge when the meeting ends. If the gauge is full, it won't decrease."
+            }
+        }
+    ],
+    "from": "Original"
+}

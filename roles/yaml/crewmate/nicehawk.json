@@ -1,0 +1,21 @@
+{
+    "id": "nicehawk",
+    "icon": "NiceHawk.png",
+    "illust": "NiceHawk.png",
+    "name": {
+        "ja": "ナイスホーク",
+        "en": "NiceHawk"
+    },
+    "team": "クルーメイト",
+    "color": "255, 255, 112",
+    "intro": {
+        "ja": "正義の俯瞰者",
+        "en": "The Observer of Justice"
+    },
+    "description": {
+        "ja": "視界を広げるクルーメイトです。",
+        "en": "A crewmate who broadens your horizons."
+    },
+    "abilities": [],
+    "from": "SNR"
+}

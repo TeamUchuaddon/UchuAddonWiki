@@ -1,0 +1,45 @@
+{
+    "id": "dj",
+    "icon": "DJ.png",
+    "illust": "DJ.png",
+    "name": {
+        "ja": "DJ",
+        "en": "DJ"
+    },
+    "team": "クルーメイト",
+    "color": "173, 3, 252",
+    "intro": {
+        "ja": "沸け！虹色フェスティバル",
+        "en": "Let's Get the Party Started! Rainbow Festival"
+    },
+    "description": {
+        "ja": "フロアを沸かせるクルーメイトです。",
+        "en": "These are the crew members who get the crowd going."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "スクラッチクールダウン",
+                "en": "Scratch CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "フラッシュ回数",
+                "en": "Number of flashes"
+            },
+            "description": {
+                "ja": "スキル使用時のフラッシュ回数を設定します。",
+                "en": "Set the number of flashes when using a skill."
+            }
+        },
+        {
+            "name": {
+                "ja": "スクラッチ範囲",
+                "en": "Scratch Area"
+            }
+        }
+    ],
+    "from": "Original"
+}

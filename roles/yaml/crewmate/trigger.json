@@ -1,0 +1,77 @@
+{
+    "id": "trigger",
+    "icon": "Trigger.png",
+    "illust": "Trigger.png",
+    "name": {
+        "ja": "トリガー",
+        "en": "Trigger"
+    },
+    "team": "クルーメイト",
+    "color": "227, 227, 227",
+    "intro": {
+        "ja": "銀の銃弾",
+        "en": "Silver Bullet"
+    },
+    "description": {
+        "ja": "ベントを解析・移設することが出来ます。",
+        "en": "We can analyze and relocate vents."
+    },
+    "abilities_title": {
+        "ja": "メカニカル・グレース",
+        "en": "Mechanical Grace"
+    },
+    "abilities": [
+        {
+            "button": "TriggerAnalysisButton.png",
+            "name": {
+                "ja": "解析",
+                "en": "Analysis"
+            },
+            "description": {
+                "ja": "ベントを解析します。解析したベントを誰かが使うと\n様々な報告を受け取ります。",
+                "en": "We analyze the vents. When someone uses an analyzed vent, \nwe receive various reports."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "ベントを解析・移設することが出来ます。",
+        "en": "We can analyze and relocate vents."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "解析クールダウン",
+                "en": "Analysis CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "解析使用可能回数",
+                "en": "Analysis of the Number of Possible Uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "明暗の表示",
+                "en": "Display of Light and Dark Areas"
+            },
+            "description": {
+                "ja": "解析の結果に明暗結果を追加します。",
+                "en": "We will add light and dark results to the analysis results."
+            }
+        },
+        {
+            "name": {
+                "ja": "移設クールダウン",
+                "en": "Relocation CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "移設持続時間",
+                "en": "Relocation Duration"
+            }
+        }
+    ],
+    "from": "Original"
+}

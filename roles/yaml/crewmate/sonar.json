@@ -1,0 +1,101 @@
+{
+    "id": "sonar",
+    "icon": "Sonar.png",
+    "illust": "Sonar.png",
+    "name": {
+        "ja": "ソナー",
+        "en": "Sonar"
+    },
+    "team": "クルーメイト",
+    "color": "52, 115, 68",
+    "intro": {
+        "ja": "絶命の残響、共振す。",
+        "en": "The echo of death resonates."
+    },
+    "description": {
+        "ja": "キルを検知するアンテナを設置します。",
+        "en": "We will install an antenna to detect kills."
+    },
+    "abilities_title": {
+        "ja": "アンテナ",
+        "en": "Antenna"
+    },
+    "abilities": [
+        {
+            "button": "SonarPlaceButton.png",
+            "name": {
+                "ja": "設置",
+                "en": "Installation"
+            },
+            "description": {
+                "ja": "その場にアンテナを設置します。\n<b>設置したアンテナは自分にしか見えません。</b>",
+                "en": "Set up an antenna at that location. \n<b>Only you can see the antenna you've set up. </b>"
+            }
+        },
+        {
+            "button": "SonarAntennaButton.png",
+            "name": {
+                "ja": "アンテナ",
+                "en": "Antenna"
+            },
+            "description": {
+                "ja": "有効化しているアンテナです。\n周囲でキルが起こるとサイレンを発信します。",
+                "en": "This is the active antenna. \nIt sounds an alarm when a kill occurs nearby."
+            }
+        },
+        {
+            "button": "SonarBreakButton.png",
+            "name": {
+                "ja": "壊れたアンテナ",
+                "en": "Broken Antenna"
+            },
+            "description": {
+                "ja": "一度キルを検知するとアンテナは壊れてしまいます。\nこの状態のアンテナはキルを検知できません。",
+                "en": "Once the antenna detects a kill, it breaks. \nAn antenna in this state cannot detect kills."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "設置クールダウン",
+                "en": "Installation CoolDown Period"
+            }
+        },
+        {
+            "name": {
+                "ja": "アンテナ設置可能回数",
+                "en": "Number of Times an Antenna Can Be Installed"
+            }
+        },
+        {
+            "name": {
+                "ja": "キル検知範囲",
+                "en": "Kill Detection Range"
+            }
+        },
+        {
+            "name": {
+                "ja": "サイレン持続時間",
+                "en": "Siren Duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡位置にサイレンを発信",
+                "en": "Transmit a siren signal to the location of the death"
+            },
+            "description": {
+                "ja": "オフにするとアンテナからサイレンが発信されます。",
+                "en": "When turned off, the antenna emits a siren."
+            }
+        },
+        {
+            "name": {
+                "ja": "壊れたアンテナを同期",
+                "en": "Synchronizing the Broken Antenna"
+            }
+        }
+    ],
+    "from": "Original"
+}

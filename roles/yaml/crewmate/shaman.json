@@ -1,0 +1,106 @@
+{
+    "id": "shaman",
+    "icon": "Shaman.png",
+    "illust": "Shaman.png",
+    "name": {
+        "ja": "シャーマン",
+        "en": "Shaman"
+    },
+    "team": "クルーメイト",
+    "color": "202, 80, 242",
+    "intro": {
+        "ja": "追憶憑依",
+        "en": "Memories of Possession"
+    },
+    "description": {
+        "ja": "生存してる非クルーメイト数を調べることが出来ます。",
+        "en": "You can check the number of surviving non-crewmates."
+    },
+    "abilities_title": {
+        "ja": "英霊の記憶",
+        "en": "Memories of the Fallen Heroes"
+    },
+    "abilities": [
+        {
+            "button": "ShamanNecromancyButton.png",
+            "name": {
+                "ja": "降霊術",
+                "en": "Necromancy"
+            },
+            "description": {
+                "ja": "生存している非クルーメイト数を調べます。\n能力は指定の部屋でしか使用することができず、\n降霊中に動くと即座にキャンセルされます。\n結果は会議で届きます。",
+                "en": "Check the number of surviving non-crewmates. \nThis ability can only be used in the specified room, \nand moving during the necromancy will immediately cancel it. \nThe results will be delivered at the meeting."
+            }
+        },
+        {
+            "button": "ShamanNecromancyBoostButton.png",
+            "name": {
+                "ja": "強化降霊術",
+                "en": "Enhanced Necromancy"
+            },
+            "description": {
+                "ja": "設定された個数のタスクを終えると、降霊術が強化されます。\n強化された降霊術では、\nどの非クルーメイトが生存しているかまで分かります。",
+                "en": "Once you complete the specified number of tasks, your necromancy ability will be enhanced. \nWith the enhanced necromancy ability, \nyou'll even be able to tell which non-crewmates are still alive."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "降霊術を使い、生存している非クルーメイト数を聞き出します。",
+        "en": "I'll use a necromancy to find out how many non-crewmates are still alive."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "降霊術クールダウン",
+                "en": "Necromancy CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "降霊術所要時間",
+                "en": "Time Required for a Necromancy"
+            }
+        },
+        {
+            "name": {
+                "ja": "降霊術使用可能数",
+                "en": "Number of Necromancy Available"
+            }
+        },
+        {
+            "name": {
+                "ja": "生存者数の表示",
+                "en": "Display of the Number of Survivors"
+            },
+            "description": {
+                "ja": "能力使用時の生存者数が降霊術結果に記されるようになります。",
+                "en": "The number of survivors at the time the ability is used will now be recorded in the necromancy results."
+            }
+        },
+        {
+            "name": {
+                "ja": "タスク完了時に部屋を再抽選",
+                "en": "Rerandomize rooms upon task completion"
+            }
+        },
+        {
+            "name": {
+                "ja": "降霊術の強化",
+                "en": "Enhancing Necromancy"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化されるタスク数",
+                "en": "Number of Tasks to Be Enhanced"
+            }
+        },
+        {
+            "name": {
+                "ja": "降霊術結果",
+                "en": "Results of the Necromancy"
+            }
+        }
+    ],
+    "from": "EXR"
+}

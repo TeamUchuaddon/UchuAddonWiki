@@ -1,0 +1,21 @@
+{
+    "id": "glitch",
+    "icon": "Glitch.png",
+    "illust": "Glitch.png",
+    "name": {
+        "ja": "グリッチ",
+        "en": "Glitch"
+    },
+    "team": "クルーメイト",
+    "color": "100, 0, 100",
+    "intro": {
+        "ja": "歪みの存在",
+        "en": "The Presence of Distortion"
+    },
+    "description": {
+        "ja": "初手会議で死亡するクルーメイトです。\nタスクを終えることで復活することが出来ます。\n復活すると<b>設定された相手にグリッチへの矢印</b>が表示されます。",
+        "en": "This is a crewmate who dies during the opening meeting. \nYou can revive them by completing the task. \nWhen they are revived, an arrow pointing to the glitch </b> will appear next to the person designated in <b>."
+    },
+    "abilities": [],
+    "from": "Original"
+}

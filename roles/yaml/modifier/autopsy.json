@@ -1,0 +1,21 @@
+{
+    "id": "autopsy",
+    "icon": "Autopsy.png",
+    "illust": "Autopsy.png",
+    "name": {
+        "ja": "オートプシー",
+        "en": "Autopsy"
+    },
+    "team": "モディファイア",
+    "color": "128, 255, 221",
+    "intro": {
+        "ja": "斯くして奴は死んだ",
+        "en": "Thus, he died"
+    },
+    "description": {
+        "ja": "どこでもバイタルを見ることが出来ます。",
+        "en": "Can check Vitals from anywhere."
+    },
+    "abilities": [],
+    "from": "Original"
+}

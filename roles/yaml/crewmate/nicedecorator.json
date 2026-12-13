@@ -1,0 +1,29 @@
+{
+    "id": "nicedecorator",
+    "icon": "NiceDecorator.png",
+    "illust": "NiceDecorator.png",
+    "name": {
+        "ja": "ナイスデコレーター",
+        "en": "Nice Decorator"
+    },
+    "team": "クルーメイト",
+    "color": "253, 187, 22",
+    "intro": {
+        "ja": "彩りを宿す手",
+        "en": "Hands That Hold Color"
+    },
+    "description": {
+        "ja": "他の人の役職を変えるクルーメイトです。",
+        "en": "A Crewmate that alters other players' roles."
+    },
+    "abilities_title": {
+        "ja": "デコレーション",
+        "en": "Decoration"
+    },
+    "abilities": [],
+    "ability_summary": {
+        "ja": "プレイヤーの役職をフィルターの中からランダムに変更することが出来ます。\n第三陣営やマッドメイトに対してデコレーションを使用すると、デコレーションの使用回数を無駄にしてしまいます。\nフィルターで排出されると選んだ役職のみ排出され、クルーメイトがインポスターになること等はありません。",
+        "en": "You can randomly change a player's role from the filter. \nIf you use a decoration on a third-party faction or a Madmate, you'll waste a decoration use. \nWhen using the filter, only the selected roles will be generated; for example, a Crewmate will never become an Imposter."
+    },
+    "from": "Original"
+}

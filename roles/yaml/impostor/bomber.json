@@ -1,0 +1,129 @@
+{
+    "id": "bomber",
+    "icon": "Bomber.png",
+    "illust": "Bomber.png",
+    "name": {
+        "ja": "ボマー",
+        "en": "Bomber"
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "深紅の小惑星",
+        "en": "Crimson Asteroid"
+    },
+    "description": {
+        "ja": "クルーに爆弾を仕掛けるインポスターです。",
+        "en": "This is an imposter who plants bombs on the crewmate."
+    },
+    "abilities_title": {
+        "ja": "手に眠る熱",
+        "en": "The Heat Sleeping in My Hands"
+    },
+    "abilities": [
+        {
+            "button": "BomberIgniteButton.png",
+            "name": {
+                "ja": "着火",
+                "en": "Ignition"
+            },
+            "description": {
+                "ja": "爆弾を着火します。起爆まで所持していると自爆してしまいます。\nこの状態の爆弾は他プレイヤーに見えません。",
+                "en": "The bomb is armed. If you hold onto it until it detonates, it will explode, killing you. \nOther players cannot see the bomb while it is in this state."
+            }
+        },
+        {
+            "button": "BomberPassButton.png",
+            "name": {
+                "ja": "渡す",
+                "en": "Hand over"
+            },
+            "description": {
+                "ja": "<b>ランダムな周囲のプレイヤーに着火された爆弾を渡します。</b>\n爆弾を持っているプレイヤーは他の人に爆弾を回すことが出来ます。\n爆弾が起爆すると、今爆弾を持っているプレイヤーが死亡します。",
+                "en": "<b>Passes a lit bomb to a random nearby player. </b>\nA player holding the bomb can pass it on to someone else. \nWhen the bomb explodes, the player currently holding it dies."
+            }
+        },
+        {
+            "button": "BomberSelfButton.png",
+            "name": {
+                "ja": "自爆",
+                "en": "Self-destruction"
+            },
+            "description": {
+                "ja": "周囲のプレイヤーを巻き込みながら自爆します。",
+                "en": "It self-destructs, taking nearby players with it."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "着火クールダウン",
+                "en": "Ignition CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "爆弾譲渡の範囲",
+                "en": "Scope of Bomb Transfer"
+            },
+            "description": {
+                "ja": "この範囲内にいるプレイヤーにのみ爆弾が配られます。位置にかかわらずインポスターには配られません。",
+                "en": "Bombs are distributed only to players within this area. Impostors do not receive bombs, regardless of their location."
+            }
+        },
+        {
+            "name": {
+                "ja": "自爆クールダウン",
+                "en": "Self-Destruction Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "巻き込み自爆までの時間",
+                "en": "Time until a collateral explosion"
+            },
+            "description": {
+                "ja": "着火した後一定時間そのままでいると自爆します。",
+                "en": "If you leave it alone for a certain amount of time after lighting it, it will self-destruct."
+            }
+        },
+        {
+            "name": {
+                "ja": "爆弾が爆発するまでの時間",
+                "en": "Time until the bomb explodes"
+            }
+        },
+        {
+            "name": {
+                "ja": "通常キル可能",
+                "en": "Can usually be killed"
+            }
+        },
+        {
+            "name": {
+                "ja": "ミーティング開始時アクション",
+                "en": "Actions at the Start of a Meeting"
+            },
+            "description": {
+                "ja": "爆弾を持っている状態で会議に入ったときのアクションを設定します。",
+                "en": "Set the action that occurs when you enter a meeting while carrying a bomb."
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "即時爆破",
+                        "en": "Instant Blast"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "会議中進行",
+                        "en": "In progress during the meeting"
+                    }
+                }
+            ]
+        }
+    ],
+    "from": "Original"
+}

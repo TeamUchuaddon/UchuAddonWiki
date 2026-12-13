@@ -1,0 +1,21 @@
+{
+    "id": "alert",
+    "icon": "Alert.png",
+    "illust": "Alert.png",
+    "name": {
+        "ja": "アラート",
+        "en": "Alert"
+    },
+    "team": "モディファイア",
+    "color": "67, 232, 108",
+    "intro": {
+        "ja": "招集せよ",
+        "en": "Summon All"
+    },
+    "description": {
+        "ja": "ポータブルボタンを持つモディファイアです。",
+        "en": "A modifier that holds a portable emergency button."
+    },
+    "abilities": [],
+    "from": "Original"
+}

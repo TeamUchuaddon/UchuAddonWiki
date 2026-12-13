@@ -1,0 +1,61 @@
+{
+    "id": "prosecutor",
+    "icon": "Prosecutor.png",
+    "illust": "Prosecutor.png",
+    "name": {
+        "ja": "プロセキューター",
+        "en": "Prosecutor"
+    },
+    "team": "クルーメイト",
+    "color": "52, 119, 235",
+    "intro": {
+        "ja": "地獄で会おうぜ",
+        "en": "See you in hell!!!"
+    },
+    "description": {
+        "ja": "プレイヤーを強制追放します。",
+        "en": "The player will be forcibly expelled."
+    },
+    "abilities_title": {
+        "ja": "有罪判決",
+        "en": "Conviction"
+    },
+    "abilities": [
+        {
+            "button": "ProsecutorProsecuteButton.png",
+            "name": {
+                "ja": "プロセキュート",
+                "en": "Prosecute"
+            },
+            "description": {
+                "ja": "対象のプレイヤーを強制的に追放します。\n対象がクルーメイトだった場合、自身も追放されてしまいます。(設定で変更可能)",
+                "en": "Forces the targeted player into exile. \nIf the target is a crewmate, you will also be banished.(Can be changed in Settings)"
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "プレイヤーを強制追放することが出来ます。",
+        "en": "You can forcibly ban a player."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "プロセキュート使用可能回数",
+                "en": "Number of Times Prosecute Can Be Used"
+            }
+        },
+        {
+            "name": {
+                "ja": "対象がクルーメイトの場合死亡する",
+                "en": "If the target is a crewmate, they die"
+            }
+        },
+        {
+            "name": {
+                "ja": "緊急会議ボタンの使用",
+                "en": "Using the Emergency Meeting Button"
+            }
+        }
+    ],
+    "from": "TOU"
+}

@@ -1,0 +1,102 @@
+{
+    "id": "polaris",
+    "icon": "Polaris.png",
+    "illust": "Polaris.png",
+    "name": {
+        "ja": "ポラリス",
+        "en": "Polaris"
+    },
+    "team": "クルーメイト",
+    "color": "130, 178, 255",
+    "intro": {
+        "ja": "蒼天の導星",
+        "en": "The Guiding Star of the Azure Sky"
+    },
+    "description": {
+        "ja": "キルと幻視を使えるクルーメイトです。",
+        "en": "This is a crewmate who can use Kill and Vision."
+    },
+    "abilities_title": {
+        "ja": "導きの青い星",
+        "en": "The Blue Star of Guidance"
+    },
+    "abilities": [
+        {
+            "button": "PolarisKillButton.png",
+            "name": {
+                "ja": "キル",
+                "en": "Kill"
+            },
+            "description": {
+                "ja": "プレイヤーをキルします。",
+                "en": "Kill the player"
+            }
+        },
+        {
+            "button": "PolarisMediumButton.png",
+            "name": {
+                "ja": "幻視",
+                "en": "Vision"
+            },
+            "description": {
+                "ja": "死者の役職を占います。結果は会議で表示され、自身のみ視認可能です。",
+                "en": "This feature determines the deceased person's position. The results are displayed in the meeting and are visible only to you."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "<b>キル能力</b>と<b>幻視能力</b>を使えます。\n%REWIND%",
+        "en": "<b>Killing Ability</b> and <b>Vision Ability</b>.\n%REWIND%"
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "キル可能回数",
+                "en": "Number of Kills Possible"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルクールダウン",
+                "en": "Kill CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視クールダウン",
+                "en": "Vision CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視所要時間",
+                "en": "Time Required for Vision"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視使用可能回数",
+                "en": "Number of Times a Vision Can Be Used"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視使用時タスクを消費",
+                "en": "Consumes a task when using a vision"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視消費タスク",
+                "en": "Vision Consumption Task"
+            }
+        },
+        {
+            "name": {
+                "ja": "幻視結果",
+                "en": "Vision Results"
+            }
+        }
+    ],
+    "from": "Original"
+}

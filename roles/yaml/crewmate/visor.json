@@ -1,0 +1,73 @@
+{
+    "id": "visor",
+    "icon": "Visor.png",
+    "illust": "Visor.png",
+    "name": {
+        "ja": "バイザー",
+        "en": "Visor"
+    },
+    "team": "クルーメイト",
+    "color": "29, 48, 145",
+    "intro": {
+        "ja": "船の管理人",
+        "en": "Ship Manager"
+    },
+    "description": {
+        "ja": "ポータブルアドミンを持つクルーメイトです。",
+        "en": "A Crewmate who has a Portable Admin."
+    },
+    "abilities_title": {
+        "ja": "ポータブルアドミン",
+        "en": "Portable Admin"
+    },
+    "abilities": [
+        {
+            "button": "VisorAdminButton.png",
+            "name": {
+                "ja": "アドミン",
+                "en": "Admin"
+            },
+            "description": {
+                "ja": "ポータブルアドミンを開きます。",
+                "en": "Open Portable Admin"
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "充電式のアドミン端末を持ち歩いています。\nアドミン端末のバッテリーは、タスクをこなすと充電できます。",
+        "en": "You carry a rechargeable admin device.\nThe device's battery can be recharged by completing tasks."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "アドミンマップを開きながらの移動",
+                "en": "Moving While the Admin Map Is Open"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議中のアドミンの使用",
+                "en": "Using the Admin During a Meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "ポータブルアドミンの初期使用可能時間",
+                "en": "Initial Usable Time for Portable Admin"
+            }
+        },
+        {
+            "name": {
+                "ja": "ポータブルアドミンの最大チャージ",
+                "en": "Maximum Charge for Portable Admin"
+            }
+        },
+        {
+            "name": {
+                "ja": "タスクによる使用時間チャージ",
+                "en": "Time-Based Charges by Task"
+            }
+        }
+    ],
+    "from": "EXR"
+}

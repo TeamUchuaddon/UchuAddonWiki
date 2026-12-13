@@ -1,0 +1,41 @@
+{
+    "id": "operator",
+    "icon": "Operator.png",
+    "illust": "Operator.png",
+    "name": {
+        "ja": "オペレーター",
+        "en": "Operator"
+    },
+    "team": "クルーメイト",
+    "color": "107, 242, 154",
+    "intro": {
+        "ja": "逆行する砂時計",
+        "en": "The Hourglass Running Backward"
+    },
+    "description": {
+        "ja": "会議時間を増やすクルーメイトです。",
+        "en": "I'm a Crewmate who helps extend meeting times."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "オペレート使用可能数",
+                "en": "Number of Available Operations"
+            }
+        },
+        {
+            "name": {
+                "ja": "増加会議時間",
+                "en": "Increase in Meeting Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "オペレート時スキップ不可",
+                "en": "Cannot be skipped during operation"
+            }
+        }
+    ],
+    "from": "Original"
+}

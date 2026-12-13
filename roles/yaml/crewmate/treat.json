@@ -1,0 +1,166 @@
+{
+    "id": "treat",
+    "icon": "Treat.png",
+    "illust": "Treat.png",
+    "name": {
+        "ja": "トリート",
+        "en": "Treat"
+    },
+    "team": "クルーメイト",
+    "color": "207, 135, 12",
+    "intro": {
+        "ja": "トリック・オア・トリート！",
+        "en": "Trick or treat!"
+    },
+    "description": {
+        "ja": "お菓子を配るクルーメイトです。",
+        "en": "I'm a crew member who hands out snacks."
+    },
+    "abilities_title": {
+        "ja": "ハッピーハロウィン！",
+        "en": "Happy Halloween!"
+    },
+    "abilities": [
+        {
+            "button": "TreatSweetButton.png",
+            "name": {
+                "ja": "渡す",
+                "en": "Hand over"
+            },
+            "description": {
+                "ja": "お菓子を配ります。配られたお菓子によって特殊な効果が表れます。\n<b>赤いゼリービーンズ</b>: 移動速度が上昇します。\n<b>クッキー</b>: 透明化します。\n<b>キャンディー</b>: 効果中キルを防ぎます。\n<b>ゼリー</b>: 体が大きくなり、視野が広がります。",
+                "en": "We'll be handing out candy. The candy you receive will grant special effects. \n<b>Red Jelly Beans</b>: Increases movement speed. \n<b>Cookies</b>: Makes you invisible. \n<b>Candy</b>: Prevents you from being killed while the effect is active. \n<b>Jelly</b>: Makes your body larger and expands your field of view."
+            }
+        },
+        {
+            "button": "TreatMixButton.png",
+            "name": {
+                "ja": "ミックス",
+                "en": "Mix"
+            },
+            "description": {
+                "ja": "お菓子を2つ使って、<b>特別な強化されたお菓子</b>を新しく作ります。\n強化されたお菓子は、お菓子の効果が強化されています。",
+                "en": "Use two candies to create a new <b>special enhanced candy</b>.\nEnhanced candies have stronger effects than regular candies."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "設定された秒数ごとにランダムなお菓子を入手します。",
+        "en": "You'll receive a random treat every set number of seconds."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "渡すクールダウン",
+                "en": "Passing CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "お菓子が貰える秒数",
+                "en": "Number of seconds until you get a treat"
+            },
+            "description": {
+                "ja": "設定した秒数が経過するごとにお菓子がランダムでもらえます。",
+                "en": "You'll receive a random treat every time the set number of seconds passes."
+            }
+        },
+        {
+            "name": {
+                "ja": "タスクによるお菓子の獲得",
+                "en": "Earning Sweets Through Tasks"
+            },
+            "description": {
+                "ja": "オンにするとタスク完了時にお菓子が貰えます。",
+                "en": "If you turn this on, you'll receive a treat when you complete a task."
+            }
+        },
+        {
+            "name": {
+                "ja": "お菓子の保有可能数",
+                "en": "Number of Sweets That Can Be Stored"
+            }
+        },
+        {
+            "name": {
+                "ja": "ミックスクールダウン",
+                "en": "Mix CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "お菓子の効果の設定",
+                "en": "Setting the Effects of Sweets"
+            }
+        },
+        {
+            "name": {
+                "ja": "ゼリービーンズの効果時間",
+                "en": "Jelly Beans' effect duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "ゼリービーンズの移動速度倍率",
+                "en": "Jelly Beans' Movement Speed Multiplier"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化ゼリービーンズの追加倍率",
+                "en": "Additional Multipliers for Power-Up Jelly Beans"
+            },
+            "description": {
+                "ja": "ゼリービーンズの倍率に追加されます。",
+                "en": "It will be added to the Jelly Beans multiplier."
+            }
+        },
+        {
+            "name": {
+                "ja": "キャンディーの無敵化秒数",
+                "en": "Candy's Invincibility Duration (in seconds)"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化キャンディーの追加秒数",
+                "en": "Extra Seconds from Power-Up Candies"
+            }
+        },
+        {
+            "name": {
+                "ja": "クッキーの透明化秒数",
+                "en": "Cookie Expiration Time (in Seconds)"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化クッキーの追加秒数",
+                "en": "Additional Seconds from Power-Up Cookies"
+            }
+        },
+        {
+            "name": {
+                "ja": "ゼリーの効果時間",
+                "en": "Jelly's effect duration"
+            }
+        },
+        {
+            "name": {
+                "ja": "ゼリーの拡大倍率",
+                "en": "Magnification of the jelly"
+            }
+        },
+        {
+            "name": {
+                "ja": "強化ゼリーの追加倍率",
+                "en": "Additional Multiplier for Power-Up Jellies"
+            },
+            "description": {
+                "ja": "ゼリーの拡大倍率に追加されます。",
+                "en": "It will be added to the magnification level of the jelly."
+            }
+        }
+    ],
+    "from": "Original"
+}

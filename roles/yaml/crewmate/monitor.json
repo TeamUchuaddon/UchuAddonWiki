@@ -1,0 +1,73 @@
+{
+    "id": "monitor",
+    "icon": "Monitor.png",
+    "illust": "Monitor.png",
+    "name": {
+        "ja": "モニター",
+        "en": "Monitor"
+    },
+    "team": "クルーメイト",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "万象を瞰る電子妖精",
+        "en": "The Electronic Fairy Who Surveys All Things"
+    },
+    "description": {
+        "ja": "プロキシと連携するマッドメイトです。",
+        "en": "This is MadMate, which integrates with a proxy."
+    },
+    "abilities_title": {
+        "ja": "CODE FAIRY",
+        "en": "CODE FAIRY"
+    },
+    "abilities": [
+        {
+            "button": "MonitorRequestButton.png",
+            "name": {
+                "ja": "申請",
+                "en": "Application"
+            },
+            "description": {
+                "ja": "プロキシと役職を即座にチェンジします",
+                "en": "I'll switch proxies and roles immediately."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "モニターはプロキシをサポートするマッドメイトです。",
+        "en": "The monitor is a MadMate that supports proxies."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "停電を修理可能",
+                "en": "Power Outage Can Be Repaired"
+            }
+        },
+        {
+            "name": {
+                "ja": "通信障害を修理可能",
+                "en": "Communication Outages Can Be Repaired"
+            }
+        },
+        {
+            "name": {
+                "ja": "インポスター視界",
+                "en": "Impostor's Perspective"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベントの使用",
+                "en": "Using the Vent"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベント間の移動",
+                "en": "Moving Between Vents"
+            }
+        }
+    ],
+    "from": "Original"
+}

@@ -52,7 +52,8 @@ const FROM_SOURCES = [
     { code: 'TOHK', name: 'TownOfHost-K' },
     { code: 'TOHY', name: 'TownOfHost-Y' },
     { code: 'TOU', name: 'TownOfUs' },
-    { code: 'TOUMR', name: 'TownOfUs -MIRA-' }
+    { code: 'TOUMR', name: 'TownOfUs -MIRA-' },
+    { code: 'AU', name: 'AmongUs' }
 ];
 
 // 陣営フォールバックアイコン（役職にiconが未設定の場合）

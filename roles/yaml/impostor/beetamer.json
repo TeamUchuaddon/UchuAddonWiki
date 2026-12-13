@@ -1,0 +1,139 @@
+{
+    "id": "beetamer",
+    "icon": "Beetamer.png",
+    "illust": "Beetamer.png",
+    "name": {
+        "ja": "ビーテイマー",
+        "en": ""
+    },
+    "team": "インポスター",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "逢魔ヶ時の襲撃者",
+        "en": "Assailant of the Witching Hour"
+    },
+    "description": {
+        "ja": "蜂を従えるインポスターです。",
+        "en": "This is an imposter who commands bees."
+    },
+    "abilities_title": {
+        "ja": "バチアタック",
+        "en": "Bee Attack"
+    },
+    "abilities": [
+        {
+            "button": "BeetamerSprayButton.png",
+            "name": {
+                "ja": "噴霧",
+                "en": "Spray"
+            },
+            "description": {
+                "ja": "蜂を刺激する香水をプレイヤーに噴霧します。",
+                "en": "Spray the player with perfume that attracts bees."
+            }
+        },
+        {
+            "button": "BeetamerRaidButton.png",
+            "name": {
+                "ja": "襲撃",
+                "en": "Raid"
+            },
+            "description": {
+                "ja": "近くの巣箱から蜂を召喚し、噴霧したプレイヤーに襲撃します。\n蜂は対象めがけて飛んでいき、<b>誰かを</b>キルしたら消滅します。",
+                "en": "They summon bees from a nearby hive, which then attack the player who was sprayed. \nThe bees fly toward their target and disappear once they <b>kill someone </b>."
+            }
+        },
+        {
+            "button": "BeetamerHoneycombButton.png",
+            "name": {
+                "ja": "蜂の巣",
+                "en": "Beehive"
+            },
+            "description": {
+                "ja": "マップ中に蜂の巣が出現します。\n蜂の巣にインタラクトすることで、蜂の巣の状態を確認できます。\n自身が噴霧されてる場合、蜂の巣は<b>スタンバイ状態</b>になり、蜂の見た目が変わります。",
+                "en": "Beehives will appear on the map. \nYou can check the status of a beehive by interacting with it. \nIf you are under the effect of the spray, the beehive will enter a <b>standby state</b>, and the appearance of the bees will change."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "襲撃クールダウン",
+                "en": "Raid CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "キルと襲撃クールダウンの同期",
+                "en": "Synchronization of Kill and Raid CoolDowns"
+            }
+        },
+        {
+            "name": {
+                "ja": "噴霧クールダウン",
+                "en": "Spray CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "噴霧が会議を跨ぐ",
+                "en": "The spray extends beyond the meeting"
+            },
+            "description": {
+                "ja": "オンの場合、会議が始まっても噴霧が消えません。",
+                "en": "When set to \"On,\" the mist does not turn off even after the meeting begins."
+            }
+        },
+        {
+            "name": {
+                "ja": "蜂に関する設定:",
+                "en": "Settings related to bees:"
+            }
+        },
+        {
+            "name": {
+                "ja": "蜂の巣の最大出現数",
+                "en": "Maximum Number of Beehives"
+            }
+        },
+        {
+            "name": {
+                "ja": "蜂の襲撃速度",
+                "en": "Speed of a Bee Attack"
+            }
+        },
+        {
+            "name": {
+                "ja": "襲撃中会議ボタンをブロック",
+                "en": "Block the \"Meeting\" button during an attack"
+            },
+            "description": {
+                "ja": "襲撃されてるプレイヤーが緊急会議ボタンを押せなくなります。\n通報は設定に関わらず可能です。",
+                "en": "Players under attack will be unable to press the emergency meeting button. \nReporting is still possible regardless of settings."
+            }
+        },
+        {
+            "name": {
+                "ja": "激昂モード",
+                "en": "Rage Mode"
+            },
+            "description": {
+                "ja": "オンの場合、一定時間逃げ回ると蜂が激昂し\nスピードアップするようになります。",
+                "en": "When this option is turned on, if you keep running away for a certain amount of time, the bees will become enraged\nand start moving faster."
+            }
+        },
+        {
+            "name": {
+                "ja": "激昂までの時間",
+                "en": "Time Until Rage"
+            }
+        },
+        {
+            "name": {
+                "ja": "激昂時の加速倍率",
+                "en": "Acceleration Multiplier When Enraged"
+            }
+        }
+    ],
+    "from": "Original"
+}

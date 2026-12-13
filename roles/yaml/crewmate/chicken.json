@@ -1,0 +1,87 @@
+{
+    "id": "chickenu",
+    "icon": "ChickenU.png",
+    "illust": "ChickenU.png",
+    "name": {
+        "ja": "チキン",
+        "en": "Chicken"
+    },
+    "team": "クルーメイト",
+    "color": "255, 238, 0",
+    "intro": {
+        "ja": "あなたは臆病者",
+        "en": "You're a coward."
+    },
+    "description": {
+        "ja": "とても臆病で貧弱なクルーメイトです。",
+        "en": "He's a very timid and frail crewmate."
+    },
+    "abilities_title": {
+        "ja": "貧弱",
+        "en": "mangelhaft"
+    },
+    "abilities": [],
+    "ability_summary": {
+        "ja": "とても貧弱ですぐ死んでしまいますが<b>最後まで生存するとクルーメイトが乗っ取り勝利します。</b>\n乗っ取り勝利するには%TASK%%以上のタスクを完了させないといけません。",
+        "en": "It's very weak and dies quickly, but <b>if it survives until the end, your crewmate will win by taking over. </b>\nTo win by taking over, you must complete %TASK%% or more tasks."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "必要タスク数",
+                "en": "Number of Required Tasks"
+            },
+            "description": {
+                "ja": "乗っ取り勝利に必要なタスク数を設定します。",
+                "en": "Set the number of tasks required to win a takeover."
+            }
+        },
+        {
+            "name": {
+                "ja": "死因の設定",
+                "en": "Determining the Cause of Death"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベント確率",
+                "en": "Probability of a vent"
+            }
+        },
+        {
+            "name": {
+                "ja": "はしご確率",
+                "en": "Ladder Probability"
+            }
+        },
+        {
+            "name": {
+                "ja": "ジップライン確率",
+                "en": "Zip Line Probability"
+            }
+        },
+        {
+            "name": {
+                "ja": "昇降機確率",
+                "en": "Elevator Probability"
+            }
+        },
+        {
+            "name": {
+                "ja": "ドア確率",
+                "en": "Door Probability"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡する停電経過時間",
+                "en": "Time Elapsed Since the Power Outage Began Until Death"
+            },
+            "description": {
+                "ja": "停電が何秒継続したら死亡するかを設定します。",
+                "en": "Set the number of seconds a power outage must last before it results in death."
+            }
+        }
+    ],
+    "from": "SNR"
+}
