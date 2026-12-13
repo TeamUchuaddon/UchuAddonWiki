@@ -1,0 +1,111 @@
+{
+    "id": "tunau",
+    "icon": "TunaU.png",
+    "illust": "TunaU.png",
+    "name": {
+        "ja": "マグロ",
+        "en": "Tuna"
+    },
+    "team": "ニュートラル",
+    "color": "",
+    "intro": {
+        "ja": "走れ！！",
+        "en": "Keep running!!"
+    },
+    "description": {
+        "ja": "常に動かないと死んでしまう第三陣営です。",
+        "en": "A Neutral that dies if they stop moving."
+    },
+    "abilities_title": {
+        "ja": "回遊",
+        "en": "Migration"
+    },
+    "abilities": [
+        {
+            "button": "TunaUGaugeButton.png",
+            "name": {
+                "ja": "gauge",
+                "en": "gauge"
+            },
+            "description": {
+                "ja": "<b>マグロゲージ</b>\n近くに他のプレイヤーがいることで、ゲージが溜まります。\n自身が止まっている際中は、ゲージの上昇倍率が上がります。\nゲージをMAXになると勝利します。",
+                "en": "<b>Tuna Gauge</b>\nThe gauge fills when other players are nearby.\nThe fill rate is boosted while you are standing still.\nWin when the gauge reaches MAX."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "マグロは自殺タイマーが0になると死亡してしまいます。\n自殺タイマーは、自身が停止しているときに進行します。",
+        "en": "Tuna dies when the suicide timer reaches 0.\nThe suicide timer progresses while you are standing still."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "モード設定",
+                "en": "Mode Setting"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "常時",
+                        "en": "Continuous"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "累計",
+                        "en": "Cumulative"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "停止可能時間",
+                "en": "Allowed Stop Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "停止可能累計時間",
+                "en": "Total Allowed Stop Time"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議時に自殺タイマーをリセット",
+                "en": "Reset Suicide Timer on Meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議後の自殺タイマー停止時間",
+                "en": "Suicide Timer Stop Time After Meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "ベント使用",
+                "en": "Can Use Vents"
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利に必要なゲージ量",
+                "en": "Gauge Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "停止中のゲージ上昇倍率",
+                "en": "Gauge Fill Rate Multiplier While Stopped"
+            }
+        },
+        {
+            "name": {
+                "ja": "タスク中に自殺タイマーを作動",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}
