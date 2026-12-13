@@ -1,0 +1,49 @@
+{
+    "id": "enchanter",
+    "icon": "Enchanter.png",
+    "illust": "Enchanter.png",
+    "name": {
+        "ja": "エンチャンター",
+        "en": "Enchanter"
+    },
+    "team": "ニュートラル",
+    "color": "66, 245, 114",
+    "intro": {
+        "ja": "最強のガジェットを求めて",
+        "en": "In Search of the Ultimate Gadget"
+    },
+    "description": {
+        "ja": "選んだ相手に対してモディファイアを渡すことができる第三陣営です。",
+        "en": "A Neutral role that can give a modifier to a chosen player."
+    },
+    "abilities_title": {
+        "ja": "ドレスコード - リライト",
+        "en": "Dress Code - Rewrite"
+    },
+    "abilities": [],
+    "ability_summary": {
+        "ja": "設定された回数分エンチャントをすると、追加勝利することができます。",
+        "en": "If you enchant the set number of times, you can win additionally."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "勝利に必要なエンチャント回数",
+                "en": "Enchantments Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "エンチャントクールダウン",
+                "en": "Enchant Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "エンチャントフィルター",
+                "en": "Enchant Filter"
+            }
+        }
+    ],
+    "from": "Original"
+}

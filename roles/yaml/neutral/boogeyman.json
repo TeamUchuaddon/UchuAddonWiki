@@ -1,0 +1,112 @@
+{
+    "id": "boogeyman",
+    "icon": "Boogeyman.png",
+    "illust": "Boogeyman.png",
+    "name": {
+        "ja": "ブギーマン",
+        "en": "Boogeyman"
+    },
+    "team": "ニュートラル",
+    "color": "80, 97, 82",
+    "intro": {
+        "ja": "レイクミドロの悪夢",
+        "en": "The Nightmare of Lake Midoro"
+    },
+    "description": {
+        "ja": "幽霊になっていたずらする第三陣営です。",
+        "en": "A Neutral role that becomes a ghost and plays pranks."
+    },
+    "abilities_title": {
+        "ja": "いたずら好きなまぼろし",
+        "en": "The Mischievous Phantasm"
+    },
+    "abilities": [
+        {
+            "button": "BoogeymanPseudocideButton.png",
+            "name": {
+                "ja": "偽装死",
+                "en": "Pseudocide"
+            },
+            "description": {
+                "ja": "幽霊になって移動できます。\n会議が始まっても復活しますが、自身の死体がレポートされると本当に死亡してしまいます。",
+                "en": "Become a ghost and move around.\nYou revive when a meeting begins, but if your body is reported, you actually die."
+            }
+        },
+        {
+            "button": "BoogeymanMischiefButton.png",
+            "name": {
+                "ja": "いたずら",
+                "en": "Prank"
+            },
+            "description": {
+                "ja": "プレイヤーにランダムないたずらをします。いたずらをするには少しの時間を要します。\nプレイヤーから離れてしまうといたずらアクションは中断されます。",
+                "en": "Play a random prank on a player. Pulling off a prank takes a little time.\nIf you move away from the player, the prank is interrupted."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "勝利に必要ないたずら数",
+                "en": "Pranks Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "ターンごとのいたずら可能数",
+                "en": "Pranks per Turn"
+            }
+        },
+        {
+            "name": {
+                "ja": "いたずらの設定",
+                "en": "Prank Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "いたずらクールダウン",
+                "en": "Prank Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "いたずら所要時間",
+                "en": "Time Required for a Prank"
+            }
+        },
+        {
+            "name": {
+                "ja": "いたずら持続時間",
+                "en": "Prank Duration"
+            },
+            "description": {
+                "ja": "いたずらの効果が何秒続くか設定できます。",
+                "en": "Sets how many seconds the effect of a prank lasts."
+            }
+        },
+        {
+            "name": {
+                "ja": "偽装死の設定",
+                "en": "Pseudocide Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "偽装死クールダウン",
+                "en": "Pseudocide Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "バイタル上での偽装死の隠蔽",
+                "en": "Conceal Pseudocide on Vitals"
+            },
+            "description": {
+                "ja": "オンに設定すると、偽装死中、バイタルでは\nブギーマンが生存しているように見えます。",
+                "en": "When on, the Boogeyman appears alive\non Vitals during pseudocide."
+            }
+        }
+    ],
+    "from": "Original"
+}

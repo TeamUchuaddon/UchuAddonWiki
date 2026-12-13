@@ -1,0 +1,21 @@
+{
+    "id": "tunamodiu",
+    "icon": "Tuna.png",
+    "illust": "Tuna.png",
+    "name": {
+        "ja": "マグロ",
+        "en": "Tuna"
+    },
+    "team": "モディファイア",
+    "color": "171, 245, 255",
+    "intro": {
+        "ja": "走れ！！",
+        "en": "Run!!"
+    },
+    "description": {
+        "ja": "動き続けないと死んでしまいます。",
+        "en": "A modifier role that dies if it does not keep moving at all times."
+    },
+    "abilities": [],
+    "from": "SNR"
+}

@@ -1,0 +1,161 @@
+{
+    "id": "obolus",
+    "icon": "Obolus.png",
+    "illust": "Obolus.png",
+    "name": {
+        "ja": "オボルス",
+        "en": "Obolus"
+    },
+    "team": "ニュートラル",
+    "color": "189, 135, 26",
+    "intro": {
+        "ja": "最後の一撃",
+        "en": "The Final Blow"
+    },
+    "description": {
+        "ja": "インポスターをキルすると勝利します。\nただし、キルは1ターンに1度しか行えません",
+        "en": "You win by killing an Impostor.\nHowever, you can only kill once per turn."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "キルクールダウン",
+                "en": "Kill Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "キル封印ターン数",
+                "en": "Kill Seal Turns"
+            },
+            "description": {
+                "ja": "<b>設定ターン</b>が経過するまで、キルボタンをロックします",
+                "en": "Locks the kill button until the <b>set number of turns</b> have passed."
+            }
+        },
+        {
+            "name": {
+                "ja": "隠れているプレイヤーをキル可能",
+                "en": "Can Kill Hiding Players"
+            }
+        },
+        {
+            "name": {
+                "ja": "インポスター視界",
+                "en": "Impostor Vision"
+            }
+        },
+        {
+            "name": {
+                "ja": "停電の影響を受けない",
+                "en": "Unaffected by Blackouts"
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスの存在をキラーに開示",
+                "en": "Disclose Obolus's Presence to Killers"
+            },
+            "description": {
+                "ja": "オボルスの存在がキル対象に知らされるようになります。",
+                "en": "The existence of the Obolus is announced to the players it can kill."
+            }
+        },
+        {
+            "name": {
+                "ja": "いつ開示するか",
+                "en": "When to Disclose"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "初手会議",
+                        "en": "First Meeting"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "キル解放時",
+                        "en": "When Kill Is Unlocked"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "オボルスの死亡を開示",
+                "en": "Disclose Obolus's Death"
+            },
+            "description": {
+                "ja": "オボルスの死亡がキル対象に知らされるようになります。",
+                "en": "The death of the Obolus is announced to the players it can kill."
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利拡張設定",
+                "en": "Win Extension Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "ジャッカルへのキルでも勝利可能",
+                "en": "Can Also Win by Killing a Jackal"
+            }
+        },
+        {
+            "name": {
+                "ja": "タイラントへのキルでも勝利可能",
+                "en": "Can Also Win by Killing a Tyrant"
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスへのキルでも勝利可能",
+                "en": "Can Also Win by Killing an Obolus"
+            }
+        },
+        {
+            "name": {
+                "ja": "ローグへのキルでも勝利可能",
+                "en": "Can Also Win by Killing a Rogue"
+            }
+        },
+        {
+            "name": {
+                "ja": "追加勝利",
+                "en": "Additional Win"
+            },
+            "description": {
+                "ja": "勝利条件を満たすと追加勝利するようになります。",
+                "en": "You win additionally when the win condition is met."
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスに気をつけろ。",
+                "en": "Beware of the Obolus."
+            }
+        },
+        {
+            "name": {
+                "ja": "何物かが影からあなたを狙っているようだ。",
+                "en": "Something seems to be targeting you from the shadows."
+            }
+        },
+        {
+            "name": {
+                "ja": "気配が消えた。",
+                "en": "The presence has vanished."
+            }
+        },
+        {
+            "name": {
+                "ja": "オボルスが一人いなくなったようだ。",
+                "en": "It seems one Obolus has disappeared."
+            }
+        }
+    ],
+    "from": "Original"
+}

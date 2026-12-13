@@ -1,0 +1,170 @@
+{
+    "id": "epidemic",
+    "icon": "Epidemic.png",
+    "illust": "Epidemic.png",
+    "name": {
+        "ja": "エピデミック",
+        "en": "Epidemic"
+    },
+    "team": "ニュートラル",
+    "color": "68, 255, 0",
+    "intro": {
+        "ja": "悪意は伝染する",
+        "en": "Malice Is Contagious"
+    },
+    "description": {
+        "ja": "未知のウイルスを感染させる第三陣営です。",
+        "en": "A Neutral role that spreads an unknown virus."
+    },
+    "abilities_title": {
+        "ja": "見えない恐怖",
+        "en": "The Invisible Terror"
+    },
+    "abilities": [
+        {
+            "button": "EpidemicInfectionButton.png",
+            "name": {
+                "ja": "感染",
+                "en": "Infect"
+            },
+            "description": {
+                "ja": "プレイヤーを感染させます。初期状態では1回しか使えません、",
+                "en": "Infect a player. Initially, it can only be used once."
+            }
+        },
+        {
+            "button": "EpidemicBreakButton.png",
+            "name": {
+                "ja": "破壊",
+                "en": "Break"
+            },
+            "description": {
+                "ja": "対象の除染箱を一時的に使用不可な状態にさせます。",
+                "en": "Temporarily disable the targeted decontamination box."
+            }
+        },
+        {
+            "button": "EpidemicBoxButton.png",
+            "name": {
+                "ja": "除染箱",
+                "en": "Decontamination Box"
+            },
+            "description": {
+                "ja": "除染箱を使用すると使用したプレイヤーの感染率が減少します。\n感染率が100%の場合は減少しません。\n除染箱は%NUMBOX%つ生成されます。",
+                "en": "Using a decontamination box lowers the infection rate of the player who used it.\nThe rate does not decrease if it is 100%.\n%NUMBOX% decontamination box(es) will be generated."
+            }
+        },
+        {
+            "button": "EpidemicBoxBreakButton.png",
+            "name": {
+                "ja": "壊された除染箱",
+                "en": "Broken Decontamination Box"
+            },
+            "description": {
+                "ja": "破壊能力によって壊された除染箱です。\nこの状態の除染箱はタスクを行うことが出来ず\n%PHASE%ターン後に再補給されます。",
+                "en": "A decontamination box that was broken by the Break ability.\nTasks cannot be done at a box in this state,\nand it will be resupplied after %PHASE% turn(s)."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "感染クールダウン",
+                "en": "Infection Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "感染所要時間",
+                "en": "Time Required to Infect"
+            }
+        },
+        {
+            "name": {
+                "ja": "感染完了までの時間",
+                "en": "Time Until Infection Completes"
+            }
+        },
+        {
+            "name": {
+                "ja": "ウイルス伝染範囲",
+                "en": "Virus Transmission Range"
+            }
+        },
+        {
+            "name": {
+                "ja": "破壊設定",
+                "en": "Break Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "破壊クールダウン",
+                "en": "Break Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "破壊所要時間",
+                "en": "Time Required to Break"
+            }
+        },
+        {
+            "name": {
+                "ja": "破壊使用可能数",
+                "en": "Number of Break Uses"
+            }
+        },
+        {
+            "name": {
+                "ja": "除染箱再補給までのターン",
+                "en": "Turns Until Decontamination Box Is Resupplied"
+            },
+            "description": {
+                "ja": "除染箱が何ターンの間壊れるか設定します。",
+                "en": "Sets how many turns a decontamination box stays broken."
+            }
+        },
+        {
+            "name": {
+                "ja": "除染箱の設定",
+                "en": "Decontamination Box Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "除染箱出現数",
+                "en": "Number of Decontamination Boxes"
+            }
+        },
+        {
+            "name": {
+                "ja": "1プレイヤーごとの除染箱使用可能数",
+                "en": "Decontamination Box Uses per Player"
+            }
+        },
+        {
+            "name": {
+                "ja": "除染所要時間",
+                "en": "Time Required to Decontaminate"
+            }
+        },
+        {
+            "name": {
+                "ja": "減少する感染率",
+                "en": "Infection Rate Reduction"
+            }
+        },
+        {
+            "name": {
+                "ja": "除染ペナルティ倍率",
+                "en": "Decontamination Penalty Multiplier"
+            },
+            "description": {
+                "ja": "設定した値分、徐々に効果が薄くなっていきます。",
+                "en": "The effect gradually weakens by the set value."
+            }
+        }
+    ],
+    "from": "Original"
+}

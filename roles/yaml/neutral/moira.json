@@ -1,0 +1,122 @@
+{
+    "id": "moira",
+    "icon": "Moira.png",
+    "illust": "Moira.png",
+    "name": {
+        "ja": "モイラ",
+        "en": "Moira"
+    },
+    "team": "ニュートラル",
+    "color": "194, 125, 207",
+    "intro": {
+        "ja": "万象の織り手",
+        "en": "Weaver of All Things"
+    },
+    "description": {
+        "ja": "モイラはプレイヤーの役職を交換することができます。交換は全員視点で通知されます。\nまた、全員の役職を把握することができます。",
+        "en": "The Moira can swap players' roles. Every swap is announced to all players.\nYou can also see everyone's roles."
+    },
+    "abilities_title": {
+        "ja": "運命操作",
+        "en": "Fate Manipulation"
+    },
+    "abilities": [
+        {
+            "button": "MoiraRevelationButton.png",
+            "name": {
+                "ja": "啓示",
+                "en": "Revelation"
+            },
+            "description": {
+                "ja": "ターゲットを交換対象に追加します。",
+                "en": "Add the target as a swap candidate."
+            }
+        },
+        {
+            "button": "MoiraExchangeButton.png",
+            "name": {
+                "ja": "操作",
+                "en": "Manipulate"
+            },
+            "description": {
+                "ja": "選択した二人の役職を入れ替えます。",
+                "en": "Swap the roles of the two selected players."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "設定回数役職を交換後、%WIN%勝利します。",
+        "en": "After swapping roles the set number of times, you win %WIN%."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "交換に啓示が必要",
+                "en": "Revelation Required to Swap"
+            }
+        },
+        {
+            "name": {
+                "ja": "啓示クールダウン",
+                "en": "Revelation Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利に必要な交換回数",
+                "en": "Swaps Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利条件",
+                "en": "Win Condition"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "単独勝利",
+                        "en": "Solo Win"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "共存勝利",
+                        "en": "Coexisting Win"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "勝利に生存が必要",
+                "en": "Must Be Alive to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "投票先を視認可能",
+                "en": "Can See Who Players Voted For"
+            }
+        },
+        {
+            "name": {
+                "ja": "他人の役職を視認可能",
+                "en": "Can See Others' Roles"
+            }
+        },
+        {
+            "name": {
+                "ja": "緊急会議ボタンを使用可能",
+                "en": "Can Use Emergency Meeting Button"
+            }
+        },
+        {
+            "name": {
+                "ja": "投票数も交換する",
+                "en": "Also Swap Vote Counts"
+            }
+        }
+    ],
+    "from": "SNR"
+}

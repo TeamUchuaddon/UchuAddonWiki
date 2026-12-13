@@ -1,0 +1,77 @@
+{
+    "id": "loversbreaker",
+    "icon": "LoversBreaker.png",
+    "illust": "LoversBreaker.png",
+    "name": {
+        "ja": "爆ぜ師",
+        "en": "Lovers Breaker"
+    },
+    "team": "ニュートラル",
+    "color": "235, 0, 192",
+    "intro": {
+        "ja": "リア充は爆破せよ",
+        "en": "Blow Up the Lovebirds"
+    },
+    "description": {
+        "ja": "ラバーズを爆破する第三陣営です。",
+        "en": "A Neutral role that blows up the Lovers."
+    },
+    "abilities_title": {
+        "ja": "恋の断罪",
+        "en": "Condemnation of Love"
+    },
+    "abilities": [
+        {
+            "button": "LoversBreakerExpButton.png",
+            "name": {
+                "ja": "爆破",
+                "en": "Detonate"
+            },
+            "description": {
+                "ja": "ラバーズを爆破します。",
+                "en": "Blow up the Lovers."
+            }
+        }
+    ],
+    "ability_summary": {
+        "ja": "ラバーズを爆破します。爆破エフェクトが発生し、自身にのみSEが再生されます。",
+        "en": "Blow up the Lovers. An explosion effect appears, and the sound effect plays only for you."
+    },
+    "options": [
+        {
+            "name": {
+                "ja": "爆破クールダウン",
+                "en": "Detonation Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "勝利に必要な爆破回数",
+                "en": "Detonations Required to Win"
+            }
+        },
+        {
+            "name": {
+                "ja": "自爆までの失敗回数",
+                "en": "Failures Before Self-Destruction"
+            }
+        },
+        {
+            "name": {
+                "ja": "乗っ取り勝利",
+                "en": "Takeover Win"
+            },
+            "description": {
+                "ja": "オフにした場合、勝利条件を満たした時点で勝利します。",
+                "en": "When off, you win as soon as the win condition is met."
+            }
+        },
+        {
+            "name": {
+                "ja": "ラバーズになった瞬間死亡する",
+                "en": "Die Upon Becoming a Lover"
+            }
+        }
+    ],
+    "from": "SNR"
+}
