@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "BomberIgniteButton.png",
+            "button": "BomberIgniteBuotton.png",
             "name": {
                 "ja": "着火",
                 "en": "Ignition"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "BomberPassButton.png",
+            "button": "Bomber_Button.png",
             "name": {
                 "ja": "渡す",
                 "en": "Hand over"
@@ -44,7 +44,7 @@
             }
         },
         {
-            "button": "BomberSelfButton.png",
+            "button": "BomberSelfFireBuotton.png",
             "name": {
                 "ja": "自爆",
                 "en": "Self-destruction"
