@@ -67,12 +67,24 @@
             "alice.json",
             "amnesia.json",
             "anchor.json",
-            "bettor.json"
+            "bettor.json",
+            "boogeyman.json",
+            "citrusu.json",
+            "enchanter.json",
+            "epidemic.json",
+            "loversbreaker.json",
+            "moira.json",
+            "obolus.json",
+            "rogue.json",
+            "seed.json",
+            "tunau.json"
         ],
         "modifier": [
             "alert.json",
             "autopsy.json",
-            "chickenmodifier.json"
+            "chickenmodifier.json",
+            "citrusstateu.json",
+            "tunamodiu.json"
         ],
         "ghost": [
             "baphomet.json"
