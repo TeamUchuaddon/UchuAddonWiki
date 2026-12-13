@@ -4,12 +4,51 @@
     "roles": {
         "crewmate": [
             "acemate.json",
-            "admiral.json"
+            "admiral.json",
+            "alchemist.json",
+            "bakery.json",
+            "chicken.json",
+            "dj.json",
+            "engineer.json",
+            "glitch.json",
+            "guardian.json",
+            "lighter.json",
+            "marshall.json",
+            "monitor.json",
+            "nicedecorator.json",
+            "nicegardener.json",
+            "nicehawk.json",
+            "niceobserver.json",
+            "nimrod.json",
+            "operator.json",
+            "polaris.json",
+            "prosecutor.json",
+            "shaman.json",
+            "slime.json",
+            "sonar.json",
+            "treat.json",
+            "trigger.json",
+            "visor.json",
+            "waraningyou.json"
         ],
-        "impostor": [],
-        "neutral": [],
-        "modifier": [],
-        "ghost": [],
+        "impostor": [
+            "beetamer.json",
+            "bomber.json"
+        ],
+        "neutral": [
+            "alice.json",
+            "amnesia.json",
+            "anchor.json",
+            "bettor.json"
+        ],
+        "modifier": [
+            "alert.json",
+            "autopsy.json",
+            "chickenmodifier.json"
+        ],
+        "ghost": [
+            "baphomet.json"
+        ],
         "perk": [],
         "secret": []
     }
