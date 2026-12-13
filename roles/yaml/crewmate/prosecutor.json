@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "ProsecutorProsecuteButton.png",
+            "button": "ProsecutorIcon.png",
             "name": {
                 "ja": "プロセキュート",
                 "en": "Prosecute"
