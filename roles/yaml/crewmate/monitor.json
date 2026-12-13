@@ -1,7 +1,7 @@
 {
     "id": "monitor",
     "icon": "Proxy&Monitor.png",
-    "illust": "Proxy&Monitor.png",
+    "illust": "Monitor.png",
     "name": {
         "ja": "モニター",
         "en": "Monitor"
@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "MonitorRequestButton.png",
+            "button": "ProxyRequestButton.png",
             "name": {
                 "ja": "申請",
                 "en": "Application"

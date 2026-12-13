@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "AlchemistAlchemyButton.png",
+            "button": "Alchemy.png",
             "name": {
                 "ja": "錬金",
                 "en": "Alchemy"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "AlchemistAlchemybulletButton.png",
+            "button": "AlchemyBullet.png",
             "name": {
                 "ja": "錬金弾",
                 "en": "Alchemical Bullet"
