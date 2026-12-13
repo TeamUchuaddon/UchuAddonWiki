@@ -23,27 +23,7 @@
             "trigger.json",
             "waraningyou.json"
         ],
-        "impostor": [
-            "commander.json",
-            "eclipse.json",
-            "evildecorator.json",
-            "evilhawk.json",
-            "evilobserver.json",
-            "harvester.json",
-            "kunoichi.json",
-            "magician.json",
-            "nekokabocha.json",
-            "nova.json",
-            "proxy.json",
-            "rocket.json",
-            "sentinel.json",
-            "spectrum.json",
-            "vampire.json",
-            "voyager.json",
-            "warlock.json",
-            "witch.json",
-            "xinobi.json"
-        ],
+        "impostor": [],
         "neutral": [
             "alice.json",
             "amnesia.json",
