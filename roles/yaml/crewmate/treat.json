@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "TreatSweetButton.png",
+            "button": "TreatButton.png",
             "name": {
                 "ja": "渡す",
                 "en": "Hand over"
