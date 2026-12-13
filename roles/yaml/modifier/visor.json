@@ -1,0 +1,21 @@
+{
+    "id": "visormodifieru",
+    "icon": "VisorModifierU.png",
+    "illust": "VisorModifierU.png",
+    "name": {
+        "ja": "",
+        "en": "Visor"
+    },
+    "team": "クルーメイト",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": "Ship Manager"
+    },
+    "description": {
+        "ja": "いつでもアドミン情報を確認できます。",
+        "en": "A Modifier that has a Portable Admin."
+    },
+    "abilities": [],
+    "from": "Original"
+}

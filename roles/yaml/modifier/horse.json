@@ -1,0 +1,21 @@
+{
+    "id": "horse",
+    "icon": "Horse.png",
+    "illust": "Horse.png",
+    "name": {
+        "ja": "ホース",
+        "en": ""
+    },
+    "team": "モディファイア",
+    "color": "",
+    "intro": {
+        "ja": "牧場の爽やかな風",
+        "en": ""
+    },
+    "description": {
+        "ja": "見た目がウマになります。",
+        "en": ""
+    },
+    "abilities": [],
+    "from": "Original"
+}
