@@ -56,7 +56,7 @@
             },
             "description": {
                 "ja": "設定数キルされると勝利します。",
-                "en": ""
+                "en": "You win when you get a set number of kills."
             }
         },
         {
@@ -136,7 +136,7 @@
                 "ja": "タスクの設定:",
                 "en": "Task Settings:"
             }
-        }
+        },
         {
             "name": {
                 "ja": "勝利にタスクが必要",
