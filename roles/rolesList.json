@@ -87,7 +87,10 @@
             "tunamodiu.json"
         ],
         "ghost": [
-            "baphomet.json"
+            "baphomet.json",
+            "buzzer.json",
+            "miracle.json",
+            "mist.json"
         ],
         "perk": [],
         "secret": []
