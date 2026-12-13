@@ -1,0 +1,77 @@
+{
+    "id": "miracle",
+    "icon": "Miracle.png",
+    "illust": "Miracle.png",
+    "name": {
+        "ja": "ミラクル",
+        "en": "Miracle"
+    },
+    "team": "ゴースト",
+    "color": "243, 255, 163",
+    "intro": {
+        "ja": "天文確率のキセキ",
+        "en": "The Miracle of Astronomical Probability"
+    },
+    "description": {
+        "ja": "生きているプレイヤーと自身の役職を交換します。",
+        "en": "Swap roles with a living player."
+    },
+    "abilities_title": {
+        "ja": "ミラクルスワップ",
+        "en": "Miracle Swap"
+    },
+    "abilities": [
+        {
+            "button": "MiracleSwapButton.png",
+            "name": {
+                "ja": "スワップ",
+                "en": "Swap"
+            },
+            "description": {
+                "ja": "対象のプレイヤーと、次の会議後\n役職を交換します。",
+                "en": "I will swap positions with the designated player after the next meeting."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "スワップクールダウン",
+                "en": "Swap CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "スワップ使用可能数",
+                "en": "Number of Swaps Available"
+            }
+        },
+        {
+            "name": {
+                "ja": "交換可能プレイヤー",
+                "en": "Substitutable Players"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "同陣営のみ",
+                        "en": "Only members of that camp"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "第三陣営以外",
+                        "en": "Other than the Third Camp"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "全プレイヤー",
+                        "en": "All Players"
+                    }
+                }
+            ]
+        }
+    ],
+    "from": "Original"
+}

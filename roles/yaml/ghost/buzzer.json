@@ -1,0 +1,45 @@
+{
+    "id": "buzzer",
+    "icon": "Buzzer.png",
+    "illust": "Buzzer.png",
+    "name": {
+        "ja": "ブザー",
+        "en": "Buzzer"
+    },
+    "team": "ゴースト",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "幽霊密告",
+        "en": ""
+    },
+    "description": {
+        "ja": "生きているインポスターに通知を送ります。",
+        "en": ""
+    },
+    "abilities_title": {
+        "ja": "警戒サイレン",
+        "en": ""
+    },
+    "abilities": [
+        {
+            "button": "BuzzerBuzzerButton.png",
+            "name": {
+                "ja": "ブザー",
+                "en": ""
+            },
+            "description": {
+                "ja": "インポスターのみに見える通知をその場に出します。",
+                "en": ""
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "ブザークールダウン",
+                "en": ""
+            }
+        }
+    ],
+    "from": "Original"
+}

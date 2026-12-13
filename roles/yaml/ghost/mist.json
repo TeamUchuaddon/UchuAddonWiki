@@ -1,0 +1,69 @@
+{
+    "id": "mist",
+    "icon": "Mist.png",
+    "illust": "Mist.png",
+    "name": {
+        "ja": "ミスト",
+        "en": "Mist"
+    },
+    "team": "ゴースト",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "影の帳",
+        "en": "The Veil of Shadows"
+    },
+    "description": {
+        "ja": "視界を狭める影を作り出せます。",
+        "en": "It can create shadows that narrow your field of vision."
+    },
+    "abilities_title": {
+        "ja": "夜霧",
+        "en": "Yogiri"
+    },
+    "abilities": [
+        {
+            "button": "MistMistButton.png",
+            "name": {
+                "ja": "夜霧",
+                "en": "Yogiri"
+            },
+            "description": {
+                "ja": "その場に視界を狭める影を生み出します。",
+                "en": "It creates a shadow that narrows the field of view in that area."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "夜霧クールダウン",
+                "en": "Yogiri CoolDown"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧持続時間",
+                "en": "Duration of Yogiri"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧使用可能数",
+                "en": "Number of Yogiri Units Available"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧サイズ",
+                "en": "Yogiri Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "夜霧の領域内での視界",
+                "en": "Visibility within the Yogiri Zone"
+            }
+        }
+    ],
+    "from": "Original"
+}
