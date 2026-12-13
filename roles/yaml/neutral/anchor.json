@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "AnchorPlaceButton.png",
+            "button": "AnchorButton.png",
             "name": {
                 "ja": "設置",
                 "en": "Place"
@@ -33,7 +33,7 @@
             }
         },
         {
-            "button": "AnchorFakenoticeButton.png",
+            "button": "AnchorFakeButton.png",
             "name": {
                 "ja": "幻聴",
                 "en": "Phantom Sound"
