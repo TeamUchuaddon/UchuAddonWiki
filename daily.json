@@ -1,5 +1,4 @@
 {
-  // UchuAddon デイリーログ - 新しい更新は配列の先頭に追加してください。title/description は {ja, en} オブジェクトで各言語を記述。
     "updates": [
         {
             "date": "2026-04-24",
