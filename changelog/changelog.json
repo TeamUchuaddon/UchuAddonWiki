@@ -2,7 +2,7 @@
     "_comment": "新しいバージョンは配列の先頭に追加。type: release/beta/hotfix/dev  使えるキー: language/rework/new/change/fix/android/remove/caution  各項目は文字列または {ja, en} オブジェクトで記述。不要なキーは省略可",
     "versions": [
         {
-            "version": "1.5.1c",
+            "version": "1.5.1a",
             "date": "2026-12-16",
             "type": "hotfix",
             "fix": [
