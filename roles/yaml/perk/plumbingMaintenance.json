@@ -1,0 +1,22 @@
+{
+    "id": "plumbingmaintenance",
+    "icon": "Front1.png",
+    "illust": "",
+    "name": {
+        "ja": "配管点検",
+        "en": "PlumbingMaintenance"
+    },
+    "team": "パーク",
+    "color": "107, 76, 15",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "ベント内に入ってるプレイヤーを追い出す。\n追い出しに成功すると全プレイヤーに見える通知が出る。",
+        "en": "Kick the player who is in the vent. \nIf the kick is successful, a notification will appear that is visible to all players."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

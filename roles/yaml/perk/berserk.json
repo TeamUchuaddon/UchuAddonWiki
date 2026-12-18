@@ -1,0 +1,22 @@
+{
+    "id": "berserk",
+    "icon": "",
+    "illust": "",
+    "name": {
+        "ja": "雄叫び",
+        "en": "Berserk"
+    },
+    "team": "パーク",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "バーサーカーの咆哮音を鳴らす。\nこのパークには15秒のクールダウンがあり、3回のみ使用できる。",
+        "en": "Emit the Berserker's Roar. \nThis perk has a 15-second cooldown and can only be used three times."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

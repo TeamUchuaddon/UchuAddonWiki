@@ -4,7 +4,7 @@
     "illust": "",
     "name": {
         "ja": "カメレオン",
-        "en": "chameleon"
+        "en": "Chameleon"
     },
     "team": "パーク",
     "color": "0, 198, 0",
@@ -14,7 +14,7 @@
     },
     "description": {
         "ja": "停止している間透明になる。\n透明化までには3秒間かかる。",
-        "en": ""
+        "en": "It becomes transparent while it is stopped. \nIt takes 3 seconds to become transparent."
     },
     "abilities": [],
     "options": [],

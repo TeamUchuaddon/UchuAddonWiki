@@ -1,0 +1,22 @@
+{
+    "id": "noiseBuzzer",
+    "icon": "Front6.png",
+    "illust": "",
+    "name": {
+        "ja": "防犯ブザー",
+        "en": "NoiseBuzzer"
+    },
+    "team": "パーク",
+    "color": "166, 19, 19",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "死亡時に、死亡地点を指すアラートを発生させる。",
+        "en": "Trigger an alert indicating the location of death upon death."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

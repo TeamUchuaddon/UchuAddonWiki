@@ -1,0 +1,22 @@
+{
+    "id": "masterkey",
+    "icon": "Front2.png",
+    "illust": "",
+    "name": {
+        "ja": "マスターキー",
+        "en": "MasterKey"
+    },
+    "team": "パーク",
+    "color": "36, 101, 145",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "ドアを即座に開錠する。\nこのパークには5秒のクールダウンがある。",
+        "en": "Unlocks the door immediately. \nThis ability has a 5-second cooldown."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

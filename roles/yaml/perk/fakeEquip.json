@@ -1,0 +1,22 @@
+{
+    "id": "fakeequip",
+    "icon": "Front10.png",
+    "illust": "",
+    "name": {
+        "ja": "ハリボテウェポン",
+        "en": "FakeEquip"
+    },
+    "team": "パーク",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "ライフル 斧 バブルガンのどれかを10秒間、他プレイヤーに強制装備させる。\n武器に対応する役職が出現する可能性がある場合、その武器が優先して選ばれる。\nこのパークには15秒のクールダウンがあり、3回のみ使用できる。",
+        "en": "For 10 seconds, forces another player to equip either a rifle, an axe, or a bubble gun. \nIf a role corresponding to the weapon is likely to appear, that weapon will be selected first. \nThis perk has a 15 second cooldown and can be used only 3 times."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

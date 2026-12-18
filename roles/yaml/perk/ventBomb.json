@@ -1,0 +1,22 @@
+{
+    "id": "ventbomb",
+    "icon": "Front9.png",
+    "illust": "",
+    "name": {
+        "ja": "ばくれつボム",
+        "en": "VentBomb"
+    },
+    "team": "パーク",
+    "color": "59, 73, 100",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "ベントにばくれつボムを仕掛ける。\n誰かが仕掛けたベントを使うと、使ったプレイヤーを吹き飛ばす。\nこのパークには10秒のクールダウンがあり、一度のみ使用できる。",
+        "en": "Place an Explosive Bomb in a vent. \nIf someone uses a vent that has been rigged with a bomb, the player who used it will be blown away. \nThis perk has a 10-second cooldown and can only be used once."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

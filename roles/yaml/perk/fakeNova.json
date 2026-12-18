@@ -1,0 +1,22 @@
+{
+    "id": "fakenova",
+    "icon": "Front5.png",
+    "illust": "",
+    "name": {
+        "ja": "偽砲",
+        "en": "FakeNova"
+    },
+    "team": "パーク",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "ノヴァの星砲音を鳴らす。\nこのパークには20秒のクールダウンがある。",
+        "en": "Nova's Star Cannon fires. \nThis perk has a 20-second cooldown."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

@@ -1,0 +1,22 @@
+{
+    "id": "brutesabotage",
+    "icon": "",
+    "illust": "",
+    "name": {
+        "ja": "剛腕サボタージュ",
+        "en": "BruteSabotage"
+    },
+    "team": "パーク",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "己の腕で扉を強引に閉める。\nこのパークには5秒のクールダウンがある。",
+        "en": "I force the door shut with my own strength. \nThis park has a 5-second cooldown."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

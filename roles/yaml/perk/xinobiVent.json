@@ -1,0 +1,22 @@
+{
+    "id": "storagebox",
+    "icon": "",
+    "illust": "",
+    "name": {
+        "ja": "通行止め",
+        "en": "StorageBox"
+    },
+    "team": "パーク",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "30秒間、当たり判定のある箱を設置する。\nこのパークには15秒のクールダウンがあり\n一度のみ使用できる。",
+        "en": "Places a box with collision detection for 30 seconds. \nThis perk has a 15-second cooldown \nand can be used only once."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}

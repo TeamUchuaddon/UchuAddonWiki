@@ -1,0 +1,22 @@
+{
+    "id": "fullopen",
+    "icon": "Front11.png",
+    "illust": "",
+    "name": {
+        "ja": "フルオープン",
+        "en": "FullOpen"
+    },
+    "team": "パーク",
+    "color": "123, 88, 17",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "トイレのドアを全開にする。\nこのパークには5秒のクールダウンがある。",
+        "en": "Open the bathroom door all the way. \nThis park has a 5-second cooldown."
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}
