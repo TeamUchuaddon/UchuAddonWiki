@@ -1,0 +1,21 @@
+{
+    "id": "deployed",
+    "icon": "Deployed.png",
+    "illust": "Deployed.png",
+    "name": {
+        "ja": "デプロイド",
+        "en": "Deployed"
+    },
+    "team": "モディファイア",
+    "color": "105, 183, 191",
+    "intro": {
+        "ja": "託されし希望",
+        "en": "Hope Left in Your Hands."
+    },
+    "description": {
+        "ja": "マーシャルから支給されたキルボタンです。一度のみプレイヤーをキルできます。",
+        "en": "This is the Kill Button issued by Marshall. It allows you to kill a player only once."
+    },
+    "abilities": [],
+    "from": "Original"
+}

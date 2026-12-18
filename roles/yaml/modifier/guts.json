@@ -1,0 +1,21 @@
+{
+    "id": "guts",
+    "icon": "Guts.png",
+    "illust": "Guts.png",
+    "name": {
+        "ja": "ガッツ",
+        "en": "Guts"
+    },
+    "team": "モディファイア",
+    "color": "255, 165, 0",
+    "intro": {
+        "ja": "不落の残火",
+        "en": "The Unyielding Embers"
+    },
+    "description": {
+        "ja": "一度のみ吊られても復活します。",
+        "en": "You will revive even if exiled, but only once."
+    },
+    "abilities": [],
+    "from": "TOHY"
+}

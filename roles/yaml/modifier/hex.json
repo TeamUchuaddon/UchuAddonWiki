@@ -1,0 +1,21 @@
+{
+    "id": "hex",
+    "icon": "Hex.png",
+    "illust": "Hex.png",
+    "name": {
+        "ja": "ヘックス",
+        "en": "Hex"
+    },
+    "team": "モディファイア",
+    "color": "236, 0, 140",
+    "intro": {
+        "ja": "魂の対価",
+        "en": "The Price of the Soul"
+    },
+    "description": {
+        "ja": "追放された際、ランダムで1人が道連れされます。",
+        "en": "When you are banished, one person is randomly chosen to be taken with you."
+    },
+    "abilities": [],
+    "from": "TOHY"
+}

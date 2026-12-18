@@ -1,0 +1,29 @@
+{
+    "id": "drunk",
+    "icon": "Drunk.png",
+    "illust": "Drunk.png",
+    "name": {
+        "ja": "ドランク",
+        "en": "Drunk"
+    },
+    "team": "モディファイア",
+    "color": "247, 195, 148",
+    "intro": {
+        "ja": "昨日は飲みすぎた...",
+        "en": "I drank too much yesterday..."
+    },
+    "description": {
+        "ja": "常に移動方向がおかしくなります。",
+        "en": "Your movement direction is always scrambled."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "会議後に移動方向を再シャッフル",
+                "en": "Reshuffle Movement Direction After Meeting"
+            }
+        }
+    ],
+    "from": "Original"
+}

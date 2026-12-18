@@ -1,0 +1,21 @@
+{
+    "id": "highlow",
+    "icon": "HighLow.png",
+    "illust": "HighLow.png",
+    "name": {
+        "ja": "ハイロー",
+        "en": "HighLow"
+    },
+    "team": "モディファイア",
+    "color": "194, 198, 110",
+    "intro": {
+        "ja": "会議は私の気まぐれで",
+        "en": "The Meeting Bends to My Whim."
+    },
+    "description": {
+        "ja": "運で投票結果が左右されます",
+        "en": "Luck affects the voting results."
+    },
+    "abilities": [],
+    "from": "Original"
+}

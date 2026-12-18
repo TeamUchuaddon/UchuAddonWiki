@@ -1,0 +1,21 @@
+{
+    "id": "housing",
+    "icon": "Housing.png",
+    "illust": "Housing.png",
+    "name": {
+        "ja": "ハウジング",
+        "en": "Housing"
+    },
+    "team": "モディファイア",
+    "color": "138, 130, 129",
+    "intro": {
+        "ja": "瓦礫層の骨董品",
+        "en": "Antique of the Rubble Layer"
+    },
+    "description": {
+        "ja": "レポートできなくなるモディファイアです。",
+        "en": "A modifier that prevents you from reporting."
+    },
+    "abilities": [],
+    "from": "Original"
+}

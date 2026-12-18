@@ -1,0 +1,35 @@
+{
+    "id": "hunch",
+    "icon": "Hunch.png",
+    "illust": "Hunch.png",
+    "name": {
+        "ja": "ハンチ",
+        "en": "Hunch"
+    },
+    "team": "モディファイア",
+    "color": "73, 166, 104",
+    "intro": {
+        "ja": "その死を見逃すな",
+        "en": "Don't Miss That Death"
+    },
+    "description": {
+        "ja": "死を感知するモディファイアです。",
+        "en": "This is a modifier that detects death."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "感知する範囲を制限",
+                "en": "Limit the detection range"
+            }
+        },
+        {
+            "name": {
+                "ja": "死亡感知範囲",
+                "en": "Death Detection Range"
+            }
+        }
+    ],
+    "from": "TOHY"
+}

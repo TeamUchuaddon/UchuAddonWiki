@@ -1,0 +1,37 @@
+{
+    "id": "cicada",
+    "icon": "Cicada.png",
+    "illust": "Cicada.png",
+    "name": {
+        "ja": "セミ",
+        "en": "Cicada"
+    },
+    "team": "モディファイア",
+    "color": "196, 103, 67",
+    "intro": {
+        "ja": "貼り付け！",
+        "en": "Cling!"
+    },
+    "description": {
+        "ja": "はしごに張り付けるモディファイアです。",
+        "en": "modifier that lets you cling to ladders."
+    },
+    "abilities_title": {
+        "ja": "夏の風物詩",
+        "en": "A Hallmark of Summer"
+    },
+    "abilities": [
+        {
+            "button": "CicadaCicadaButton.png",
+            "name": {
+                "ja": "張り付き",
+                "en": "Cling"
+            },
+            "description": {
+                "ja": "はしごに張り付きます。",
+                "en": "You cling to ladders."
+            }
+        }
+    ],
+    "from": "Original"
+}

@@ -1,0 +1,21 @@
+{
+    "id": "star",
+    "icon": "Star.png",
+    "illust": "Star.png",
+    "name": {
+        "ja": "スター",
+        "en": "Star"
+    },
+    "team": "モディファイア",
+    "color": "255, 255, 50",
+    "intro": {
+        "ja": "希望の一等星",
+        "en": "The Brightest Star of Hope."
+    },
+    "description": {
+        "ja": "自身の名前が輝きます",
+        "en": "Your name will shine"
+    },
+    "abilities": [],
+    "from": "SNR"
+}

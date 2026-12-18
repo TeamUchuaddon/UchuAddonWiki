@@ -1,0 +1,21 @@
+{
+    "id": "guest",
+    "icon": "Guest.png",
+    "illust": "Guest.png",
+    "name": {
+        "ja": "ゲスト",
+        "en": "Guest"
+    },
+    "team": "モディファイア",
+    "color": "66, 207, 144",
+    "intro": {
+        "ja": "数万光年を超えて、今ここに",
+        "en": "Across the Light-Years, Here and Now"
+    },
+    "description": {
+        "ja": "緊急ボタンを押せません",
+        "en": "You cannot press the emergency button."
+    },
+    "abilities": [],
+    "from": "Original"
+}

@@ -1,0 +1,29 @@
+{
+    "id": "miasma",
+    "icon": "Miasma.png",
+    "illust": "Miasma.png",
+    "name": {
+        "ja": "ミアズマ",
+        "en": "Miasma"
+    },
+    "team": "モディファイア",
+    "color": "135, 135, 135",
+    "intro": {
+        "ja": "未練は黄泉へ還らず",
+        "en": "Regret Does Not Return to Yomi"
+    },
+    "description": {
+        "ja": "死亡した時、キラーの視野を狭めます。",
+        "en": "When you die, the killer's field of view narrows."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "キラーの視野",
+                "en": "The Killer's Field of View"
+            }
+        }
+    ],
+    "from": "Original"
+}

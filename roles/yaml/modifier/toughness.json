@@ -1,0 +1,21 @@
+{
+    "id": "toughness",
+    "icon": "Toughness.png",
+    "illust": "Toughness.png",
+    "name": {
+        "ja": "タフネス",
+        "en": "Toughness"
+    },
+    "team": "モディファイア",
+    "color": "222, 223, 255",
+    "intro": {
+        "ja": "今、立ち上がれ",
+        "en": "Rise, Now"
+    },
+    "description": {
+        "ja": "1度だけキルを防ぎます",
+        "en": "Prevents a kill just once."
+    },
+    "abilities": [],
+    "from": "TOHY"
+}

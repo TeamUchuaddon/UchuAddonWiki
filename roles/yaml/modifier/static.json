@@ -1,0 +1,29 @@
+{
+    "id": "static",
+    "icon": "Static.png",
+    "illust": "Static.png",
+    "name": {
+        "ja": "スタティック",
+        "en": "Static"
+    },
+    "team": "モディファイア",
+    "color": "228, 255, 25",
+    "intro": {
+        "ja": "電脳の潰散",
+        "en": "Collapse of the Cyberbrain"
+    },
+    "description": {
+        "ja": "アドミン・バイタルの情報が正しく表示されません。",
+        "en": "Information in Admin Vital is not displaying correctly."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "自覚可能",
+                "en": "Perceivable"
+            }
+        }
+    ],
+    "from": "Original"
+}

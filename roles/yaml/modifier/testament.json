@@ -1,0 +1,21 @@
+{
+    "id": "testament",
+    "icon": "Testament.png",
+    "illust": "Testament.png",
+    "name": {
+        "ja": "テスタメント",
+        "en": "Testament"
+    },
+    "team": "モディファイア",
+    "color": "212, 85, 180",
+    "intro": {
+        "ja": "鎮魂検認",
+        "en": "Requiem Check"
+    },
+    "description": {
+        "ja": "自身が追放されたとき、自身の役職を公開します。",
+        "en": "When a user is banned, their position will be made public."
+    },
+    "abilities": [],
+    "from": "Original"
+}

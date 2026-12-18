@@ -1,0 +1,21 @@
+{
+    "id": "express",
+    "icon": "Express.png",
+    "illust": "Express.png",
+    "name": {
+        "ja": "エクスプレス",
+        "en": "Express"
+    },
+    "team": "モディファイア",
+    "color": "121, 126, 208",
+    "intro": {
+        "ja": "光速の指先で",
+        "en": "With Fingertips at the Speed of Light"
+    },
+    "description": {
+        "ja": "足が速いです",
+        "en": "You are fast."
+    },
+    "abilities": [],
+    "from": "TOHY"
+}

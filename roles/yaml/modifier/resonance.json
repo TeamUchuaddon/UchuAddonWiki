@@ -1,0 +1,29 @@
+{
+    "id": "resonance",
+    "icon": "Resonance.png",
+    "illust": "Resonance.png",
+    "name": {
+        "ja": "レゾナンス",
+        "en": "Resonance"
+    },
+    "team": "モディファイア",
+    "color": "255, 25, 25",
+    "intro": {
+        "ja": "虐殺コミュニケート",
+        "en": "Massacre Communicate"
+    },
+    "description": {
+        "ja": "味方のインポスターがキルした時フラッシュします。",
+        "en": "A flash appears when an ally Impostor makes a kill."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "死亡者のプレイヤーカラーでフラッシュ",
+                "en": "Flash in the color of the deceased player"
+            }
+        }
+    ],
+    "from": "Original"
+}

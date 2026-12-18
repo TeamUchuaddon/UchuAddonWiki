@@ -1,0 +1,21 @@
+{
+    "id": "forensics",
+    "icon": "Forensics.png",
+    "illust": "Forensics.png",
+    "name": {
+        "ja": "フォレンジック",
+        "en": "Forensics"
+    },
+    "team": "モディファイア",
+    "color": "12, 90, 147",
+    "intro": {
+        "ja": "その死こそが、最後の刻み。",
+        "en": "Death Itself Is the Final Mark."
+    },
+    "description": {
+        "ja": "追放されたプレイヤーがインポスターかそうでないかがわかります。",
+        "en": "You can tell whether an exiled player was an Impostor or not."
+    },
+    "abilities": [],
+    "from": "Original"
+}

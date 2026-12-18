@@ -1,0 +1,61 @@
+{
+    "id": "spectre.possession",
+    "icon": "Spectre.Possession.png",
+    "illust": "Spectre.Possession.png",
+    "name": {
+        "ja": "狐憑き",
+        "en": "Fox Possession"
+    },
+    "team": "モディファイア",
+    "color": "185, 152, 197",
+    "intro": {
+        "ja": "美しき呪い",
+        "en": "A Beautiful Curse"
+    },
+    "description": {
+        "ja": "このモディファイアを持つプレイヤーは妖狐陣営になります。",
+        "en": "Players with this modifier belong to the Fox Spirit faction."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "狂信者設定",
+                "en": "Fanatic Setting"
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信者能力",
+                "en": "Fanatic Abilities"
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信能力に制限を追加",
+                "en": "Add restrictions to the \"Fanatic\" ability"
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信発現タスク数",
+                "en": "Number of Fanaticism Manifestation Tasks"
+            },
+            "description": {
+                "ja": "クルーメイトに狐憑きが付いた時\nこのタスク数を終えることで狂信能力を発現します。",
+                "en": "When a crewmate is possessed by a fox,\ncompleting this number of tasks will trigger the \"Fanatic\" ability."
+            }
+        },
+        {
+            "name": {
+                "ja": "狂信発現キル数",
+                "en": "Kills While in \"Fanatic\" Mode"
+            },
+            "description": {
+                "ja": "インポスターに狐憑きが付いた時\nこの回数キルをすることで狂信能力を発現します。",
+                "en": "When the Impostor is possessed by the Fox,\nthey will activate their Fanatic ability by making this number of kills."
+            }
+        }
+    ],
+    "from": "Original"
+}

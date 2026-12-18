@@ -1,0 +1,21 @@
+{
+    "id": "famulus",
+    "icon": "Famulus.png",
+    "illust": "Famulus.png",
+    "name": {
+        "ja": "ファムルス",
+        "en": "Famulus"
+    },
+    "team": "モディファイア",
+    "color": "31, 26, 122",
+    "intro": {
+        "ja": "無音に響く弔鐘",
+        "en": "The Knell That Tolls in Silence."
+    },
+    "description": {
+        "ja": "バフォメットと共に勝利を狙います。",
+        "en": "You aim for victory together with Baphomet."
+    },
+    "abilities": [],
+    "from": "Original"
+}

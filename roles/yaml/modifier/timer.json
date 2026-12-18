@@ -1,0 +1,21 @@
+{
+    "id": "timer",
+    "icon": "Timer.png",
+    "illust": "Timer.png",
+    "name": {
+        "ja": "タイマー",
+        "en": "Timer"
+    },
+    "team": "モディファイア",
+    "color": "3, 252, 194",
+    "intro": {
+        "ja": "正確な記録屋",
+        "en": "The Meticulous Record-Keeper"
+    },
+    "description": {
+        "ja": "ターンの経過時間を記録します",
+        "en": "Records the elapsed time for each turn."
+    },
+    "abilities": [],
+    "from": "Original"
+}

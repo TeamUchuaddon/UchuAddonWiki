@@ -1,0 +1,21 @@
+{
+    "id": "egoist",
+    "icon": "Egoist.png",
+    "illust": "Egoist.png",
+    "name": {
+        "ja": "エゴイスト",
+        "en": "Egoist"
+    },
+    "team": "モディファイア",
+    "color": "170, 32, 201",
+    "intro": {
+        "ja": "開花する、己のEGO",
+        "en": "My EGO, in Bloom"
+    },
+    "description": {
+        "ja": "クルーメイトを裏切ったモディファイアです。",
+        "en": "A modifier that has betrayed the Crewmates."
+    },
+    "abilities": [],
+    "from": "TOUMR"
+}

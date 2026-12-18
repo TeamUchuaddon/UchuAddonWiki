@@ -1,0 +1,97 @@
+{
+    "id": "scale",
+    "icon": "Scale.png",
+    "illust": "Scale.png",
+    "name": {
+        "ja": "スケール",
+        "en": "Scale"
+    },
+    "team": "モディファイア",
+    "color": "115, 107, 107",
+    "intro": {
+        "ja": "身体への異常現象",
+        "en": "Abnormal Physical Phenomena"
+    },
+    "description": {
+        "ja": "体の大きさが変わります。",
+        "en": "Your body size will change."
+    },
+    "abilities": [],
+    "options": [
+        {
+            "name": {
+                "ja": "サイズ設定",
+                "en": "Size Settings"
+            }
+        },
+        {
+            "name": {
+                "ja": "サイズ設定方法",
+                "en": "How to Set the Size"
+            },
+            "options": [
+                {
+                    "name": {
+                        "ja": "固定",
+                        "en": "Fixed"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "ランダム",
+                        "en": "Random"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "選出",
+                        "en": "Election"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "ja": "サイズ",
+                "en": "Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "最大サイズ",
+                "en": "Maximum Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "最小サイズ",
+                "en": "Minimum Size"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議後に再抽選",
+                "en": "Another drawing after the meeting"
+            }
+        },
+        {
+            "name": {
+                "ja": "セレクト枠数",
+                "en": "Number of Select Slots"
+            }
+        },
+        {
+            "name": {
+                "ja": "選出枠",
+                "en": "Selection Slot"
+            }
+        },
+        {
+            "name": {
+                "ja": "会議後に再選出",
+                "en": "Re-elected after the meeting"
+            }
+        }
+    ],
+    "from": "Original"
+}
