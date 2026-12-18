@@ -1,7 +1,7 @@
 {
     "id": "spectre.possession",
-    "icon": "Spectre.Possession.png",
-    "illust": "Spectre.Possession.png",
+    "icon": "Spectre.png",
+    "illust": "SpectrePossession.png",
     "name": {
         "ja": "狐憑き",
         "en": "Fox Possession"
