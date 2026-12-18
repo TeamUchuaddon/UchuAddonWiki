@@ -122,7 +122,19 @@
             "mist.json"
         ],
         "perk": [
-            "chameleon.json"
+            "berserk.json",
+            "bruteSabotage.json",
+            "chameleon.json",
+            "fakeEquip.json",
+            "fakeNova.json",
+            "fullOpen.json",
+            "masterKey.json",
+            "noiseBuzzer.json",
+            "plumbingMaintenance.json",
+            "repair.json",
+            "storageBox.json",
+            "ventBomb.json",
+            "xinobiVent.json"
         ],
         "secret": []
     }
