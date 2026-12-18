@@ -121,7 +121,9 @@
             "miracle.json",
             "mist.json"
         ],
-        "perk": [],
+        "perk": [
+            "chameleon.json"
+        ],
         "secret": []
     }
 }
