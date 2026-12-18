@@ -1,1281 +1,1317 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="meta.site_title_roles">Uchu Addon Wiki 役職</title>
-    <meta property="og:title" content="Uchu Addon Wiki - 役職一覧">
-    <meta property="og:description" content="Uchu Addon の全役職一覧です。クルーメイト・インポスター・ニュートラルなどを網羅しています。">
-    <meta property="og:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/TitleLogoWinter.png">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://teamuchuaddon.github.io/UchuAddonWiki/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Uchu Addon Wiki - 役職一覧">
-    <meta name="twitter:description" content="Uchu Addon の全役職一覧です。クルーメイト・インポスター・ニュートラルなどを網羅しています。">
-    <meta name="twitter:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/TitleLogoWinter.png">
-    <link rel="icon" type="image/png" href="../resource/UchuLogo.png">
-    <link rel="stylesheet" href="../components/styles-common.css">
-    <script src="../components/theme.js"></script>
-    <script src="../components/i18n.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
-    <style>
-        /* ------------------------------------------------
-           Page header override
-           ------------------------------------------------ */
-        .uchu-section-title {
-            color: var(--uchu-text-primary);
-            background: none;
-            -webkit-text-fill-color: unset;
-        }
-
-        /* ------------------------------------------------
-           Search & Filter Panel
-           ------------------------------------------------ */
-        .search-filter-section {
-            background: var(--uchu-bg-light);
-            border: 1px solid var(--uchu-border);
-            border-radius: var(--radius-xl);
-            padding: var(--space-2xl);
-            margin-bottom: var(--space-2xl);
-            box-shadow: var(--shadow-sm);
-            position: relative;
-        }
-
-        .roles-count-badge {
-            position: absolute;
-            bottom: var(--space-lg);
-            right: var(--space-xl);
-            font-size: 0.78rem;
-            color: var(--uchu-text-muted);
-            font-family: var(--font-heading);
-            letter-spacing: 0.04em;
-        }
-
-        .roles-count-badge span {
-            font-weight: 700;
-            color: var(--uchu-text-secondary);
-        }
-
-        .search-box {
-            position: relative;
-            margin-bottom: var(--space-xl);
-        }
-
-        .search-input {
-            width: 100%;
-            padding: var(--space-lg) var(--space-lg) var(--space-lg) 3.5rem;
-            background: var(--uchu-bg-mid);
-            border: 1.5px solid var(--uchu-border);
-            border-radius: var(--radius-lg);
-            font-size: 1rem;
-            color: var(--uchu-text-primary);
-            font-family: var(--font-body);
-            transition: all 0.2s ease;
-        }
-
-        .search-input::placeholder {
-            color: var(--uchu-text-muted);
-        }
-
-        .search-input:focus {
-            outline: none;
-            border-color: var(--uchu-primary);
-            background: var(--uchu-bg-light);
-            box-shadow: 0 0 0 3px rgba(91, 108, 246, 0.12);
-        }
-
-        .search-icon {
-            position: absolute;
-            left: var(--space-lg);
-            top: 50%;
-            transform: translateY(-50%);
-            color: var(--uchu-text-muted);
-            font-size: 1.1rem;
-        }
-
-        .filter-section {
-            margin-bottom: var(--space-lg);
-        }
-
-        .filter-label {
-            font-family: var(--font-heading);
-            font-size: 0.72rem;
-            font-weight: 700;
-            margin-bottom: var(--space-md);
-            color: var(--uchu-text-muted);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            display: flex;
-            align-items: center;
-            gap: var(--space-sm);
-        }
-
-        .filter-buttons {
-            display: flex;
-            gap: var(--space-sm);
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .filter-btn, .from-btn {
-            padding: 0.5rem var(--space-lg);
-            background: var(--uchu-bg-mid);
-            border: 1.5px solid var(--uchu-border);
-            border-radius: 100px;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            font-weight: 600;
-            font-family: var(--font-heading);
-            color: var(--uchu-text-secondary);
-            font-size: 0.82rem;
-            letter-spacing: 0.3px;
-        }
-
-        .filter-btn:hover, .from-btn:hover {
-            border-color: var(--uchu-primary);
-            color: var(--uchu-primary);
-            background: rgba(91, 108, 246, 0.06);
-        }
-
-        .filter-btn.active, .from-btn.active {
-            background: var(--uchu-text-primary);
-            border-color: var(--uchu-text-primary);
-            color: var(--uchu-bg-light);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-        }
-
-        /* ------------------------------------------------
-           Role Card Entrance Animation
-           ------------------------------------------------ */
-        .role-card {
-            opacity: 0;
-            transform: translateY(12px);
-        }
-        .role-card.card-visible {
-            opacity: 1;
-            transform: translateY(0);
-            transition: opacity 0.3s ease, transform 0.2s ease,
-                        background 0.15s ease;
-        }
-
-        /* ------------------------------------------------
-           Role List — Flat (no card boxes)
-           ------------------------------------------------ */
-        .roles-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 2px;
-        }
-
-        .role-card {
-            background: transparent;
-            border: none;
-            border-radius: 0;
-            padding: 12px 14px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            transition: background 0.15s ease, transform 0.2s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .role-card:hover {
-            background: rgba(91, 108, 246, 0.06);
-            transform: translateX(6px);
-        }
-
-        /* Hexagon icon container */
-        .role-hex-border {
-            flex-shrink: 0;
-            width: 58px;
-            height: 67px;
-            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-            background: var(--role-color, var(--uchu-primary));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .role-hex-inner {
-            width: 49px;
-            height: 57px;
-            clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
-            background: #111111;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .role-icon-img {
-            width: 32px;
-            height: 32px;
-            object-fit: contain;
-        }
-
-        /* Role name + underline */
-        .role-name-wrap {
-            flex: 1;
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding-bottom: 5px;
-            position: relative;
-        }
-
-        /* 水平の下線 */
-        .role-name-wrap::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            height: 1px;
-            background: var(--role-color, var(--uchu-primary));
-        }
-
-        /* 六角形から下線へつながる斜め線 */
-        .role-name-wrap::before {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            right: 100%;
-            width: 20px;
-            height: 1px;
-            background: var(--role-color, var(--uchu-primary));
-            transform-origin: right bottom;
-            transform: rotate(30deg);
-        }
-
-        .role-name {
-            font-family: var(--font-heading);
-            font-size: 1.2rem;
-            font-weight: 1000;
-            color: var(--uchu-text-primary);
-            line-height: 1.3;
-            white-space: nowrap;
-            display: inline-block;
-            transform-origin: left center;
-        }
-
-        /* Team badges (shown inside modal only) */
-        .role-badges {
-            display: flex;
-            gap: var(--space-sm);
-            margin-top: var(--space-md);
-            margin-bottom: var(--space-xl);
-            flex-wrap: wrap;
-        }
-
-        .role-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: var(--space-xs);
-            padding: 3px 10px;
-            border-radius: 100px;
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            border: 1.5px solid;
-        }
-
-        .badge-crew     { background: rgba(140,255,255,0.12); color: #0891B2; border-color: rgba(8,145,178,0.35); }
-        .badge-impostor { background: rgba(255,25,25,0.1);   color: #EF4444; border-color: rgba(239,68,68,0.35); }
-        .badge-neutral  { background: rgba(243,162,0,0.1);   color: #D97706; border-color: rgba(217,119,6,0.35); }
-        .badge-modifier { background: rgba(91,108,246,0.1);  color: #5B6CF6; border-color: rgba(91,108,246,0.35); }
-        .badge-ghost    { background: rgba(107,114,128,0.1); color: #6B7280; border-color: rgba(107,114,128,0.35); }
-        .badge-perk     { background: rgba(139,92,246,0.1);  color: #8B5CF6; border-color: rgba(139,92,246,0.35); }
-
-        /* ------------------------------------------------
-           Gallery
-           ------------------------------------------------ */
-        .gallery-section {
-            margin-bottom: var(--space-xl);
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-            gap: 6px;
-        }
-
-        .gallery-image {
-            width: 100%;
-            aspect-ratio: 16/9;
-            object-fit: cover;
-            border-radius: var(--radius-sm);
-            border: 1px solid var(--uchu-border);
-            cursor: pointer;
-            transition: transform 0.15s ease, box-shadow 0.15s ease;
-            display: block;
-        }
-
-        .gallery-image:hover {
-            transform: scale(1.04);
-            box-shadow: 0 4px 14px rgba(0,0,0,0.15);
-        }
-
-        /* ------------------------------------------------
-           No Results
-           ------------------------------------------------ */
-        .no-results {
-            grid-column: 1 / -1;
-            text-align: center;
-            padding: var(--space-2xl);
-            color: var(--uchu-text-muted);
-        }
-
-        .no-results i {
-            font-size: 2.5rem;
-            margin-bottom: var(--space-lg);
-            opacity: 0.4;
-            color: var(--uchu-primary);
-        }
-
-        /* ------------------------------------------------
-           Role Modal — White Panel
-           ------------------------------------------------ */
-        .role-modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(13, 17, 23, 0.75);
-            backdrop-filter: blur(4px);
-            z-index: 9999;
-            overflow-y: auto;
-            padding: var(--space-xl);
-        }
-
-        .role-modal.active {
-            display: block;
-            animation: fadeIn 0.25s ease;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to   { opacity: 1; }
-        }
-
-        .modal-content {
-            max-width: 860px;
-            margin: var(--space-2xl) auto;
-            background: var(--uchu-bg-light);
-            border: 1px solid var(--uchu-border);
-            border-radius: var(--radius-xl);
-            padding: var(--space-2xl);
-            position: relative;
-            box-shadow: 0 24px 80px rgba(0,0,0,0.2);
-            overflow-y: auto;
-            overflow-x: hidden;
-        }
-
-        /* Custom scrollbar for modal */
-        .modal-content::-webkit-scrollbar { width: 6px; }
-        .modal-content::-webkit-scrollbar-track { background: var(--uchu-bg-mid); border-radius: 3px; }
-        .modal-content::-webkit-scrollbar-thumb { background: var(--uchu-border); border-radius: 3px; }
-        .modal-content::-webkit-scrollbar-thumb:hover { background: var(--uchu-primary); }
-
-        /* 背景の役職立ち絵 */
-        .modal-background-image {
-            position: absolute;
-            bottom: 0;
-            right: 0;
-            width: 100%;
-            height: 520px;
-            background-size: auto 100%;
-            background-position: bottom right;
-            background-repeat: no-repeat;
-            opacity: 0.18;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* 右上の出典ロゴ */
-        .modal-from-logo {
-            position: absolute;
-            top: var(--space-lg);
-            right: var(--space-lg);
-            max-width: 130px;
-            max-height: 64px;
-            object-fit: contain;
-            opacity: 0.7;
-            z-index: 3;
-        }
-
-        .modal-header {
-            display: flex;
-            gap: var(--space-xl);
-            margin-bottom: 0;
-            align-items: flex-start;
-        }
-
-        .modal-icon {
-            width: 128px;
-            height: 128px;
-            flex-shrink: 0;
-            background: #111111;
-            border: 1px solid var(--uchu-border);
-            border-radius: var(--radius-lg);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .modal-icon img {
-            max-width: 72%;
-            max-height: 72%;
-        }
-
-        .modal-close-btn {
-            background: transparent;
-            border: 2px solid var(--uchu-text-primary);
-            color: var(--uchu-text-primary);
-            padding: var(--space-md) var(--space-2xl);
-            border-radius: var(--radius-md);
-            font-family: var(--font-heading);
-            font-weight: 700;
-            font-size: 0.9rem;
-            letter-spacing: 0.5px;
-            cursor: pointer;
-            transition: background 0.2s ease, color 0.2s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: var(--space-sm);
-        }
-
-        .modal-close-btn:hover {
-            background: var(--uchu-text-primary);
-            color: var(--uchu-bg-light);
-        }
-
-        .modal-header-content {
-            flex: 1;
-        }
-
-        .modal-title {
-            font-family: var(--font-display);
-            font-size: clamp(1.6rem, 3vw, 2.2rem);
-            font-weight: 800;
-            margin-bottom: var(--space-sm);
-            /* color is set inline via JS (role color) */
-        }
-
-        .modal-english-name {
-            font-size: 0.45em;
-            color: var(--uchu-text-muted);
-            font-weight: 400;
-            margin-left: 0.4em;
-        }
-
-        .modal-intro {
-            font-size: 1rem;
-            color: var(--uchu-text-secondary);
-            font-style: italic;
-            margin-bottom: var(--space-md);
-        }
-
-        .modal-description {
-            font-size: 0.975rem;
-            color: var(--uchu-text-secondary);
-            line-height: 1.85;
-            margin-bottom: var(--space-xl);
-        }
-
-        .abilities-section {
-            margin-bottom: var(--space-xl);
-        }
-
-        .section-title {
-            font-family: var(--font-heading);
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #6b7280;
-            margin-bottom: var(--space-lg);
-            display: flex;
-            align-items: center;
-            gap: var(--space-sm);
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-        }
-        /* 役職固有の名称など、大文字化したくない部分用 */
-        .section-title .section-title-dynamic {
-            text-transform: none;
-            letter-spacing: normal;
-        }
-
-        .ability-item {
-            background: rgba(244, 246, 250, 0.7);
-            border: 1px solid rgba(226, 232, 240, 0.4);
-            border-radius: var(--radius-md);
-            padding: var(--space-lg);
-            margin-bottom: var(--space-md);
-            display: flex;
-            gap: var(--space-lg);
-            align-items: center;
-        }
-
-        .ability-button-container {
-            flex-shrink: 0;
-        }
-
-        .ability-button {
-            width: 80px;
-            height: 80px;
-            object-fit: contain;
-            display: block;
-        }
-
-        .ability-content {
-            flex: 1;
-        }
-
-        .ability-name {
-            font-family: var(--font-heading);
-            font-size: 0.975rem;
-            font-weight: 700;
-            color: var(--uchu-text-primary);
-            margin-bottom: var(--space-sm);
-        }
-
-        .ability-description {
-            color: var(--uchu-text-secondary);
-            line-height: 1.65;
-            font-size: 0.9rem;
-        }
-
-        [data-theme="dark"] .ability-item {
-            background: rgba(22, 27, 34, 0.7);
-            border-color: rgba(48, 54, 61, 0.5);
-        }
-
-        /* ------------------------------------------------
-           Options Section
-           ------------------------------------------------ */
-        .options-section {
-            margin-bottom: var(--space-xl);
-        }
-
-        .option-item {
-            display: flex;
-            align-items: flex-start;
-            gap: var(--space-md);
-            padding: var(--space-sm) var(--space-lg);
-            border-left: 2px solid var(--uchu-border);
-            margin-bottom: 2px;
-            transition: border-color 0.15s ease;
-        }
-
-        .option-item:hover {
-            border-left-color: var(--uchu-text-primary);
-        }
-
-
-
-
-        .option-content {
-            flex: 1;
-        }
-
-        .option-name {
-            font-family: var(--font-heading);
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: var(--uchu-text-primary);
-        }
-
-        .option-description {
-            font-size: 0.82rem;
-            color: var(--uchu-text-muted);
-            margin-top: 2px;
-            line-height: 1.55;
-        }
-
-        .option-sub-list {
-            margin-top: var(--space-sm);
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .option-sub-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 4px;
-            padding-left: var(--space-sm);
-        }
-
-        .option-sub-arrow {
-            color: var(--uchu-text-muted);
-            font-size: 0.8rem;
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-
-
-        .option-sub-name {
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--uchu-text-secondary);
-        }
-
-        .option-sub-description {
-            font-size: 0.78rem;
-            color: var(--uchu-text-muted);
-            margin-top: 1px;
-            line-height: 1.5;
-        }
-
-        /* ------------------------------------------------
-           Secret Modal body
-           ------------------------------------------------ */
-        .secret-modal-body {
-            display: flex;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .secret-modal-thumbnail {
-            flex-shrink: 0;
-            display: flex;
-            justify-content: center;
-        }
-
-        .secret-modal-text {
-            flex: 1;
-            text-align: center;
-        }
-
-        /* ------------------------------------------------
-           Responsive
-           ------------------------------------------------ */
-        @media (max-width: 1024px) and (min-width: 769px) {
-            .modal-icon { width: 108px; height: 108px; }
-            .modal-from-logo { max-width: 110px; max-height: 54px; }
-        }
-
-        @media (max-width: 768px) {
-            .roles-grid {
-                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-                gap: 0;
-            }
-
-            .modal-content {
-                padding: var(--space-xl) var(--space-lg);
-                margin: 0;
-                max-height: 100vh;
-                border-radius: 0;
-            }
-
-            .modal-background-image {
-                width: 100%;
-                height: 320px;
-                background-position: bottom center;
-                bottom: 0; left: 0; right: 0;
-            }
-
-            .modal-header {
-                flex-direction: row;
-                gap: var(--space-md);
-                margin-bottom: var(--space-sm);
-                align-items: flex-start;
-            }
-
-            .modal-icon { width: 76px; height: 76px; flex-shrink: 0; }
-
-            .modal-from-logo {
-                position: static;
-                margin: 0 0 var(--space-sm) auto;
-                max-width: 90px; max-height: 46px;
-                display: block;
-            }
-
-            .role-badges {
-                justify-content: flex-start;
-                margin-top: var(--space-sm);
-                margin-bottom: 0;
-            }
-
-            .modal-title  { font-size: 1.25rem; margin-bottom: 0.1em; }
-            .modal-intro  { font-size: 0.9rem; margin-bottom: 0.1em; }
-
-            .modal-description {
-                margin-top: var(--space-xl);
-            }
-
-            .modal-ja-name {
-                display: block;
-                white-space: nowrap;
-                transform-origin: left center;
-            }
-
-            .modal-english-name {
-                display: block;
-                margin-left: 0;
-                margin-top: 0.25em;
-                font-size: 0.6em;
-            }
-
-            .ability-name {
-                display: block;
-                margin-bottom: var(--space-xs);
-            }
-
-            .ability-description {
-                display: block;
-            }
-
-            .ability-item {
-                flex-direction: column;
-                gap: var(--space-md);
-            }
-
-            .secret-modal-body {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .secret-modal-thumbnail { margin-bottom: var(--space-lg); }
-        }
-    </style>
-</head>
-<body>
-    <!-- Header -->
-    <div id="header"></div>
-
-    <!-- Hero Section -->
-    <section class="uchu-section">
-        <div class="uchu-section-header">
-            <h1 class="uchu-section-title">
-                <i class="fas fa-users"></i> <span data-i18n="roles.section_title">ROLES</span>
-            </h1>
-            <p class="uchu-section-subtitle" data-i18n="roles.section_subtitle">
-                クルーメイト、インポスター、ニュートラルなど全役職を網羅
-            </p>
-        </div>
-
-        <!-- Search and Filters -->
-        <div class="search-filter-section">
-            <div class="search-box">
-                <i class="fas fa-search search-icon"></i>
-                <input type="text" class="search-input" id="searchInput" placeholder="役職名で検索..." data-i18n-placeholder="roles.search_placeholder">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title data-i18n="meta.site_title_roles">Uchu Addon Wiki 役職</title>
+				<meta property="og:title" content="Uchu Addon Wiki - 役職一覧">
+					<meta property="og:description" content="Uchu Addon の全役職一覧です。クルーメイト・インポスター・ニュートラルなどを網羅しています。">
+						<meta property="og:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/TitleLogoWinter.png">
+							<meta property="og:type" content="website">
+								<meta property="og:url" content="https://teamuchuaddon.github.io/UchuAddonWiki/">
+									<meta name="twitter:card" content="summary_large_image">
+										<meta name="twitter:title" content="Uchu Addon Wiki - 役職一覧">
+											<meta name="twitter:description" content="Uchu Addon の全役職一覧です。クルーメイト・インポスター・ニュートラルなどを網羅しています。">
+												<meta name="twitter:image" content="https://teamuchuaddon.github.io/UchuAddonWiki/resource/TitleLogoWinter.png">
+													<link rel="icon" type="image/png" href="../resource/UchuLogo.png">
+														<link rel="stylesheet" href="../components/styles-common.css">
+															<script src="../components/theme.js"></script>
+															<script src="../components/i18n.js"></script>
+															<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+																<style>
+																	/* ------------------------------------------------
+																	Page header override
+																	------------------------------------------------ */
+																	.uchu-section-title {
+																	color: var(--uchu-text-primary);
+																	background: none;
+																	-webkit-text-fill-color: unset;
+																	}
+
+																	/* ------------------------------------------------
+																	Search & Filter Panel
+																	------------------------------------------------ */
+																	.search-filter-section {
+																	background: var(--uchu-bg-light);
+																	border: 1px solid var(--uchu-border);
+																	border-radius: var(--radius-xl);
+																	padding: var(--space-2xl);
+																	margin-bottom: var(--space-2xl);
+																	box-shadow: var(--shadow-sm);
+																	position: relative;
+																	}
+
+																	.roles-count-badge {
+																	position: absolute;
+																	bottom: var(--space-lg);
+																	right: var(--space-xl);
+																	font-size: 0.78rem;
+																	color: var(--uchu-text-muted);
+																	font-family: var(--font-heading);
+																	letter-spacing: 0.04em;
+																	}
+
+																	.roles-count-badge span {
+																	font-weight: 700;
+																	color: var(--uchu-text-secondary);
+																	}
+
+																	.search-box {
+																	position: relative;
+																	margin-bottom: var(--space-xl);
+																	}
+
+																	.search-input {
+																	width: 100%;
+																	padding: var(--space-lg) var(--space-lg) var(--space-lg) 3.5rem;
+																	background: var(--uchu-bg-mid);
+																	border: 1.5px solid var(--uchu-border);
+																	border-radius: var(--radius-lg);
+																	font-size: 1rem;
+																	color: var(--uchu-text-primary);
+																	font-family: var(--font-body);
+																	transition: all 0.2s ease;
+																	}
+
+																	.search-input::placeholder {
+																	color: var(--uchu-text-muted);
+																	}
+
+																	.search-input:focus {
+																	outline: none;
+																	border-color: var(--uchu-primary);
+																	background: var(--uchu-bg-light);
+																	box-shadow: 0 0 0 3px rgba(91, 108, 246, 0.12);
+																	}
+
+																	.search-icon {
+																	position: absolute;
+																	left: var(--space-lg);
+																	top: 50%;
+																	transform: translateY(-50%);
+																	color: var(--uchu-text-muted);
+																	font-size: 1.1rem;
+																	}
+
+																	.filter-section {
+																	margin-bottom: var(--space-lg);
+																	}
+
+																	.filter-label {
+																	font-family: var(--font-heading);
+																	font-size: 0.72rem;
+																	font-weight: 700;
+																	margin-bottom: var(--space-md);
+																	color: var(--uchu-text-muted);
+																	text-transform: uppercase;
+																	letter-spacing: 2px;
+																	display: flex;
+																	align-items: center;
+																	gap: var(--space-sm);
+																	}
+
+																	.filter-buttons {
+																	display: flex;
+																	gap: var(--space-sm);
+																	flex-wrap: wrap;
+																	justify-content: center;
+																	}
+
+																	.filter-btn, .from-btn {
+																	padding: 0.5rem var(--space-lg);
+																	background: var(--uchu-bg-mid);
+																	border: 1.5px solid var(--uchu-border);
+																	border-radius: 100px;
+																	cursor: pointer;
+																	transition: all 0.2s ease;
+																	font-weight: 600;
+																	font-family: var(--font-heading);
+																	color: var(--uchu-text-secondary);
+																	font-size: 0.82rem;
+																	letter-spacing: 0.3px;
+																	}
+
+																	.filter-btn:hover, .from-btn:hover {
+																	border-color: var(--uchu-primary);
+																	color: var(--uchu-primary);
+																	background: rgba(91, 108, 246, 0.06);
+																	}
+
+																	.filter-btn.active, .from-btn.active {
+																	background: var(--uchu-text-primary);
+																	border-color: var(--uchu-text-primary);
+																	color: var(--uchu-bg-light);
+																	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+																	}
+
+																	/* ------------------------------------------------
+																	Role Card Entrance Animation
+																	------------------------------------------------ */
+																	.role-card {
+																	opacity: 0;
+																	transform: translateY(12px);
+																	}
+																	.role-card.card-visible {
+																	opacity: 1;
+																	transform: translateY(0);
+																	transition: opacity 0.3s ease, transform 0.2s ease,
+																	background 0.15s ease;
+																	}
+
+																	/* ------------------------------------------------
+																	Role List — Flat (no card boxes)
+																	------------------------------------------------ */
+																	.roles-grid {
+																	display: grid;
+																	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+																	gap: 2px;
+																	}
+
+																	.role-card {
+																	background: transparent;
+																	border: none;
+																	border-radius: 0;
+																	padding: 12px 14px;
+																	cursor: pointer;
+																	display: flex;
+																	align-items: center;
+																	gap: 14px;
+																	transition: background 0.15s ease, transform 0.2s ease;
+																	position: relative;
+																	overflow: hidden;
+																	}
+
+																	.role-card:hover {
+																	background: rgba(91, 108, 246, 0.06);
+																	transform: translateX(6px);
+																	}
+
+																	/* Hexagon icon container */
+																	.role-hex-border {
+																	flex-shrink: 0;
+																	width: 58px;
+																	height: 67px;
+																	clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+																	background: var(--role-color, var(--uchu-primary));
+																	display: flex;
+																	align-items: center;
+																	justify-content: center;
+																	}
+
+																	.role-hex-inner {
+																	width: 49px;
+																	height: 57px;
+																	clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+																	background: #111111;
+																	display: flex;
+																	align-items: center;
+																	justify-content: center;
+																	}
+
+																	.role-icon-img {
+																	width: 32px;
+																	height: 32px;
+																	object-fit: contain;
+																	}
+
+																	/* Perk: 枠は白、背景は color で指定 */
+																	.role-card.team-perk .role-hex-border {
+																	background: #ffffff;
+																	}
+																	.role-card.team-perk .role-hex-inner {
+																	background: var(--role-color, var(--uchu-primary));
+																	}
+
+																	/* Role name + underline */
+																	.role-name-wrap {
+																	flex: 1;
+																	min-width: 0;
+																	display: flex;
+																	flex-direction: column;
+																	justify-content: center;
+																	padding-bottom: 5px;
+																	position: relative;
+																	}
+
+																	/* 水平の下線 */
+																	.role-name-wrap::after {
+																	content: '';
+																	position: absolute;
+																	bottom: 0;
+																	left: 0;
+																	right: 0;
+																	height: 1px;
+																	background: var(--role-color, var(--uchu-primary));
+																	}
+
+																	/* 六角形から下線へつながる斜め線 */
+																	.role-name-wrap::before {
+																	content: '';
+																	position: absolute;
+																	bottom: 0;
+																	right: 100%;
+																	width: 20px;
+																	height: 1px;
+																	background: var(--role-color, var(--uchu-primary));
+																	transform-origin: right bottom;
+																	transform: rotate(30deg);
+																	}
+
+																	.role-name {
+																	font-family: var(--font-heading);
+																	font-size: 1.2rem;
+																	font-weight: 1000;
+																	color: var(--uchu-text-primary);
+																	line-height: 1.3;
+																	white-space: nowrap;
+																	display: inline-block;
+																	transform-origin: left center;
+																	}
+
+																	/* Team badges (shown inside modal only) */
+																	.role-badges {
+																	display: flex;
+																	gap: var(--space-sm);
+																	margin-top: var(--space-md);
+																	margin-bottom: var(--space-xl);
+																	flex-wrap: wrap;
+																	}
+
+																	.role-badge {
+																	display: inline-flex;
+																	align-items: center;
+																	gap: var(--space-xs);
+																	padding: 3px 10px;
+																	border-radius: 100px;
+																	font-size: 0.7rem;
+																	font-weight: 700;
+																	text-transform: uppercase;
+																	letter-spacing: 0.8px;
+																	border: 1.5px solid;
+																	}
+
+																	.badge-crew     { background: rgba(140,255,255,0.12); color: #0891B2; border-color: rgba(8,145,178,0.35); }
+																	.badge-impostor { background: rgba(255,25,25,0.1);   color: #EF4444; border-color: rgba(239,68,68,0.35); }
+																	.badge-neutral  { background: rgba(243,162,0,0.1);   color: #D97706; border-color: rgba(217,119,6,0.35); }
+																	.badge-modifier { background: rgba(91,108,246,0.1);  color: #5B6CF6; border-color: rgba(91,108,246,0.35); }
+																	.badge-ghost    { background: rgba(107,114,128,0.1); color: #6B7280; border-color: rgba(107,114,128,0.35); }
+																	.badge-perk     { background: rgba(139,92,246,0.1);  color: #8B5CF6; border-color: rgba(139,92,246,0.35); }
+
+																	/* ------------------------------------------------
+																	Gallery
+																	------------------------------------------------ */
+																	.gallery-section {
+																	margin-bottom: var(--space-xl);
+																	}
+
+																	.gallery-grid {
+																	display: grid;
+																	grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+																	gap: 6px;
+																	}
+
+																	.gallery-image {
+																	width: 100%;
+																	aspect-ratio: 16/9;
+																	object-fit: cover;
+																	border-radius: var(--radius-sm);
+																	border: 1px solid var(--uchu-border);
+																	cursor: pointer;
+																	transition: transform 0.15s ease, box-shadow 0.15s ease;
+																	display: block;
+																	}
+
+																	.gallery-image:hover {
+																	transform: scale(1.04);
+																	box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+																	}
+
+																	/* ------------------------------------------------
+																	No Results
+																	------------------------------------------------ */
+																	.no-results {
+																	grid-column: 1 / -1;
+																	text-align: center;
+																	padding: var(--space-2xl);
+																	color: var(--uchu-text-muted);
+																	}
+
+																	.no-results i {
+																	font-size: 2.5rem;
+																	margin-bottom: var(--space-lg);
+																	opacity: 0.4;
+																	color: var(--uchu-primary);
+																	}
+
+																	/* ------------------------------------------------
+																	Role Modal — White Panel
+																	------------------------------------------------ */
+																	.role-modal {
+																	display: none;
+																	position: fixed;
+																	top: 0;
+																	left: 0;
+																	width: 100%;
+																	height: 100%;
+																	background: rgba(13, 17, 23, 0.75);
+																	backdrop-filter: blur(4px);
+																	z-index: 9999;
+																	overflow-y: auto;
+																	padding: var(--space-xl);
+																	}
+
+																	.role-modal.active {
+																	display: block;
+																	animation: fadeIn 0.25s ease;
+																	}
+
+																	@keyframes fadeIn {
+																	from { opacity: 0; }
+																	to   { opacity: 1; }
+																	}
+
+																	.modal-content {
+																	max-width: 860px;
+																	margin: var(--space-2xl) auto;
+																	background: var(--uchu-bg-light);
+																	border: 1px solid var(--uchu-border);
+																	border-radius: var(--radius-xl);
+																	padding: var(--space-2xl);
+																	position: relative;
+																	box-shadow: 0 24px 80px rgba(0,0,0,0.2);
+																	overflow-y: auto;
+																	overflow-x: hidden;
+																	}
+
+																	/* Custom scrollbar for modal */
+																	.modal-content::-webkit-scrollbar { width: 6px; }
+																	.modal-content::-webkit-scrollbar-track { background: var(--uchu-bg-mid); border-radius: 3px; }
+																	.modal-content::-webkit-scrollbar-thumb { background: var(--uchu-border); border-radius: 3px; }
+																	.modal-content::-webkit-scrollbar-thumb:hover { background: var(--uchu-primary); }
+
+																	/* 背景の役職立ち絵 */
+																	.modal-background-image {
+																	position: absolute;
+																	bottom: 0;
+																	right: 0;
+																	width: 100%;
+																	height: 520px;
+																	background-size: auto 100%;
+																	background-position: bottom right;
+																	background-repeat: no-repeat;
+																	opacity: 0.18;
+																	pointer-events: none;
+																	z-index: 0;
+																	}
+
+																	/* 右上の出典ロゴ */
+																	.modal-from-logo {
+																	position: absolute;
+																	top: var(--space-lg);
+																	right: var(--space-lg);
+																	max-width: 130px;
+																	max-height: 64px;
+																	object-fit: contain;
+																	opacity: 0.7;
+																	z-index: 3;
+																	}
+
+																	.modal-header {
+																	display: flex;
+																	gap: var(--space-xl);
+																	margin-bottom: 0;
+																	align-items: flex-start;
+																	}
+
+																	.modal-icon {
+																	width: 128px;
+																	height: 128px;
+																	flex-shrink: 0;
+																	background: #111111;
+																	border: 1px solid var(--uchu-border);
+																	border-radius: var(--radius-lg);
+																	display: flex;
+																	align-items: center;
+																	justify-content: center;
+																	}
+
+																	.modal-icon img {
+																	max-width: 72%;
+																	max-height: 72%;
+																	}
+
+																	.modal-close-btn {
+																	background: transparent;
+																	border: 2px solid var(--uchu-text-primary);
+																	color: var(--uchu-text-primary);
+																	padding: var(--space-md) var(--space-2xl);
+																	border-radius: var(--radius-md);
+																	font-family: var(--font-heading);
+																	font-weight: 700;
+																	font-size: 0.9rem;
+																	letter-spacing: 0.5px;
+																	cursor: pointer;
+																	transition: background 0.2s ease, color 0.2s ease;
+																	display: inline-flex;
+																	align-items: center;
+																	gap: var(--space-sm);
+																	}
+
+																	.modal-close-btn:hover {
+																	background: var(--uchu-text-primary);
+																	color: var(--uchu-bg-light);
+																	}
+
+																	.modal-header-content {
+																	flex: 1;
+																	}
+
+																	.modal-title {
+																	font-family: var(--font-display);
+																	font-size: clamp(1.6rem, 3vw, 2.2rem);
+																	font-weight: 800;
+																	margin-bottom: var(--space-sm);
+																	/* color is set inline via JS (role color) */
+																	}
+
+																	.modal-english-name {
+																	font-size: 0.45em;
+																	color: var(--uchu-text-muted);
+																	font-weight: 400;
+																	margin-left: 0.4em;
+																	}
+
+																	.modal-intro {
+																	font-size: 1rem;
+																	color: var(--uchu-text-secondary);
+																	font-style: italic;
+																	margin-bottom: var(--space-md);
+																	}
+
+																	.modal-description {
+																	font-size: 0.975rem;
+																	color: var(--uchu-text-secondary);
+																	line-height: 1.85;
+																	margin-bottom: var(--space-xl);
+																	}
+
+																	.abilities-section {
+																	margin-bottom: var(--space-xl);
+																	}
+
+																	.section-title {
+																	font-family: var(--font-heading);
+																	font-size: 1.25rem;
+																	font-weight: 700;
+																	color: #6b7280;
+																	margin-bottom: var(--space-lg);
+																	display: flex;
+																	align-items: center;
+																	gap: var(--space-sm);
+																	text-transform: uppercase;
+																	letter-spacing: 1.5px;
+																	}
+																	/* 役職固有の名称など、大文字化したくない部分用 */
+																	.section-title .section-title-dynamic {
+																	text-transform: none;
+																	letter-spacing: normal;
+																	}
+
+																	.ability-item {
+																	background: rgba(244, 246, 250, 0.7);
+																	border: 1px solid rgba(226, 232, 240, 0.4);
+																	border-radius: var(--radius-md);
+																	padding: var(--space-lg);
+																	margin-bottom: var(--space-md);
+																	display: flex;
+																	gap: var(--space-lg);
+																	align-items: center;
+																	}
+
+																	.ability-button-container {
+																	flex-shrink: 0;
+																	}
+
+																	.ability-button {
+																	width: 80px;
+																	height: 80px;
+																	object-fit: contain;
+																	display: block;
+																	}
+
+																	.ability-content {
+																	flex: 1;
+																	}
+
+																	.ability-name {
+																	font-family: var(--font-heading);
+																	font-size: 0.975rem;
+																	font-weight: 700;
+																	color: var(--uchu-text-primary);
+																	margin-bottom: var(--space-sm);
+																	}
+
+																	.ability-description {
+																	color: var(--uchu-text-secondary);
+																	line-height: 1.65;
+																	font-size: 0.9rem;
+																	}
+
+																	[data-theme="dark"] .ability-item {
+																	background: rgba(22, 27, 34, 0.7);
+																	border-color: rgba(48, 54, 61, 0.5);
+																	}
+
+																	/* ------------------------------------------------
+																	Options Section
+																	------------------------------------------------ */
+																	.options-section {
+																	margin-bottom: var(--space-xl);
+																	}
+
+																	.option-item {
+																	display: flex;
+																	align-items: flex-start;
+																	gap: var(--space-md);
+																	padding: var(--space-sm) var(--space-lg);
+																	border-left: 2px solid var(--uchu-border);
+																	margin-bottom: 2px;
+																	transition: border-color 0.15s ease;
+																	}
+
+																	.option-item:hover {
+																	border-left-color: var(--uchu-text-primary);
+																	}
+
+
+
+
+																	.option-content {
+																	flex: 1;
+																	}
+
+																	.option-name {
+																	font-family: var(--font-heading);
+																	font-size: 0.9rem;
+																	font-weight: 700;
+																	color: var(--uchu-text-primary);
+																	}
+
+																	.option-description {
+																	font-size: 0.82rem;
+																	color: var(--uchu-text-muted);
+																	margin-top: 2px;
+																	line-height: 1.55;
+																	}
+
+																	.option-sub-list {
+																	margin-top: var(--space-sm);
+																	display: flex;
+																	flex-direction: column;
+																	gap: 2px;
+																	}
+
+																	.option-sub-item {
+																	display: flex;
+																	align-items: flex-start;
+																	gap: 4px;
+																	padding-left: var(--space-sm);
+																	}
+
+																	.option-sub-arrow {
+																	color: var(--uchu-text-muted);
+																	font-size: 0.8rem;
+																	flex-shrink: 0;
+																	margin-top: 2px;
+																	}
+
+
+																	.option-sub-name {
+																	font-size: 0.85rem;
+																	font-weight: 600;
+																	color: var(--uchu-text-secondary);
+																	}
+
+																	.option-sub-description {
+																	font-size: 0.78rem;
+																	color: var(--uchu-text-muted);
+																	margin-top: 1px;
+																	line-height: 1.5;
+																	}
+
+																	/* ------------------------------------------------
+																	Secret Modal body
+																	------------------------------------------------ */
+																	.secret-modal-body {
+																	display: flex;
+																	gap: 2rem;
+																	align-items: center;
+																	}
+
+																	.secret-modal-thumbnail {
+																	flex-shrink: 0;
+																	display: flex;
+																	justify-content: center;
+																	}
+
+																	.secret-modal-text {
+																	flex: 1;
+																	text-align: center;
+																	}
+
+																	/* ------------------------------------------------
+																	Responsive
+																	------------------------------------------------ */
+																	@media (max-width: 1024px) and (min-width: 769px) {
+																	.modal-icon { width: 108px; height: 108px; }
+																	.modal-from-logo { max-width: 110px; max-height: 54px; }
+																	}
+
+																	@media (max-width: 768px) {
+																	.roles-grid {
+																	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+																	gap: 0;
+																	}
+
+																	.modal-content {
+																	padding: var(--space-xl) var(--space-lg);
+																	margin: 0;
+																	max-height: 100vh;
+																	border-radius: 0;
+																	}
+
+																	.modal-background-image {
+																	width: 100%;
+																	height: 320px;
+																	background-position: bottom center;
+																	bottom: 0; left: 0; right: 0;
+																	}
+
+																	.modal-header {
+																	flex-direction: row;
+																	gap: var(--space-md);
+																	margin-bottom: var(--space-sm);
+																	align-items: flex-start;
+																	}
+
+																	.modal-icon { width: 76px; height: 76px; flex-shrink: 0; }
+
+																	.modal-from-logo {
+																	position: static;
+																	margin: 0 0 var(--space-sm) auto;
+																	max-width: 90px; max-height: 46px;
+																	display: block;
+																	}
+
+																	.role-badges {
+																	justify-content: flex-start;
+																	margin-top: var(--space-sm);
+																	margin-bottom: 0;
+																	}
+
+																	.modal-title  { font-size: 1.25rem; margin-bottom: 0.1em; }
+																	.modal-intro  { font-size: 0.9rem; margin-bottom: 0.1em; }
+
+																	.modal-description {
+																	margin-top: var(--space-xl);
+																	}
+
+																	.modal-ja-name {
+																	display: block;
+																	white-space: nowrap;
+																	transform-origin: left center;
+																	}
+
+																	.modal-english-name {
+																	display: block;
+																	margin-left: 0;
+																	margin-top: 0.25em;
+																	font-size: 0.6em;
+																	}
+
+																	.ability-name {
+																	display: block;
+																	margin-bottom: var(--space-xs);
+																	}
+
+																	.ability-description {
+																	display: block;
+																	}
+
+																	.ability-item {
+																	flex-direction: column;
+																	gap: var(--space-md);
+																	}
+
+																	.secret-modal-body {
+																	flex-direction: column;
+																	align-items: center;
+																	}
+
+																	.secret-modal-thumbnail { margin-bottom: var(--space-lg); }
+																	}
+																</style>
+															</head>
+	<body>
+		<!-- Header -->
+		<div id="header"></div>
+
+		<!-- Hero Section -->
+		<section class="uchu-section">
+			<div class="uchu-section-header">
+				<h1 class="uchu-section-title">
+					<i class="fas fa-users"></i>
+					<span data-i18n="roles.section_title">ROLES</span>
+				</h1>
+				<p class="uchu-section-subtitle" data-i18n="roles.section_subtitle">
+					クルーメイト、インポスター、ニュートラルなど全役職を網羅
+				</p>
+			</div>
+
+			<!-- Search and Filters -->
+			<div class="search-filter-section">
+				<div class="search-box">
+					<i class="fas fa-search search-icon"></i>
+					<input type="text" class="search-input" id="searchInput" placeholder="役職名で検索..." data-i18n-placeholder="roles.search_placeholder">
             </div>
 
-            <div class="filter-section">
-                <div class="filter-label">
-                    <i class="fas fa-users"></i> <span data-i18n="roles.filter_team_label">陣営フィルター</span>
-                </div>
-                <div class="filter-buttons">
-                    <button class="filter-btn team-btn active" data-team="all" data-i18n="roles.filter_all">すべて</button>
-                    <button class="filter-btn team-btn" data-team="クルーメイト" data-i18n="roles.filter_crew">クルーメイト</button>
-                    <button class="filter-btn team-btn" data-team="インポスター" data-i18n="roles.filter_impostor">インポスター</button>
-                    <button class="filter-btn team-btn" data-team="ニュートラル" data-i18n="roles.filter_neutral">ニュートラル</button>
-                    <button class="filter-btn team-btn" data-team="モディファイア" data-i18n="roles.filter_modifier">モディファイア</button>
-                    <button class="filter-btn team-btn" data-team="ゴースト" data-i18n="roles.filter_ghost">ゴースト</button>
-                    <button class="filter-btn team-btn" data-team="パーク" data-i18n="roles.filter_perk">パーク</button>
-                </div>
-            </div>
+				<div class="filter-section">
+					<div class="filter-label">
+						<i class="fas fa-users"></i>
+						<span data-i18n="roles.filter_team_label">陣営フィルター</span>
+					</div>
+					<div class="filter-buttons">
+						<button class="filter-btn team-btn active" data-team="all" data-i18n="roles.filter_all">すべて</button>
+						<button class="filter-btn team-btn" data-team="クルーメイト" data-i18n="roles.filter_crew">クルーメイト</button>
+						<button class="filter-btn team-btn" data-team="インポスター" data-i18n="roles.filter_impostor">インポスター</button>
+						<button class="filter-btn team-btn" data-team="ニュートラル" data-i18n="roles.filter_neutral">ニュートラル</button>
+						<button class="filter-btn team-btn" data-team="モディファイア" data-i18n="roles.filter_modifier">モディファイア</button>
+						<button class="filter-btn team-btn" data-team="ゴースト" data-i18n="roles.filter_ghost">ゴースト</button>
+						<button class="filter-btn team-btn" data-team="パーク" data-i18n="roles.filter_perk">パーク</button>
+					</div>
+				</div>
 
-            <div class="filter-section">
-                <div class="filter-label">
-                    <i class="fas fa-book"></i> <span data-i18n="roles.filter_from_label">出典元フィルター</span>
-                </div>
-                <div class="filter-buttons" id="fromContainer">
-                    <!-- 出典フィルターはJSで生成 -->
-                </div>
-            </div>
-            <div class="roles-count-badge"><span data-i18n="roles.count_prefix">表示中:</span> <span id="rolesCountDisplay">0</span> <span data-i18n="roles.count_suffix">件</span></div>
-        </div>
+				<div class="filter-section">
+					<div class="filter-label">
+						<i class="fas fa-book"></i>
+						<span data-i18n="roles.filter_from_label">出典元フィルター</span>
+					</div>
+					<div class="filter-buttons" id="fromContainer">
+						<!-- 出典フィルターはJSで生成 -->
+					</div>
+				</div>
+				<div class="roles-count-badge">
+					<span data-i18n="roles.count_prefix">表示中:</span>
+					<span id="rolesCountDisplay">0</span>
+					<span data-i18n="roles.count_suffix">件</span>
+				</div>
+			</div>
 
-        <!-- Roles Grid -->
-        <div class="roles-grid" id="rolesContainer">
-            <!-- 役職カードはJavaScriptで動的に生成 -->
-        </div>
+			<!-- Roles Grid -->
+			<div class="roles-grid" id="rolesContainer">
+				<!-- 役職カードはJavaScriptで動的に生成 -->
+			</div>
 
-        <div class="no-results" id="noResults" style="display: none;">
-            <i class="fas fa-search-minus"></i>
-            <p data-i18n="roles.no_results">該当する役職が見つかりませんでした</p>
-        </div>
-    </section>
+			<div class="no-results" id="noResults" style="display: none;">
+				<i class="fas fa-search-minus"></i>
+				<p data-i18n="roles.no_results">該当する役職が見つかりませんでした</p>
+			</div>
+		</section>
 
-    <!-- Role Modal -->
-    <div class="role-modal" id="roleModal">
-        <div class="modal-content" id="modalContent">
-            <!-- モーダル内容はJavaScriptで動的に生成 -->
-        </div>
-    </div>
+		<!-- Role Modal -->
+		<div class="role-modal" id="roleModal">
+			<div class="modal-content" id="modalContent">
+				<!-- モーダル内容はJavaScriptで動的に生成 -->
+			</div>
+		</div>
 
-    <!-- Porting Guidelines -->
-    <section class="uchu-section" style="padding-top:0;">
-        <div style="border-top:1px solid var(--uchu-border);">
-            <button id="guidelineToggle" onclick="toggleGuideline()" style="display:flex;align-items:center;gap:0.6em;width:100%;background:none;border:none;padding:var(--space-lg) 0;cursor:pointer;color:var(--uchu-text-muted);font-size:0.85rem;text-align:left;">
-                <span id="guidelineChevron" style="display:inline-block;transition:transform 0.25s ease;font-size:0.7rem;">▶</span>
-                <span data-i18n="roles.guideline_toggle">移植・二次利用に関するガイドライン</span>
-            </button>
-            <div id="guidelineBody" style="overflow:hidden;max-height:0;transition:max-height 0.3s ease;display:flex;flex-direction:column;gap:var(--space-xl);color:var(--uchu-text-secondary);font-size:0.9rem;line-height:1.75;padding:0;">
+		<!-- Porting Guidelines -->
+		<section class="uchu-section" style="padding-top:0;">
+			<div style="border-top:1px solid var(--uchu-border);">
+				<button id="guidelineToggle" onclick="toggleGuideline()" style="display:flex;align-items:center;gap:0.6em;width:100%;background:none;border:none;padding:var(--space-lg) 0;cursor:pointer;color:var(--uchu-text-muted);font-size:0.85rem;text-align:left;">
+					<span id="guidelineChevron" style="display:inline-block;transition:transform 0.25s ease;font-size:0.7rem;">▶</span>
+					<span data-i18n="roles.guideline_toggle">移植・二次利用に関するガイドライン</span>
+				</button>
+				<div id="guidelineBody" style="overflow:hidden;max-height:0;transition:max-height 0.3s ease;display:flex;flex-direction:column;gap:var(--space-xl);color:var(--uchu-text-secondary);font-size:0.9rem;line-height:1.75;padding:0;">
 
-                <div>
-                    <p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_1_title">1. 役職アイディアおよび仕様について</p>
-                    <p data-i18n-html="roles.guideline_1_body_html">本アドオンのオリジナル役職(モディファイアを含む。以下同じ。)及びオリジナル機能を他MODに移植していただくことは可能ですが、その際は以下の条件が適用されます。<br>・移植先のMODの配布ページ・README等の、利用者が確認できる場所に、本アドオンの名称(UchuAddon)、本アドオンをTeamUchuAddonが制作した旨、<br>　本アドオンのGitHubのリンク(https://github.com/TeamUchuaddon/UchuAddon) 並びに本アドオンから移植したオリジナル役職及びオリジナル機能の名称を、クレジットとして記載する必要があります。<br>・移植先のMODに移植した本アドオンのオリジナル役職及びオリジナル機能には、移植後も本ガイドラインが適用されます。<br>　MODの制作者は、上記のクレジットと併せて、移植した部分に本ガイドラインが適用される旨を記載する必要があります。また、移植先のMODから更に他MODへ移植する場合も、本ガイドラインに従う必要があります。<br>・本アドオンのオリジナル役職及びパークについては、それぞれの総数の30%以上に当たる数を他MODへ移植することはできません。<br>　また、本アドオンから移植した役職数が移植先のMODの移植後の役職数の過半数となる場合も移植することはできません。<br>・その他、本アドオンに重大な悪影響を及ぼし、公序良俗に反し、又は意図的に本ガイドラインの制限を回避していると判断した場合、TeamUchuAddonは移植等の許可を取り消す権利を留保します。<br>・ただし、上記の規定にかかわらず、本アドオンのオリジナル役職をNebula on the Shipのアドオンに移植することは禁止します(役職以外のオリジナル機能等は移植していただいても構いませんが、トラブル防止のため出典元の記載を必須とします)。<br>・【注意】 他MOD由来の役職については本項は適用されません。詳細は「4. 他MOD由来の役職等について」をご確認ください。</p>
-                </div>
+					<div>
+						<p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_1_title">1. 役職アイディアおよび仕様について</p>
+						<p data-i18n-html="roles.guideline_1_body_html">
+							本アドオンのオリジナル役職(モディファイアを含む。以下同じ。)及びオリジナル機能を他MODに移植していただくことは可能ですが、その際は以下の条件が適用されます。<br>
+								・移植先のMODの配布ページ・README等の、利用者が確認できる場所に、本アドオンの名称(UchuAddon)、本アドオンをTeamUchuAddonが制作した旨、<br>
+									本アドオンのGitHubのリンク(https://github.com/TeamUchuaddon/UchuAddon) 並びに本アドオンから移植したオリジナル役職及びオリジナル機能の名称を、クレジットとして記載する必要があります。<br>
+										・移植先のMODに移植した本アドオンのオリジナル役職及びオリジナル機能には、移植後も本ガイドラインが適用されます。<br>
+											MODの制作者は、上記のクレジットと併せて、移植した部分に本ガイドラインが適用される旨を記載する必要があります。また、移植先のMODから更に他MODへ移植する場合も、本ガイドラインに従う必要があります。<br>
+												・本アドオンのオリジナル役職及びパークについては、それぞれの総数の30%以上に当たる数を他MODへ移植することはできません。<br>
+													また、本アドオンから移植した役職数が移植先のMODの移植後の役職数の過半数となる場合も移植することはできません。<br>
+														・その他、本アドオンに重大な悪影響を及ぼし、公序良俗に反し、又は意図的に本ガイドラインの制限を回避していると判断した場合、TeamUchuAddonは移植等の許可を取り消す権利を留保します。<br>
+															・ただし、上記の規定にかかわらず、本アドオンのオリジナル役職をNebula on the Shipのアドオンに移植することは禁止します(役職以外のオリジナル機能等は移植していただいても構いませんが、トラブル防止のため出典元の記載を必須とします)。<br>・【注意】 他MOD由来の役職については本項は適用されません。詳細は「4. 他MOD由来の役職等について」をご確認ください。</p>
+					</div>
 
-                <div>
-                    <p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_2_title">2. 独自リソースの利用禁止</p>
-                    <p data-i18n-html="roles.guideline_2_body_html"><span style="font-weight:600;">禁止事項：</span>アドオン内に含まれるボタンイラスト、画像、エフェクト、テクスチャ等の各種リソースを、そのまま（あるいは改変して）抜き出し、他MODやプロジェクトへ移植・利用することは一切禁止いたします。</p>
-                </div>
+					<div>
+						<p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_2_title">2. 独自リソースの利用禁止</p>
+						<p data-i18n-html="roles.guideline_2_body_html">
+							<span style="font-weight:600;">禁止事項：</span>アドオン内に含まれるボタンイラスト、画像、エフェクト、テクスチャ等の各種リソースを、そのまま（あるいは改変して）抜き出し、他MODやプロジェクトへ移植・利用することは一切禁止いたします。
+						</p>
+					</div>
 
-                <div style="padding-bottom:var(--space-2xl);">
-                    <p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_3_title">3. 他MOD由来の役職について</p>
-                    <p data-i18n-html="roles.guideline_3_body_html"><span style="font-weight:600;">遵守事項：</span>本アドオンに実装されている他MOD由来の役職に関しては、それぞれの元MODが定める規約およびガイドラインに従ってください。</p>
-                    <p style="margin-top:0.5em;" data-i18n-html="roles.guideline_3_disclaimer_html"><span style="font-weight:600;">免責事項：</span>他MODの役職移植に関するトラブルや権利侵害について、本アドオン制作側は一切の責任を負いません。</p>
-                </div>
+					<div style="padding-bottom:var(--space-2xl);">
+						<p style="font-weight:700;color:var(--uchu-text-primary);margin-bottom:0.4em;" data-i18n="roles.guideline_3_title">3. 他MOD由来の役職について</p>
+						<p data-i18n-html="roles.guideline_3_body_html">
+							<span style="font-weight:600;">遵守事項：</span>本アドオンに実装されている他MOD由来の役職に関しては、それぞれの元MODが定める規約およびガイドラインに従ってください。
+						</p>
+						<p style="margin-top:0.5em;" data-i18n-html="roles.guideline_3_disclaimer_html">
+							<span style="font-weight:600;">免責事項：</span>他MODの役職移植に関するトラブルや権利侵害について、本アドオン制作側は一切の責任を負いません。
+						</p>
+					</div>
 
-            </div>
-        </div>
-        <script>
-            let guidelineOpen = false;
-            function toggleGuideline() {
-                const body = document.getElementById('guidelineBody');
-                const chevron = document.getElementById('guidelineChevron');
-                guidelineOpen = !guidelineOpen;
-                if (guidelineOpen) {
-                    body.style.maxHeight = body.scrollHeight + 'px';
-                    chevron.style.transform = 'rotate(90deg)';
-                } else {
-                    body.style.maxHeight = '0';
-                    chevron.style.transform = '';
-                }
-            }
-        </script>
-    </section>
+				</div>
+			</div>
+			<script>
+				let guidelineOpen = false;
+				function toggleGuideline() {
+				const body = document.getElementById('guidelineBody');
+				const chevron = document.getElementById('guidelineChevron');
+				guidelineOpen = !guidelineOpen;
+				if (guidelineOpen) {
+				body.style.maxHeight = body.scrollHeight + 'px';
+				chevron.style.transform = 'rotate(90deg)';
+				} else {
+				body.style.maxHeight = '0';
+				chevron.style.transform = '';
+				}
+				}
+			</script>
+		</section>
 
-    <!-- Footer -->
-    <div id="footer"></div>
+		<!-- Footer -->
+		<div id="footer"></div>
 
-    <script src="roleMain.js"></script>
-    <script>
-        // ---- Role card entrance animation (top → bottom, in DOM order) ----
-        let animTimer = null;
+		<script src="roleMain.js"></script>
+		<script>
+			// ---- Role card entrance animation (top → bottom, in DOM order) ----
+			let animTimer = null;
 
-        function animateRoleCards() {
-            // 前回のタイマーをリセット
-            if (animTimer !== null) {
-                clearTimeout(animTimer);
-                animTimer = null;
-            }
-            const cards = document.querySelectorAll('.role-card');
-            cards.forEach((card, i) => {
-                card.classList.remove('card-visible');
-                card.style.transitionDelay = '0ms';
-                // DOM順に 30ms ずつずらして表示
-                setTimeout(() => {
-                    card.classList.add('card-visible');
-                }, i * 30);
-            });
-        }
+			function animateRoleCards() {
+			// 前回のタイマーをリセット
+			if (animTimer !== null) {
+			clearTimeout(animTimer);
+			animTimer = null;
+			}
+			const cards = document.querySelectorAll('.role-card');
+			cards.forEach((card, i) => {
+			card.classList.remove('card-visible');
+			card.style.transitionDelay = '0ms';
+			// DOM順に 30ms ずつずらして表示
+			setTimeout(() => {
+			card.classList.add('card-visible');
+			}, i * 30);
+			});
+			}
 
-        new MutationObserver(() => {
-            animateRoleCards();
-        }).observe(
-            document.getElementById('rolesContainer'),
-            { childList: true }
-        );
-    </script>
-    <script>
-        // Load header and footer
-        fetch('../components/header.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('header').innerHTML = data;
-            });
+			new MutationObserver(() => {
+			animateRoleCards();
+			}).observe(
+			document.getElementById('rolesContainer'),
+			{ childList: true }
+			);
+		</script>
+		<script>
+			// Load header and footer
+			fetch('../components/header.html')
+			.then(response => response.text())
+			.then(data => {
+			document.getElementById('header').innerHTML = data;
+			});
 
-        fetch('../components/footer.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('footer').innerHTML = data;
-            });
+			fetch('../components/footer.html')
+			.then(response => response.text())
+			.then(data => {
+			document.getElementById('footer').innerHTML = data;
+			});
 
-        // 現在開いている役職を保持(言語切替時の再描画用)
-        window.__currentOpenedRole = null;
+			// 現在開いている役職を保持(言語切替時の再描画用)
+			window.__currentOpenedRole = null;
 
-        // 言語切り替え時にフィルターとカード、モーダルを再レンダリング
-        document.addEventListener('click', function(e) {
-            if (e.target.closest && e.target.closest('.lang-switch-btn')) {
-                setTimeout(function() {
-                    if (typeof renderFromFilters === 'function') renderFromFilters();
-                    if (typeof filterAndRender === 'function') filterAndRender();
-                    // モーダルが開いていれば再描画
-                    var modalEl = document.getElementById('roleModal');
-                    if (modalEl && modalEl.classList.contains('active') && window.__currentOpenedRole) {
-                        showRoleDetails(window.__currentOpenedRole);
-                    }
-                }, 50);
-            }
-        });
+			// 言語切り替え時にフィルターとカード、モーダルを再レンダリング
+			document.addEventListener('click', function(e) {
+			if (e.target.closest && e.target.closest('.lang-switch-btn')) {
+			setTimeout(function() {
+			if (typeof renderFromFilters === 'function') renderFromFilters();
+			if (typeof filterAndRender === 'function') filterAndRender();
+			// モーダルが開いていれば再描画
+			var modalEl = document.getElementById('roleModal');
+			if (modalEl && modalEl.classList.contains('active') && window.__currentOpenedRole) {
+			showRoleDetails(window.__currentOpenedRole);
+			}
+			}, 50);
+			}
+			});
 
-        // i18n ヘルパー(i18n.js未読の時はja文字列をフォールバック)
-        function __t(key, ja) {
-            if (window.UchuI18n && typeof window.UchuI18n.t === 'function') {
-                var v = window.UchuI18n.t(key);
-                if (v != null) return v;
-            }
-            return ja;
-        }
+			// i18n ヘルパー(i18n.js未読の時はja文字列をフォールバック)
+			function __t(key, ja) {
+			if (window.UchuI18n && typeof window.UchuI18n.t === 'function') {
+			var v = window.UchuI18n.t(key);
+			if (v != null) return v;
+			}
+			return ja;
+			}
 
-        // \n を <br> に変換してHTML改行を有効化
-        function formatText(text) {
-            if (!text) return '';
-            return String(text).replace(/\n/g, '<br>');
-        }
+			// \n を <br>
+				に変換してHTML改行を有効化
+				function formatText(text) {
+				if (!text) return '';
+				return String(text).replace(/\n/g, '<br>
+					');
+					}
 
-        // Override showRoleDetails to use new modal
-        function showRoleDetails(role) {
-            const modal = document.getElementById('roleModal');
-            const content = document.getElementById('modalContent');
+					// Override showRoleDetails to use new modal
+					function showRoleDetails(role) {
+					const modal = document.getElementById('roleModal');
+					const content = document.getElementById('modalContent');
 
-            // 言語切替時の再描画用に現在開いている役職を記録
-            window.__currentOpenedRole = role;
+					// 言語切替時の再描画用に現在開いている役職を記録
+					window.__currentOpenedRole = role;
 
-            // ★シークレット役職の判定を追加
-            const isSecret = role._isSecret === true ||
-                             role.team === 'SECRET' ||
-                             role.team === 'シークレット' ||
-                             (role.search_keywords && Array.isArray(role.search_keywords) && role.search_keywords.length > 0);
+					// ★シークレット役職の判定を追加
+					const isSecret = role._isSecret === true ||
+					role.team === 'SECRET' ||
+					role.team === 'シークレット' ||
+					(role.search_keywords && Array.isArray(role.search_keywords) && role.search_keywords.length > 0);
 
-            if (isSecret) {
-                showSecretModal(role);
-                return;
-            }
+					if (isSecret) {
+					showSecretModal(role);
+					return;
+					}
 
-            const roleColor = role.color ? `rgb(${role.color})` : 'rgb(74, 144, 226)';
+					const roleColor = role.color ? `rgb(${role.color})` : 'rgb(74, 144, 226)';
 
-            // 背景画像（役職立ち絵）
-            const characterPath = role.illust ? `../resource/roleimage/${role.illust}` : '';
+					// 背景画像（役職立ち絵）
+					const characterPath = role.illust ? `../resource/roleimage/${role.illust}` : '';
 
-            // 出典ロゴ（TORGMはTORのロゴを流用）
-            const fromLogoCode = role.from === 'TORGM' ? 'TOR' : role.from;
-            const fromLogoPath = fromLogoCode ? `../resource/from/${fromLogoCode}.png` : '';
+					// 出典ロゴ（TORGMはTORのロゴを流用）
+					const fromLogoCode = role.from === 'TORGM' ? 'TOR' : role.from;
+					const fromLogoPath = fromLogoCode ? `../resource/from/${fromLogoCode}.png` : '';
 
-            let galleryHTML = '';
-            if (role.gallery && role.gallery.length > 0) {
-                const galleryImages = role.gallery.map(img => `
-                    <img src="../resource/rolepicture/${img}"
+					let galleryHTML = '';
+					if (role.gallery && role.gallery.length > 0) {
+					const galleryImages = role.gallery.map(img => `
+					<img src="../resource/rolepicture/${img}"
                          alt="使用イメージ"
                          class="gallery-image"
                          onerror="this.style.display='none'">
-                `).join('');
-                galleryHTML = `
-                    <div class="gallery-section">
-                        <h3 class="section-title">
-                            <i class="fas fa-images"></i> ${__t('roles.modal_gallery', '使用イメージ画像')}
-                        </h3>
-                        <div class="gallery-grid">
-                            ${galleryImages}
+						`).join('');
+						galleryHTML = `
+						<div class="gallery-section">
+							<h3 class="section-title">
+								<i class="fas fa-images"></i> ${__t('roles.modal_gallery', '使用イメージ画像')}
+							</h3>
+							<div class="gallery-grid">
+								${galleryImages}
+							</div>
+						</div>
+						`;
+						}
+
+						let optionsHTML = '';
+						if (role.options && role.options.length > 0) {
+						const __pick = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
+						const optionItems = role.options.map(opt => {
+						const optName = __pick(opt.name);
+						const optDesc = __pick(opt.description);
+						const subHTML = (opt.options && opt.options.length > 0)
+						? `<div class="option-sub-list">
+							${opt.options.map(sub => {
+							const subName = __pick(sub.name);
+							const subDesc = __pick(sub.description);
+							return `
+							<div class="option-sub-item">
+								<span class="option-sub-arrow">└</span>
+								<div class="option-sub-content">
+									<div class="option-sub-name">${subName}</div>
+									${subDesc ? `<div class="option-sub-description">${formatText(subDesc)}</div>` : ''}
+								</div>
+							</div>`;
+							}).join('')}
+						</div>`
+						: '';
+						return `
+						<div class="option-item">
+							<div class="option-content">
+								<div class="option-name">${optName}</div>
+								${optDesc ? `<div class="option-description">${formatText(optDesc)}</div>` : ''}
+								${subHTML}
+							</div>
+						</div>`;
+						}).join('');
+						optionsHTML = `
+						<div class="options-section">
+							<h3 class="section-title">
+								<i class="fas fa-cog"></i> ${__t('roles.modal_options', '設定')}
+							</h3>
+							${optionItems}
+						</div>
+						`;
+						}
+
+						let abilitiesHTML = '';
+						if (role.abilities && role.abilities.length > 0) {
+						const __pickA = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
+						const abilitiesItems = role.abilities.map(ability => {
+						const abName = __pickA(ability.name);
+						const abDesc = __pickA(ability.description);
+						return `
+						<div class="ability-item">
+							<div class="ability-button-container">
+								<img src="../resource/rolebutton/${ability.button}"
+									 alt="${abName}"
+									 class="ability-button"
+									 onerror="this.src='../resource/roleimage/NoImage.png'">
+								</div>
+							<div class="ability-content">
+								<div class="ability-name">${abName}</div>
+								<div class="ability-description">${formatText(abDesc)}</div>
+							</div>
+						</div>
+						`;
+						}).join('');
+
+						// abilities_title があれば「固有能力 〇〇」、なければ「固有能力」
+						// 固定ラベル(__abilities)は uppercase、役職固有名(__abilitiesTitleLocal)は元表記のまま
+						const __abilities = __t('roles.modal_abilities', '固有能力');
+						const __abilitiesTitleLocal = __pickA(role.abilities_title);
+						const abilitiesSectionTitle = __abilitiesTitleLocal
+						? `${__abilities} <span class="section-title-dynamic">${__abilitiesTitleLocal}</span>`
+						: __abilities;
+
+						abilitiesHTML = `
+						<div class="abilities-section">
+							<h3 class="section-title">
+								<i class="fas fa-bolt"></i> ${abilitiesSectionTitle}
+							</h3>
+							${abilitiesItems}
+						</div>
+						`;
+						}
+
+						const teamClass = role.team === 'クルーメイト' ? 'crew' :
+						role.team === 'インポスター' ? 'impostor' :
+						role.team === 'ニュートラル' ? 'neutral' :
+						role.team === 'モディファイア' ? 'modifier' :
+						role.team === 'パーク' ? 'perk' : 'ghost';
+
+						const __pickM = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
+						const __modalNameJa = (typeof role.name === 'object' && role.name !== null) ? (role.name.ja || '') : (role.name || '');
+						const __modalIntro = __pickM(role.intro);
+						const __modalDescription = __pickM(role.description);
+						const __modalTips = __pickM(role.tips);
+
+						content.innerHTML = `
+						${characterPath ? `<div class="modal-background-image" style="background-image: url('${characterPath}');"></div>` : ''}
+						${fromLogoPath ? `<img src="${fromLogoPath}" alt="出典" class="modal-from-logo" onerror="this.style.display='none'">
+							` : ''}
+
+							<div class="modal-header" style="position: relative; z-index: 2;">
+								<div class="modal-icon">
+									<img id="modal-detail-icon" src="" alt="${__modalNameJa}" style="display:none;">
+                    </div>
+								<div class="modal-header-content">
+									<h2 class="modal-title" style="color: var(--uchu-text-primary);">
+										${(()=>{
+										const isEn = (window.UchuI18n && window.UchuI18n.lang) === 'en';
+										let primary, secondary;
+										if (typeof role.name === 'object' && role.name !== null) {
+										primary   = isEn ? (role.name.en || role.name.ja) : role.name.ja;
+										secondary = isEn ? role.name.ja : (role.name.en || role.english_name);
+										} else {
+										primary   = (isEn && role.english_name) ? role.english_name : role.name;
+										secondary = (isEn && role.english_name) ? role.name : role.english_name;
+										}
+										return `<span class="modal-ja-name">${primary}</span>${secondary && secondary !== primary ? `<span class="modal-english-name">/ ${secondary}</span>` : ''}`;
+										})()}
+									</h2>
+									${__modalIntro ? `<div class="modal-intro">${__modalIntro}</div>` : ''}
+								</div>
+							</div>
+
+							<div class="role-badges" style="position: relative; z-index: 2;">
+								<span class="role-badge badge-${teamClass}">
+									${(()=>{
+									const TEAM_EN = {'クルーメイト':'Crewmate','インポスター':'Impostor','ニュートラル':'Neutral','モディファイア':'Modifier','ゴースト':'Ghost','パーク':'Perk'};
+									const isEn = (window.UchuI18n && window.UchuI18n.lang) === 'en';
+									return isEn ? (TEAM_EN[role.team] || role.team) : role.team;
+									})()}
+								</span>
+								${role.from ? `<span class="role-badge" style="background: rgba(74, 144, 226, 0.2); color: var(--uchu-accent); border-color: var(--uchu-accent);">${(typeof FROM_SOURCES !== 'undefined' ? FROM_SOURCES.find(s => s.code === role.from)?.name : null) || role.from}</span>` : ''}
+							</div>
+
+							<div class="modal-description" style="position: relative; z-index: 2;">${formatText(__modalDescription)}</div>
+
+							<div style="position: relative; z-index: 2;">
+								${abilitiesHTML}
+
+								${optionsHTML}
+
+								${__modalTips ? `
+								<div class="abilities-section">
+									<h3 class="section-title">
+										<i class="fas fa-lightbulb"></i> ${__t('roles.modal_tips', '豆知識')}
+									</h3>
+									<div style="color: var(--uchu-text-secondary); line-height: 1.8; font-size: 1rem;">
+										${formatText(__modalTips)}
+									</div>
+								</div>
+								` : ''}
+
+								${galleryHTML}
+							</div>
+
+							<div style="text-align: center; margin-top: var(--space-2xl); position: relative; z-index: 2;">
+								<button class="modal-close-btn" onclick="closeModal()">
+									<i class="fas fa-times"></i> ${__t('roles.modal_close', '閉じる')}
+								</button>
+							</div>
+							`;
+
+							// モーダル内アイコンも roleMain.js の解決ロジックを利用
+							const modalIconElement = document.getElementById('modal-detail-icon');
+							if (typeof applyRoleIcon === 'function') {
+							applyRoleIcon(modalIconElement, role);
+							} else if (typeof recolorIcon === 'function') {
+							recolorIcon('../resource/roleicon/Crewmate.png', role.color, (recoloredDataURL) => {
+							if (recoloredDataURL) {
+							modalIconElement.src = recoloredDataURL;
+							modalIconElement.style.display = 'block';
+							}
+							});
+							}
+
+							modal.classList.add('active');
+							document.body.style.overflow = 'hidden';
+
+							// モーダルタイトルの長体処理（スマホ幅でオーバーフロー時）
+							requestAnimationFrame(() => {
+							const jaNameEl = content.querySelector('.modal-ja-name');
+							if (!jaNameEl) return;
+							jaNameEl.style.transform = '';
+							jaNameEl.style.fontSize = '';
+							const parentW = jaNameEl.parentElement.clientWidth;
+							const textW = jaNameEl.scrollWidth;
+							if (textW > parentW && textW > 0) {
+							const ratio = parentW / textW;
+							const basePx = parseFloat(getComputedStyle(jaNameEl).fontSize);
+							if (ratio >= 0.7) {
+							jaNameEl.style.transform = `scaleX(${ratio})`;
+							} else {
+							const targetPx = Math.max(basePx * 0.65, basePx * ratio / 0.7);
+							jaNameEl.style.fontSize = `${targetPx}px`;
+							const newTextW = jaNameEl.scrollWidth;
+							if (newTextW > parentW && newTextW > 0) {
+							jaNameEl.style.transform = `scaleX(${parentW / newTextW})`;
+							}
+							}
+							}
+							});
+							}
+
+							// ★シークレット役職用モーダル表示関数を追加
+							function showSecretModal(role) {
+
+							const modal = document.getElementById('roleModal');
+							const content = document.getElementById('modalContent');
+
+							const roleColor = role.color ? `rgb(${role.color})` : 'rgb(138, 43, 226)';
+							const iconPath = getRoleIconPath(role);
+							const thumbnailPath = role.thumbnail ? `../resource/rolepicture/${role.thumbnail}` : '';
+
+							// ボタンHTML生成
+							let buttonHTML = '';
+							if (role.button && role.button.url) {
+							buttonHTML = `
+							<div style="margin-top: 1.5rem;">
+								<a href="${role.button.url}"
+								   target="_blank"
+								   class="modal-close-btn"
+								   style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+									<i class="fas fa-external-link-alt"></i> ${role.button.text || __t('roles.modal_open_link', 'リンクを開く')}
+								</a>
+							</div>
+							`;
+							}
+
+							content.innerHTML = `
+							<div style="padding: 1rem;">
+								<!-- ヘッダー部分 -->
+								<div class="modal-header" style="position: relative; z-index: 2; margin-bottom: var(--space-xl); align-items: center;">
+									<div class="modal-icon">
+										<img id="secret-modal-icon" src="" alt="Secret" style="display:none;">
                         </div>
-                    </div>
-                `;
-            }
+									<div class="modal-header-content">
+										<h2 class="modal-title" style="color: var(--uchu-text-primary);">
+											<span class="modal-ja-name">${role.name}</span>
+										</h2>
+									</div>
+								</div>
 
-            let optionsHTML = '';
-            if (role.options && role.options.length > 0) {
-                const __pick = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
-                const optionItems = role.options.map(opt => {
-                    const optName = __pick(opt.name);
-                    const optDesc = __pick(opt.description);
-                    const subHTML = (opt.options && opt.options.length > 0)
-                        ? `<div class="option-sub-list">${opt.options.map(sub => {
-                            const subName = __pick(sub.name);
-                            const subDesc = __pick(sub.description);
-                            return `
-                            <div class="option-sub-item">
-                                <span class="option-sub-arrow">└</span>
-                                <div class="option-sub-content">
-                                    <div class="option-sub-name">${subName}</div>
-                                    ${subDesc ? `<div class="option-sub-description">${formatText(subDesc)}</div>` : ''}
-                                </div>
-                            </div>`;
-                        }).join('')}
-                        </div>`
-                        : '';
-                    return `
-                    <div class="option-item">
-                        <div class="option-content">
-                            <div class="option-name">${optName}</div>
-                            ${optDesc ? `<div class="option-description">${formatText(optDesc)}</div>` : ''}
-                            ${subHTML}
-                        </div>
-                    </div>`;
-                }).join('');
-                optionsHTML = `
-                    <div class="options-section">
-                        <h3 class="section-title">
-                            <i class="fas fa-cog"></i> ${__t('roles.modal_options', '設定')}
-                        </h3>
-                        ${optionItems}
-                    </div>
-                `;
-            }
+								<!-- コンテンツ部分：サムネイルと説明+ボタン -->
+								<div class="secret-modal-body" style="position: relative; z-index: 2;">
+									${thumbnailPath ? `
+									<div class="secret-modal-thumbnail">
+										<img src="${thumbnailPath}"
+											 alt="${role.name}"
+											 style="width: 100%; max-width: 280px; height: auto; object-fit: contain; border-radius: var(--radius-lg); display: block;"
+											 onerror="this.parentElement.style.display='none'">
+										</div>
+									` : ''}
 
-            let abilitiesHTML = '';
-            if (role.abilities && role.abilities.length > 0) {
-                const __pickA = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
-                const abilitiesItems = role.abilities.map(ability => {
-                    const abName = __pickA(ability.name);
-                    const abDesc = __pickA(ability.description);
-                    return `
-                    <div class="ability-item">
-                        <div class="ability-button-container">
-                            <img src="../resource/rolebutton/${ability.button}"
-                                 alt="${abName}"
-                                 class="ability-button"
-                                 onerror="this.src='../resource/roleimage/NoImage.png'">
-                        </div>
-                        <div class="ability-content">
-                            <div class="ability-name">${abName}</div>
-                            <div class="ability-description">${formatText(abDesc)}</div>
-                        </div>
-                    </div>
-                `;
-                }).join('');
+									<div class="secret-modal-text">
+										<!-- 説明文 -->
+										<p class="modal-description" style="margin: 0 0 1.5rem 0;">
+											${formatText(role.description)}
+										</p>
 
-                // abilities_title があれば「固有能力 〇〇」、なければ「固有能力」
-                // 固定ラベル(__abilities)は uppercase、役職固有名(__abilitiesTitleLocal)は元表記のまま
-                const __abilities = __t('roles.modal_abilities', '固有能力');
-                const __abilitiesTitleLocal = __pickA(role.abilities_title);
-                const abilitiesSectionTitle = __abilitiesTitleLocal
-                    ? `${__abilities} <span class="section-title-dynamic">${__abilitiesTitleLocal}</span>`
-                    : __abilities;
+										${buttonHTML}
+									</div>
+								</div>
+							</div>
 
-                abilitiesHTML = `
-                    <div class="abilities-section">
-                        <h3 class="section-title">
-                            <i class="fas fa-bolt"></i> ${abilitiesSectionTitle}
-                        </h3>
-                        ${abilitiesItems}
-                    </div>
-                `;
-            }
+							<!-- 閉じるボタン -->
+							<div style="text-align: center; margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--uchu-border); position: relative; z-index: 2;">
+								<button class="modal-close-btn" onclick="closeModal()">
+									<i class="fas fa-times"></i> 閉じる
+								</button>
+							</div>
+							`;
 
-            const teamClass = role.team === 'クルーメイト' ? 'crew' :
-                             role.team === 'インポスター' ? 'impostor' :
-                             role.team === 'ニュートラル' ? 'neutral' :
-                             role.team === 'モディファイア' ? 'modifier' :
-                             role.team === 'パーク' ? 'perk' : 'ghost';
+							// アイコンをiconフィールドから色変換して表示
+							const secretIconElement = document.getElementById('secret-modal-icon');
+							if (iconPath) {
+							applyRoleIcon(secretIconElement, role);
+							}
 
-            const __pickM = (typeof pickLocalized === 'function') ? pickLocalized : (v => (typeof v === 'object' && v !== null) ? (v.ja || v.en || '') : (v || ''));
-            const __modalNameJa = (typeof role.name === 'object' && role.name !== null) ? (role.name.ja || '') : (role.name || '');
-            const __modalIntro = __pickM(role.intro);
-            const __modalDescription = __pickM(role.description);
-            const __modalTips = __pickM(role.tips);
+							modal.classList.add('active');
+							document.body.style.overflow = 'hidden';
+							}
 
-            content.innerHTML = `
-                ${characterPath ? `<div class="modal-background-image" style="background-image: url('${characterPath}');"></div>` : ''}
-                ${fromLogoPath ? `<img src="${fromLogoPath}" alt="出典" class="modal-from-logo" onerror="this.style.display='none'">` : ''}
+							function closeModal() {
+							document.getElementById('roleModal').classList.remove('active');
+							document.body.style.overflow = '';
+							window.__currentOpenedRole = null;
+							}
 
-                <div class="modal-header" style="position: relative; z-index: 2;">
-                    <div class="modal-icon">
-                        <img id="modal-detail-icon" src="" alt="${__modalNameJa}" style="display:none;">
-                    </div>
-                    <div class="modal-header-content">
-                        <h2 class="modal-title" style="color: var(--uchu-text-primary);">
-                            ${(()=>{
-                                const isEn = (window.UchuI18n && window.UchuI18n.lang) === 'en';
-                                let primary, secondary;
-                                if (typeof role.name === 'object' && role.name !== null) {
-                                    primary   = isEn ? (role.name.en || role.name.ja) : role.name.ja;
-                                    secondary = isEn ? role.name.ja : (role.name.en || role.english_name);
-                                } else {
-                                    primary   = (isEn && role.english_name) ? role.english_name : role.name;
-                                    secondary = (isEn && role.english_name) ? role.name : role.english_name;
-                                }
-                                return `<span class="modal-ja-name">${primary}</span>${secondary && secondary !== primary ? `<span class="modal-english-name">/ ${secondary}</span>` : ''}`;
-                            })()}
-                        </h2>
-                        ${__modalIntro ? `<div class="modal-intro">${__modalIntro}</div>` : ''}
-                    </div>
-                </div>
+							// Close modal on outside click
+							document.getElementById('roleModal').addEventListener('click', (e) => {
+							if (e.target.id === 'roleModal') {
+							closeModal();
+							}
+							});
 
-                <div class="role-badges" style="position: relative; z-index: 2;">
-                    <span class="role-badge badge-${teamClass}">${(()=>{
-                        const TEAM_EN = {'クルーメイト':'Crewmate','インポスター':'Impostor','ニュートラル':'Neutral','モディファイア':'Modifier','ゴースト':'Ghost','パーク':'Perk'};
-                        const isEn = (window.UchuI18n && window.UchuI18n.lang) === 'en';
-                        return isEn ? (TEAM_EN[role.team] || role.team) : role.team;
-                    })()}</span>
-                    ${role.from ? `<span class="role-badge" style="background: rgba(74, 144, 226, 0.2); color: var(--uchu-accent); border-color: var(--uchu-accent);">${(typeof FROM_SOURCES !== 'undefined' ? FROM_SOURCES.find(s => s.code === role.from)?.name : null) || role.from}</span>` : ''}
-                </div>
-
-                <div class="modal-description" style="position: relative; z-index: 2;">${formatText(__modalDescription)}</div>
-
-                <div style="position: relative; z-index: 2;">
-                    ${abilitiesHTML}
-
-                    ${optionsHTML}
-
-                    ${__modalTips ? `
-                        <div class="abilities-section">
-                            <h3 class="section-title">
-                                <i class="fas fa-lightbulb"></i> ${__t('roles.modal_tips', '豆知識')}
-                            </h3>
-                            <div style="color: var(--uchu-text-secondary); line-height: 1.8; font-size: 1rem;">
-                                ${formatText(__modalTips)}
-                            </div>
-                        </div>
-                    ` : ''}
-
-                    ${galleryHTML}
-                </div>
-
-                <div style="text-align: center; margin-top: var(--space-2xl); position: relative; z-index: 2;">
-                    <button class="modal-close-btn" onclick="closeModal()">
-                        <i class="fas fa-times"></i> ${__t('roles.modal_close', '閉じる')}
-                    </button>
-                </div>
-            `;
-
-            // モーダル内アイコンも roleMain.js の解決ロジックを利用
-            const modalIconElement = document.getElementById('modal-detail-icon');
-            if (typeof applyRoleIcon === 'function') {
-                applyRoleIcon(modalIconElement, role);
-            } else if (typeof recolorIcon === 'function') {
-                recolorIcon('../resource/roleicon/Crewmate.png', role.color, (recoloredDataURL) => {
-                    if (recoloredDataURL) {
-                        modalIconElement.src = recoloredDataURL;
-                        modalIconElement.style.display = 'block';
-                    }
-                });
-            }
-
-            modal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-
-            // モーダルタイトルの長体処理（スマホ幅でオーバーフロー時）
-            requestAnimationFrame(() => {
-                const jaNameEl = content.querySelector('.modal-ja-name');
-                if (!jaNameEl) return;
-                jaNameEl.style.transform = '';
-                jaNameEl.style.fontSize = '';
-                const parentW = jaNameEl.parentElement.clientWidth;
-                const textW = jaNameEl.scrollWidth;
-                if (textW > parentW && textW > 0) {
-                    const ratio = parentW / textW;
-                    const basePx = parseFloat(getComputedStyle(jaNameEl).fontSize);
-                    if (ratio >= 0.7) {
-                        jaNameEl.style.transform = `scaleX(${ratio})`;
-                    } else {
-                        const targetPx = Math.max(basePx * 0.65, basePx * ratio / 0.7);
-                        jaNameEl.style.fontSize = `${targetPx}px`;
-                        const newTextW = jaNameEl.scrollWidth;
-                        if (newTextW > parentW && newTextW > 0) {
-                            jaNameEl.style.transform = `scaleX(${parentW / newTextW})`;
-                        }
-                    }
-                }
-            });
-        }
-
-        // ★シークレット役職用モーダル表示関数を追加
-        function showSecretModal(role) {
-
-            const modal = document.getElementById('roleModal');
-            const content = document.getElementById('modalContent');
-
-            const roleColor = role.color ? `rgb(${role.color})` : 'rgb(138, 43, 226)';
-            const iconPath = getRoleIconPath(role);
-            const thumbnailPath = role.thumbnail ? `../resource/rolepicture/${role.thumbnail}` : '';
-
-            // ボタンHTML生成
-            let buttonHTML = '';
-            if (role.button && role.button.url) {
-                buttonHTML = `
-                    <div style="margin-top: 1.5rem;">
-                        <a href="${role.button.url}"
-                           target="_blank"
-                           class="modal-close-btn"
-                           style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
-                            <i class="fas fa-external-link-alt"></i> ${role.button.text || __t('roles.modal_open_link', 'リンクを開く')}
-                        </a>
-                    </div>
-                `;
-            }
-
-            content.innerHTML = `
-                <div style="padding: 1rem;">
-                    <!-- ヘッダー部分 -->
-                    <div class="modal-header" style="position: relative; z-index: 2; margin-bottom: var(--space-xl); align-items: center;">
-                        <div class="modal-icon">
-                            <img id="secret-modal-icon" src="" alt="Secret" style="display:none;">
-                        </div>
-                        <div class="modal-header-content">
-                            <h2 class="modal-title" style="color: var(--uchu-text-primary);">
-                                <span class="modal-ja-name">${role.name}</span>
-                            </h2>
-                        </div>
-                    </div>
-
-                    <!-- コンテンツ部分：サムネイルと説明+ボタン -->
-                    <div class="secret-modal-body" style="position: relative; z-index: 2;">
-                        ${thumbnailPath ? `
-                            <div class="secret-modal-thumbnail">
-                                <img src="${thumbnailPath}"
-                                     alt="${role.name}"
-                                     style="width: 100%; max-width: 280px; height: auto; object-fit: contain; border-radius: var(--radius-lg); display: block;"
-                                     onerror="this.parentElement.style.display='none'">
-                            </div>
-                        ` : ''}
-
-                        <div class="secret-modal-text">
-                            <!-- 説明文 -->
-                            <p class="modal-description" style="margin: 0 0 1.5rem 0;">
-                                ${formatText(role.description)}
-                            </p>
-
-                            ${buttonHTML}
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 閉じるボタン -->
-                <div style="text-align: center; margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--uchu-border); position: relative; z-index: 2;">
-                    <button class="modal-close-btn" onclick="closeModal()">
-                        <i class="fas fa-times"></i> 閉じる
-                    </button>
-                </div>
-            `;
-
-            // アイコンをiconフィールドから色変換して表示
-            const secretIconElement = document.getElementById('secret-modal-icon');
-            if (iconPath) {
-                applyRoleIcon(secretIconElement, role);
-            }
-
-            modal.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeModal() {
-            document.getElementById('roleModal').classList.remove('active');
-            document.body.style.overflow = '';
-            window.__currentOpenedRole = null;
-        }
-
-        // Close modal on outside click
-        document.getElementById('roleModal').addEventListener('click', (e) => {
-            if (e.target.id === 'roleModal') {
-                closeModal();
-            }
-        });
-
-        // Close modal on ESC key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeModal();
-            }
-        });
-    </script>
-</body>
+							// Close modal on ESC key
+							document.addEventListener('keydown', (e) => {
+							if (e.key === 'Escape') {
+							closeModal();
+							}
+							});
+						</script>
+	</body>
 </html>

@@ -128,6 +128,13 @@ function applyRoleIcon(iconElement, role) {
     const iconPath = getRoleIconPath(role);
     if (!iconPath) return;
 
+    // パークは元の配色のまま表示する(赤→color の色変換をしない)
+    if (role.team === 'パーク') {
+        iconElement.src = iconPath;
+        iconElement.style.display = 'block';
+        return;
+    }
+
     recolorIcon(iconPath, role.color, dataUrl => {
         if (!dataUrl) return;
         iconElement.src = dataUrl;
@@ -420,7 +427,7 @@ function renderRoles() {
         const nameAlt = (typeof role.name === 'object' && role.name !== null) ? (role.name.ja || role.name.en || '') : role.name;
 
         return `
-        <div class="role-card" onclick='showRoleDetails(${JSON.stringify(role).replace(/'/g, "&apos;")})' style="--role-color: ${roleColor};">
+        <div class="role-card team-${getTeamClass(role.team)}" onclick='showRoleDetails(${JSON.stringify(role).replace(/'/g, "&apos;")})' style="--role-color: ${roleColor};">
             <div class="role-hex-border">
                 <div class="role-hex-inner">
                     <img id="${cardId}-icon" class="role-icon-img" alt="${nameAlt}" style="display:none;">
