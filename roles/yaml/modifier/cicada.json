@@ -22,7 +22,7 @@
     },
     "abilities": [
         {
-            "button": "CicadaCicadaButton.png",
+            "button": "CicadaButton.png",
             "name": {
                 "ja": "張り付き",
                 "en": "Cling"
