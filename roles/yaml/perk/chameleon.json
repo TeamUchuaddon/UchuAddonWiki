@@ -1,0 +1,22 @@
+{
+    "id": "chameleon",
+    "icon": "Front3.png",
+    "illust": "",
+    "name": {
+        "ja": "カメレオン",
+        "en": "chameleon"
+    },
+    "team": "パーク",
+    "color": "",
+    "intro": {
+        "ja": "",
+        "en": ""
+    },
+    "description": {
+        "ja": "停止している間透明になる。\n透明化までには3秒間かかる。",
+        "en": ""
+    },
+    "abilities": [],
+    "options": [],
+    "from": "Original"
+}
