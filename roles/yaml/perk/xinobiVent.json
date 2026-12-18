@@ -1,10 +1,10 @@
 {
-    "id": "storagebox",
-    "icon": "",
+    "id": "xinobivent",
+    "icon": "Front4.png",
     "illust": "",
     "name": {
-        "ja": "通行止め",
-        "en": "StorageBox"
+        "ja": "ベン遁の術",
+        "en": "XinobiVent"
     },
     "team": "パーク",
     "color": "255, 25, 25",
@@ -13,8 +13,8 @@
         "en": ""
     },
     "description": {
-        "ja": "30秒間、当たり判定のある箱を設置する。\nこのパークには15秒のクールダウンがあり\n一度のみ使用できる。",
-        "en": "Places a box with collision detection for 30 seconds. \nThis perk has a 15-second cooldown \nand can be used only once."
+        "ja": "一番近くのベントに遠隔で入る。\nこのパークには15秒のクールダウンがある。\nインポスター以外は使用できない。",
+        "en": "Remotely enter the nearest vent. \nThis ability has a 15-second cooldown. \nOnly the Imposter can use it."
     },
     "abilities": [],
     "options": [],
