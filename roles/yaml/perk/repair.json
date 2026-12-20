@@ -13,8 +13,8 @@
         "en": ""
     },
     "description": {
-        "ja": "ベント内に入ってるプレイヤーを追い出す。\n追い出しに成功すると全プレイヤーに見える通知が出る。",
-        "en": "Kick the player who is in the vent. \nIf the kick is successful, a notification will appear that is visible to all players."
+        "ja": "サボタージュを即座に修理する。\nこのパークは一度のみ使用できる。",
+        "en": "Instantly repair sabotage. \nThis perk can be used only once."
     },
     "abilities": [],
     "options": [],
