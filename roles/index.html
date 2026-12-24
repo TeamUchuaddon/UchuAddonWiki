@@ -1304,6 +1304,19 @@
 							closeModal();
 							}
 							});
-						</script>
+							function refreshGuidelineHeight() {
+ 							if (!guidelineOpen) return;
+  							const body = document.getElementById('guidelineBody');
+  							body.style.maxHeight = body.scrollHeight + 'px';
+							}
+
+							window.addEventListener('resize', refreshGuidelineHeight);
+
+							document.addEventListener('click', e => {
+  							if (e.target.closest('.lang-switch-btn')) {
+    						setTimeout(refreshGuidelineHeight, 100);
+  							}
+							});
+		</script>
 	</body>
 </html>
