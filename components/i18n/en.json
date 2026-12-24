@@ -73,15 +73,9 @@
     "modal_gallery": "Usage Images",
     "modal_close": "Close",
     "modal_open_link": "Open link",
-    "guideline_toggle": "Guidelines for porting / secondary use",
-    "guideline_1_title": "1. Role ideas and specifications",
-    "guideline_1_body_html": "<span style=\"font-weight:600;\">Porting permission:</span> We do not claim copyright over the ideas, gameplay, or logic of roles originally designed by Uchu Addon. You may freely port them to other environments or create modified versions.<br>However, this does not apply to roles derived from other MODs. Please refer to \"3. Roles derived from other MODs\" below.",
-    "guideline_2_title": "2. Proprietary resources are not reusable",
-    "guideline_2_body_html": "<span style=\"font-weight:600;\">Prohibited:</span> Extracting the button illustrations, images, effects, textures, and other resources included in this addon (as-is or modified) and porting/using them in other MODs or projects is strictly prohibited.",
-    "guideline_3_title": "3. Roles derived from other MODs",
-    "guideline_3_body_html": "<span style=\"font-weight:600;\">Compliance:</span> For roles in this addon that originate from other MODs, please follow the rules and guidelines established by each original MOD.",
-    "guideline_3_disclaimer_html": "<span style=\"font-weight:600;\">Disclaimer:</span> The Uchu Addon team takes no responsibility for troubles or rights infringements arising from porting roles of other MODs."
-  },
+    "guideline_toggle": "UchuAddon Usage Guidelines",
+    "en_only_note": "We apologize for the inconvenience. The English version of this wiki relies on machine translation, which may be inaccurate, so the guidelines are available only in Japanese."
+    },
   "gallery": {
     "section_title": "GALLERY",
     "terms_title": "Terms of Use",
