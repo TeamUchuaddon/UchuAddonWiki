@@ -3,8 +3,8 @@
     "icon": "Tuna.png",
     "illust": "Tuna.png",
     "name": {
-        "ja": "マグロ",
-        "en": "Tuna"
+        "ja": "マグロ(モディファイア)",
+        "en": "Tuna(modifier)"
     },
     "team": "モディファイア",
     "color": "171, 245, 255",
