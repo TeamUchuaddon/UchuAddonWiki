@@ -3,8 +3,8 @@
     "versions": [
         {
             "version": "1.5.2a",
-            "date": "2026-12-24",
-            "type": "release",
+            "date": "2026-12-25",
+            "type": "hotfix",
             "new": [
                 {
                     "ja": "妖狐チャットを追加しました。",
