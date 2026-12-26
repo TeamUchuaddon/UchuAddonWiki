@@ -24,23 +24,12 @@
         {
             "button": "VarnishPaint.png",
             "name": {
-                "ja": "ペイント（会議中選択）",
-                "en": "Paint (Meeting Selection)"
+                "ja": "ペイント",
+                "en": "Paint "
             },
             "description": {
-                "ja": "会議中に選んだ対象にインクを塗ります。\nインクを塗られたプレイヤーは次のターン中、\n足跡が残るようになります。",
-                "en": "Apply ink to a target chosen during a meeting.\nThe painted player will leave footprints\nduring the next turn."
-            }
-        },
-        {
-            "button": "VarnishPaintButton.png",
-            "name": {
-                "ja": "ペイント（インタラクション）",
-                "en": "Paint (Interaction)"
-            },
-            "description": {
-                "ja": "近くの対象にインクを塗ります。\nインクを塗られたプレイヤーは次の会議まで、\n足跡が残るようになります。",
-                "en": "Apply ink to a nearby target.\nThe painted player will leave footprints\nuntil the next meeting."
+                "ja": "会議中に選んだ対象にインクを塗ります。\nインクを塗られたプレイヤーは次のターン中、足跡が残るようになります。",
+                "en": "Apply ink to a target chosen during a meeting.\nThe painted player will leave footprintsduring the next turn."
             }
         }
     ],
