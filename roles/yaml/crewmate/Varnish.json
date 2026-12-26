@@ -59,21 +59,25 @@
                 "ja": "ペイント可能数",
                 "en": "Number of Paintable Items"
             },
+      },
         {
             "name": {
                 "ja": "会議ごとのペイント可能数",
                 "en": "Number of Paintings Allowed Per Meeting"
             },
+        },
         {
             "name": {
                 "ja": "ペイントクールダウン",
                 "en": "Paint Cool Down"
             },
+      },
         {
             "name": {
                 "ja": "足跡の設定",
                 "en": "Footprint Settings"
             },
+        },
           "options": [
                 {
                     "name": {
