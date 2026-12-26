@@ -10,40 +10,55 @@
     "color": "30, 255, 0",
     "intro": {
         "ja": "描かれた軌跡",
-        "en": "Traces Left Behind"
+        "en": "The Painted Trail"
     },
     "description": {
-        "ja": "ヴァニッシュはプレイヤーをペイントし、足跡が残るようにします。",
-        "en": "Vanish paints the player and leaves footprints behind."
+        "ja": "プレイヤーをペイントし、足跡が残るようにします。",
+        "en": "Paint players so that they leave footprints behind."
     },
     "abilities_title": {
         "ja": "滴るインク",
-        "en": "Dripping ink"
+        "en": "Dripping Ink"
     },
     "abilities": [
         {
             "button": "VarnishPaint.png",
             "name": {
-                "ja": "ペイント",
-                "en": "Paint"
+                "ja": "ペイント（会議中選択）",
+                "en": "Paint (Meeting Selection)"
             },
             "description": {
-                "ja": "対象にインクを塗ります。\nインクを塗ったプレイヤーは次のターン中、足跡が残るようになります。",
-                "en": "Apply ink to the target. \nThe player who has been inked will leave footprints during the following turn."
+                "ja": "会議中に選んだ対象にインクを塗ります。\nインクを塗られたプレイヤーは次のターン中、\n足跡が残るようになります。",
+                "en": "Apply ink to a target chosen during a meeting.\nThe painted player will leave footprints\nduring the next turn."
+            }
+        },
+        {
+            "button": "VarnishPaintButton.png",
+            "name": {
+                "ja": "ペイント（インタラクション）",
+                "en": "Paint (Interaction)"
+            },
+            "description": {
+                "ja": "近くの対象にインクを塗ります。\nインクを塗られたプレイヤーは次の会議まで、\n足跡が残るようになります。",
+                "en": "Apply ink to a nearby target.\nThe painted player will leave footprints\nuntil the next meeting."
             }
         }
     ],
+    "ability_summary": {
+        "ja": "プレイヤーにインクを塗り、足跡を追跡します。",
+        "en": "Ink players and track their footprints."
+    },
     "options": [
         {
             "name": {
                 "ja": "ペイント方法",
-                "en": "Painting Instructions"
+                "en": "Paint Method"
             },
-          "options": [
+            "options": [
                 {
                     "name": {
                         "ja": "会議中選択",
-                        "en": "Select During the Meeting"
+                        "en": "Meeting Selection"
                     }
                 },
                 {
@@ -52,59 +67,72 @@
                         "en": "Interaction"
                     }
                 }
-          ]
+            ]
         },
-      {
+        {
             "name": {
                 "ja": "ペイント可能数",
-                "en": "Number of Paintable Items"
-            },
-      },
+                "en": "Number of Paints Available"
+            }
+        },
         {
             "name": {
                 "ja": "会議ごとのペイント可能数",
-                "en": "Number of Paintings Allowed Per Meeting"
-            },
+                "en": "Paints per Meeting"
+            }
         },
         {
             "name": {
                 "ja": "ペイントクールダウン",
-                "en": "Paint Cool Down"
-            },
-      },
+                "en": "Paint Cooldown"
+            }
+        },
+        {
+            "name": {
+                "ja": "タスクフェイズごとのペイント可能数",
+                "en": "Paints per Task Phase"
+            }
+        },
         {
             "name": {
                 "ja": "足跡の設定",
                 "en": "Footprint Settings"
             },
-            
-          "options": [
+            "options": [
                 {
                     "name": {
                         "ja": "足跡の残存時間",
-                        "en": "Duration of Footprints"
+                        "en": "Footprint Duration"
                     }
                 },
                 {
                     "name": {
                         "ja": "足跡を自覚可能",
-                        "en": "Awareness of one's footprints"
+                        "en": "Footprints Visible to the Painted Player"
+                    },
+                    "description": {
+                        "ja": "オフにすると、足跡が付いてることを自覚できません。",
+                        "en": "When off, painted players cannot see that they are leaving footprints."
                     }
                 },
-            {
+                {
                     "name": {
                         "ja": "マップ上に足跡を表示",
-                        "en": "Display Footprints on the Map"
+                        "en": "Show Footprints on the Map"
                     }
                 },
-            {
+                {
                     "name": {
                         "ja": "プレイヤーカラーを反映",
-                        "en": "Reflect the player's color"
+                        "en": "Use Player Colors"
+                    },
+                    "description": {
+                        "ja": "マップ上に映る足跡にプレイヤーカラーを反映するか設定します。",
+                        "en": "Sets whether footprints shown on the map use player colors."
                     }
                 }
-          ]
-        },
+            ]
+        }
     ],
     "from": "Original"
 }
