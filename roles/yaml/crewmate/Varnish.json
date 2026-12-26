@@ -1,0 +1,106 @@
+{
+    "id": "varnish",
+    "icon": "Varnish.png",
+    "illust": "Varnish.png",
+    "name": {
+        "ja": "ヴァニッシュ",
+        "en": "Varnish"
+    },
+    "team": "クルーメイト",
+    "color": "30, 255, 0",
+    "intro": {
+        "ja": "描かれた軌跡",
+        "en": "Traces Left Behind"
+    },
+    "description": {
+        "ja": "ヴァニッシュはプレイヤーをペイントし、足跡が残るようにします。",
+        "en": "Vanish paints the player and leaves footprints behind."
+    },
+    "abilities_title": {
+        "ja": "滴るインク",
+        "en": "Dripping ink"
+    },
+    "abilities": [
+        {
+            "button": "VarnishPaint.png",
+            "name": {
+                "ja": "ペイント",
+                "en": "Paint"
+            },
+            "description": {
+                "ja": "対象にインクを塗ります。\nインクを塗ったプレイヤーは次のターン中、足跡が残るようになります。",
+                "en": "Apply ink to the target. \nThe player who has been inked will leave footprints during the following turn."
+            }
+        }
+    ],
+    "options": [
+        {
+            "name": {
+                "ja": "ペイント方法",
+                "en": "Painting Instructions"
+            },
+          "options": [
+                {
+                    "name": {
+                        "ja": "会議中選択",
+                        "en": "Select During the Meeting"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "インタラクション",
+                        "en": "Interaction"
+                    }
+                }
+          ]
+        },
+      {
+            "name": {
+                "ja": "ペイント可能数",
+                "en": "Number of Paintable Items"
+            },
+        {
+            "name": {
+                "ja": "会議ごとのペイント可能数",
+                "en": "Number of Paintings Allowed Per Meeting"
+            },
+        {
+            "name": {
+                "ja": "ペイントクールダウン",
+                "en": "Paint Cool Down"
+            },
+        {
+            "name": {
+                "ja": "足跡の設定",
+                "en": "Footprint Settings"
+            },
+          "options": [
+                {
+                    "name": {
+                        "ja": "足跡の残存時間",
+                        "en": "Duration of Footprints"
+                    }
+                },
+                {
+                    "name": {
+                        "ja": "足跡を自覚可能",
+                        "en": "Awareness of one's footprints"
+                    }
+                },
+            {
+                    "name": {
+                        "ja": "マップ上に足跡を表示",
+                        "en": "Display Footprints on the Map"
+                    }
+                },
+            {
+                    "name": {
+                        "ja": "プレイヤーカラーを反映",
+                        "en": "Reflect the player's color"
+                    }
+                }
+          ]
+        },
+    ],
+    "from": "Original"
+}
